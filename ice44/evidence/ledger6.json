@@ -1,0 +1,22 @@
+{
+  "tag": "IceCube-B0001-05/R6/1",
+  "raw": {
+    "layers": 44,
+    "charts": 594,
+    "nets": 5851,
+    "components": 8339,
+    "pads": 34445,
+    "pins": 34445,
+    "poses": 34445,
+    "vias": 72319,
+    "regions": 187664,
+    "cutouts": 483858,
+    "traces": 156557,
+    "edges": 236871
+  },
+  "guided": 660076,
+  "pages": 228,
+  "reviewed_contacts": 4096,
+  "bytes": 148176896,
+  "sha256": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c"
+}

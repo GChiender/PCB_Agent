@@ -1,0 +1,58 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#112d32;--pine:#076c61;--light:#dfeae6;--muted:#455b5d}
+body{margin:0;font:10.5pt/1.69 "Noto Sans CJK SC",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+section{width:210mm;height:297mm;position:relative;background:white;break-after:page;display:flow-root;padding:13mm 16mm 14mm}
+section:last-child{break-after:auto}
+header,footer,.eyebrow{display:flex;justify-content:space-between;font-size:9pt;letter-spacing:.32mm;color:var(--pine)}
+header{border-top:.78mm solid var(--ink);padding-top:3mm;margin-bottom:6mm}
+footer{position:absolute;left:16mm;right:16mm;bottom:10mm;border-top:.25mm solid #789995;padding-top:2.3mm;color:var(--muted);font-size:8pt}
+h1,h2,h3{margin:0}
+h2{font-size:22pt;line-height:1.35;letter-spacing:-.24mm;margin-bottom:5mm}
+h3{font-size:13pt;margin:5mm 0 1.7mm;color:var(--pine)}
+p{margin:2.6mm 0;text-align:justify}
+figure{margin:4mm 0 3mm}
+img{display:block;width:100%;height:auto;background:#102429}
+figcaption{color:var(--muted);font-size:9pt;margin-top:1.6mm;line-height:1.45}
+table{border-collapse:collapse;width:100%;font-size:9.45pt;margin:4mm 0;line-height:1.5}
+th,td{padding:1.86mm 2.6mm;text-align:left;border-bottom:.2mm solid #b5ccc9;vertical-align:middle}
+th{background:var(--ink);color:#fff;font-weight:500}
+td:first-child{color:#135e57;font-weight:600}
+tr:nth-child(even){background:#f1f6f5}
+aside{background:#e6f3ee;border-left:1mm solid #168475;font-size:10pt;line-height:1.65;padding:3.5mm 4.3mm;margin-top:4.8mm}
+code,.digest{font-family:"DejaVu Sans Mono",monospace;font-size:.93em}
+.digest{font-size:8.7pt;margin-top:5mm}
+ol{padding-left:6mm;font-size:9.5pt}
+a{color:#066457;text-decoration-thickness:.15mm;text-underline-offset:1mm}
+li{margin:.8mm 0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5mm}
+.strata table{font-size:9pt;line-height:1.32;margin:3mm 0}
+.strata th,.strata td{padding:1.17mm 2.5mm}
+.strata td:last-child{text-align:right}
+.strata td:last-child:not(:empty){color:var(--pine)}
+.images article{margin-top:4mm}
+.images h3{font:600 10pt "DejaVu Sans Mono",monospace;margin:0}
+.images h3 b{color:var(--ink);font-size:13pt}
+.images figure{margin:1.8mm 0}
+.images figcaption{font-size:9pt;line-height:1.64}
+.cover{background:#10282e;color:#f6fff9;padding-top:15mm}
+.cover .eyebrow{color:#93e9cb;font-weight:600;letter-spacing:.9mm;border-top:1mm solid #93e9cb;padding-top:4mm}
+h1{font-size:34pt;line-height:1.23;letter-spacing:-.6mm;margin:7mm 0 2mm}
+.cover p{font-size:11pt;color:#bdd7d2}
+.cover img{border:.2mm solid #467477}
+.cover figcaption{color:#b2cfc9}
+.triplet{display:grid;grid-template-columns:24% 36% 40%;margin-top:4.8mm}
+.triplet div{display:flex;flex-direction:column;color:#c3d9d7;font-size:9.5pt}
+.triplet b{font:600 24pt "DejaVu Sans Mono",monospace;color:white;line-height:1.38}
+.stamp{font-size:9.5pt;color:#ffd68f;border-top:.2mm solid #65847f;position:absolute;bottom:12mm;left:16mm;right:16mm;padding-top:3mm}
+@media screen{body{background:#c5d1cf}section{margin:4mm auto}}
+.strata.ratios table{margin:1.3mm 0;font-size:8.45pt;line-height:1.28}
+.strata.ratios th,.strata.ratios td{padding:0.75mm 1.65mm;white-space:nowrap}
+.ratios th:not(:first-child),.ratios td:not(:first-child){text-align:right}
+.heat{margin:1mm 0 0;padding:0 13mm;gap:8mm}
+.fabrication th:first-child{width:22mm}
+.fabrication th:last-child{width:49mm}
+.powerRow{display:grid;grid-template-columns:repeat(8,1fr);gap:1.3mm;margin:1.3mm 0}
+.powerRow div{text-align:center;background:#e8f4f1;padding:1.25mm 0;font:8.8pt/1.25 "DejaVu Sans Mono"}
+.powerRow b{font-size:10.5pt}
+.powerRow div:first-child,.powerRow div:last-child{background:#15594f;color:white}

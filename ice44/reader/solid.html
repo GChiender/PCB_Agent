@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>IceCube · 机械孔复核</title>
+<style>%%CSS%%</style>
+</head><body>
+<header>
+ <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 10l14-7 14 7-14 7zM2 16l14 7 14-7M2 22l14 7 14-7"/><ellipse cx="16" cy="10" rx="4.3" ry="2.3"/></svg>
+ <h1>IceCube <span>/</span> 机械孔复核</h1><b>SMB · R8</b><strong>练习模型　禁止投板</strong>
+</header>
+<main>
+ <section class="stage" aria-label="板体">
+  <nav aria-label="视图">
+   <div class="line"><button id="iso">轴测</button><button id="top">正面</button><button id="bottom">背面</button></div>
+   <button aria-pressed="true" id="skin">叠加外层</button>
+   <div class="line zoom"><button id="minus" aria-label="缩小">−</button><button id="home">全板</button><button id="plus" aria-label="放大">＋</button></div>
+  </nav>
+  <div class="paper">
+   <canvas id="board" tabindex="0" aria-label="板体三维视图。拖动旋转，按住 Shift 拖动平移，滚轮缩放，点机械孔查看差异。方向键旋转，0 复位"></canvas>
+   <div class="guide">370 × 265 × 5.62 mm <span>标称</span></div>
+   <div class="face" id="face"></div><div id="cursor" hidden><b id="modelNo"></b></div>
+   <div class="scale"><i id="ruler"></i><span id="length"></span></div>
+   <div id="notice" role="status">正在载入板体…</div>
+  </div>
+  <footer><span id="factor">1.0×</span><span>拖动旋转　Shift 拖动平移　滚轮缩放</span><span>外层为布线投影</span></footer>
+ </section>
+ <aside>
+  <div class="title"><h2>机械孔位</h2><span id="counter"></span></div>
+  <div class="filters">
+   <input id="find" type="search" placeholder="位号或孔号" aria-label="搜索位号或孔号" autocomplete="off">
+   <select id="group" aria-label="按尺寸偏差或接网筛选">
+    <option value="">全部孔位</option>
+    <option value="wired">接网孔</option>
+    <option value="free">未接网孔</option>
+   </select>
+  </div>
+  <div class="listhead"><span>位号</span><span>孔径</span><span>差值 / mm</span></div>
+  <div id="list" aria-label="可选机械孔列表"></div>
+  <article aria-live="polite">
+   <div class="title"><h2 id="ref"></h2><button id="focus">定位</button></div>
+   <div id="kind"></div>
+   <dl id="props"></dl>
+   <p>差值等于 B0001-05 板文件孔径减去 B0001-04 装配模型孔径。坐标原点在板左下角，单位为毫米。</p>
+  </article>
+  <details><summary>查看建模范围</summary>
+   <p>显示 8,733 个圆通孔、两个金属化槽的空腔及一个轮廓槽。没有加入 47,185 个非贯穿孔、镀层和器件实体。</p>
+   <p>外层投影仅辅助辨位。孔径差与装配公差、成品孔径、设备能力须分别复核。</p>
+   <a id="model" download="S44-R8-Through-Study.glb">保存 GLB 板体</a>
+   <a id="table" download="S44-R8-mounts.csv">导出 90 个孔位</a>
+  </details>
+ </aside>
+</main>
+<script type="application/json" id="data">%%DATA%%</script>
+<script>%%JS%%</script>
+</body></html>

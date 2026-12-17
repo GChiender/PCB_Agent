@@ -1,0 +1,121 @@
+{
+  "added": [
+    [
+      "P789951",
+      "W_FEED2000002",
+      1
+    ],
+    [
+      "P789964",
+      "W_FEED2000002",
+      1
+    ],
+    [
+      "V1732539",
+      "W_FEED2000002",
+      1
+    ],
+    [
+      "A3583468",
+      "W_FEED2000002",
+      1
+    ],
+    [
+      "P85318",
+      "W_FEED2000003",
+      1
+    ],
+    [
+      "P90690",
+      "W_FEED2000003",
+      1
+    ],
+    [
+      "A3692873",
+      "W_FEED2000003",
+      1
+    ]
+  ],
+  "affected": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "below_rule": 0,
+  "contacts_preserved": 866392,
+  "details": "d7820e99a0f027ff6f8d2fabf491c718090c6a1694d92f9c812af28c6146aff8",
+  "electrical_signoff": false,
+  "graph": "4dc9aa3390beda185dcd6b66979b9bcd184004a6b8a557611ed0ea994a18ad67",
+  "min_gap_mm": 0.0804400573,
+  "mode": "barrel",
+  "model": "S44-R11",
+  "near": "b192904c713234133b1a68a9755241a4d5fe8ec82c868d1841b2501966263273",
+  "normal": {
+    "contacts": 866399,
+    "electrical_signoff": false,
+    "foreign_objects_by_net": 0,
+    "foreign_overlaps": {},
+    "joined": 5182,
+    "layers": 44,
+    "named": 5182,
+    "objects": {
+      "A": 7990,
+      "P": 34292,
+      "V": 55673,
+      "W": 12118
+    },
+    "release": "BLOCKED",
+    "single_contact_unnamed": 655,
+    "split": 0,
+    "tsc_foreign": 0,
+    "tsc_joined": 2048,
+    "uncontacted_groups": 845
+  },
+  "pairs_within_082": 1038,
+  "previous": "974125929e1d121c81b4ed038e1a81c97e5ca929ee1997e8148da019e6fd3915",
+  "projected_faces": 0,
+  "projected_paths": 0,
+  "projected_tsc": 0,
+  "release": "BLOCKED",
+  "removed": 207,
+  "sensitivity": {
+    "affected_named": 43,
+    "affected_tsc": 0,
+    "covering_objects": {
+      "A": 80,
+      "AP": 1515
+    },
+    "lost_types": {
+      "AV": 22,
+      "PV": 159,
+      "VV": 149488,
+      "VW": 3
+    },
+    "markers_covered": 1595,
+    "markers_uncovered": 0,
+    "removed": 149672,
+    "separated_nets": 0,
+    "summary": {
+      "contacts": 716727,
+      "electrical_signoff": false,
+      "foreign_objects_by_net": 0,
+      "foreign_overlaps": {},
+      "joined": 5182,
+      "layers": 44,
+      "named": 5182,
+      "objects": {
+        "A": 9108,
+        "P": 34292,
+        "V": 55673,
+        "W": 12118
+      },
+      "release": "BLOCKED",
+      "single_contact_unnamed": 655,
+      "split": 0,
+      "tsc_foreign": 0,
+      "tsc_joined": 2048,
+      "uncontacted_groups": 1963
+    },
+    "types_split": {
+      "A": 32
+    },
+    "vanished": 0
+  },
+  "source": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b"
+}

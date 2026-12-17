@@ -1,0 +1,37 @@
+{
+  "R2": {
+    "fingerprint": "2d99ee60397af3408695aee67586e8cb308497e0c5e44b5c14e00287d0f6fec0",
+    "owners": 21,
+    "prototypes": 23,
+    "save": "c1e00ee11cc01baa46220b5734c294713eb15aa676a0909b6eda222b531b266c",
+    "source": "6088358b2383b82f904680446f39567554a06a76e75d7a42f590af8695698ee1"
+  },
+  "R3F": {
+    "fingerprint": "80ca482d07877b2c5ae1ffd408264a2c3c5e9a1ca2012f9a7f5d9edd9c65b403",
+    "owners": 18,
+    "prototypes": 23,
+    "save": "2fa171238ddbe48c39000ab9d9e0db58fceb67ebb821a762d859f53cfb51aebf",
+    "source": "2ec455b5f355faa13a22aef9c24dbfb66b676bf36b603fb1ff14cec512b69728"
+  },
+  "R4": {
+    "fingerprint": "97b2c8a1dec4183ba73b67e7c5a3336ffa5df03e6ce27037c83edf3cd39aeb8f",
+    "owners": 8314,
+    "prototypes": 9162,
+    "save": "42f7d4faf70ceb2154411a45d6d4189cabab2a3a7185824d657389523222b553",
+    "source": "a47aca97a3adf8e0470abb1513c69bb0d58a772884c1c882b1245b68e09d90cc"
+  },
+  "R5": {
+    "fingerprint": "97b2c8a1dec4183ba73b67e7c5a3336ffa5df03e6ce27037c83edf3cd39aeb8f",
+    "owners": 8314,
+    "prototypes": 9162,
+    "save": "0efa1e0179135b010205b1268e22137ffb93e36a61f3618678d1c0f66f7b5b45",
+    "source": "ffc79bec3f505263faba155e6aa9ca9dcf55923381bc2cbaec9c2a1c5fb94b26"
+  },
+  "context": {
+    "fingerprint": "de81f34c69edbaeadf619ff1e7dd6ae616bd9a7e9e6128e0703b29ff3c3ae198",
+    "owners": 8314,
+    "prototypes": 9129,
+    "save": "addec1d414300552efa837badd66bb42869a08ceef4e93a691893af23b1b1a95",
+    "source": "334038ffc544138021a70e5c047f0271510c410472668d071aa9b0fdd28e3939"
+  }
+}

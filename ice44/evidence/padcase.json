@@ -1,0 +1,52 @@
+{
+  "cases": {
+    "bridged": {
+      "board": "45935fe1c72764a14d4c63cbaf5e8a839c76fd99ae58f2299d53a467e577bc26",
+      "broken": 0,
+      "cut": true,
+      "feed": true,
+      "log": "66bc376927628825bf6c5ce3121c6a469e1242db2ec18c5e2a5cb322a3efdeb9",
+      "rats": 0,
+      "saved": "4e59442982fa61aff795bac7368e0af2993d24c4d48cd7f5eb14e607e273796a"
+    },
+    "inside": {
+      "board": "353776ffb35409a37977c8cb235964e9c53c4e4d08a038b80b946f5ec6f15830",
+      "broken": 0,
+      "cut": false,
+      "feed": true,
+      "log": "66bc376927628825bf6c5ce3121c6a469e1242db2ec18c5e2a5cb322a3efdeb9",
+      "rats": 0,
+      "saved": "108d9dcb7cd5da1260b5e167eb0cd9203ca9a0f994ad14991fea915b410b8020"
+    },
+    "open": {
+      "board": "70def155b0c22ec5c77b73f86430191c1f9d8c4f7fd3b5db5dff9a3980c3bcd5",
+      "broken": 0,
+      "cut": true,
+      "feed": false,
+      "log": "ed03658816df60375b59e46fb6b3ff4f45880feddc486ba496b14ca784b32926",
+      "rats": 2,
+      "saved": "44969c5d2a24194ce9ee282fdae91814e49407174b701aec02e7c68e67d92c5f"
+    },
+    "unmodified": {
+      "board": "4aea17225891abfaba2bd4c5f716d0675326f4e3a3580333442324801ef42342",
+      "broken": 2,
+      "cut": false,
+      "feed": false,
+      "log": "506699deed9be9337bc5b2d7668005dc181e6475e16495d2f5ffa6f5c3c8bad2",
+      "rats": 0,
+      "saved": "c7870722af8e3b4c11e0e6802a9464bacd11c760255d8dcbca0899a55e7d8e59"
+    }
+  },
+  "contacts": 18,
+  "networks": 2,
+  "parts": 15,
+  "release": "BLOCKED",
+  "rules_mm": {
+    "bloat": 0.0762,
+    "min_drill": 0.12,
+    "min_ring": 0.115,
+    "min_wid": 0.11,
+    "shrink": 0.0254
+  },
+  "source": "0c62508a17e82541ba067158d73969fe251a5b71aed2895027a94a27995b5ffc"
+}

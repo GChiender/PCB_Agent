@@ -1,0 +1,41 @@
+{
+  "erc_findings": 0,
+  "graph": "573ac20f0db3fca31727db54b2abddedc95484c3d294b2c45371443aab746e49",
+  "kicad": "9.0.9",
+  "ledger": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+  "max_pair_difference_mm": 0.025477661,
+  "model": "S44-R6",
+  "native": "79e50cf7b18b23db449c1cbe4789adc02414a561ee243a6ea522744db72b6763",
+  "pages": [
+    101,
+    104,
+    128
+  ],
+  "pairs": 16,
+  "passives_in_both_boms": 64,
+  "printed": 32,
+  "project": {
+    "PLL.kicad_pro": "0b9017b576dfa3b42f34ab7dd7ba62049cc42476d61946fc9af2239d1c10b69f",
+    "PLL.kicad_sch": "e88d08cd61b1bbbbc59f8c9d4937b45064e71c42b7cb74a570156d4e615eee65",
+    "PLL.kicad_sym": "a42cf8cd2c8d4642f13cc9a84fb7278b8cec6e29da94cf26b274b50e8bcae7a4",
+    "sym-lib-table": "9b30b982efec9b5f5493f1f6a4d18d0daf1fccb1840564ec16e97a5c3e3a20a4"
+  },
+  "refclks_per_layer": {
+    "1+11": 4,
+    "1+16": 6,
+    "1+18": 2,
+    "1+24": 4,
+    "1+5": 8,
+    "1+7": 8
+  },
+  "release": "BLOCKED",
+  "scope": "TSC PLL0 branches only",
+  "signals": 96,
+  "terminals": 192,
+  "timing_signoff": false,
+  "witnesses": "63e08e15ed37e91343a6476afb1b8ae158a3a6926776ed4e81d73f4e47e1e0f0",
+  "xy_mm": [
+    158.416142,
+    390.851866
+  ]
+}

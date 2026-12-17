@@ -1,0 +1,54 @@
+{
+  "assembly_reference": "B0001-04",
+  "bbox_mm": [
+    370.000022,
+    264.999978,
+    5.62
+  ],
+  "board": "B0001-05",
+  "connected_me": 8,
+  "corner_mm": 1.999996,
+  "diameter_delta_mm": {
+    "-0.0036": 8,
+    "-0.0102": 4,
+    "0.0036": 14,
+    "0.0038": 64
+  },
+  "electronic_parts": false,
+  "file": "d93e0885814d99411860af095d0174ef5ba9738d3c5f8e68c1dc9fb8a1a84801",
+  "hardware_fit_signed": false,
+  "model": "S44-R8",
+  "named_me": 90,
+  "ocp": "7.9.3.1",
+  "omitted_partial_depth": 47185,
+  "other_npth": 7,
+  "plated_slots": 2,
+  "plating_model": false,
+  "points": "baa35cf557745682a5dc4b38e8c58c46538c73cf721ca2d5200da744aa27fc32",
+  "profile_slot": 1,
+  "readback": {
+    "analytic_mm3": 540680.8834763,
+    "cylinder_axes": 8743,
+    "flat_faces": 12,
+    "levels": [
+      0.0,
+      5.62
+    ],
+    "shells": 1,
+    "solids": 1,
+    "volume_mm3": 540680.8834763
+  },
+  "release": "BLOCKED",
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "thickness": "nominal",
+  "through_circles": 8733,
+  "web": {
+    "between_mm": 0.254,
+    "edge_mm": 0.799338,
+    "edge_object": "P2382482",
+    "pair": [
+      "V251152",
+      "V1082237"
+    ]
+  }
+}

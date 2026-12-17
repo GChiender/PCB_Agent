@@ -1,0 +1,13 @@
+{
+  "sha256": "fc27c6eb84c36b3430da65fdc64e0d720f8bad312affe08cd1c92495eb36cbfb",
+  "trimesh": "5.2.1",
+  "sealed": true,
+  "body_count": 1,
+  "euler": -17470,
+  "volume_mm3": 540726.852673,
+  "bounds_mm": [
+    370.000035,
+    5.62,
+    264.999986
+  ]
+}

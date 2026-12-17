@@ -1,0 +1,18 @@
+{
+  "checked_twice": true,
+  "copper_faces": 1308144,
+  "drill_faces": 1372286,
+  "evidence": {
+    "direct.log": "8bc847e3b62a89209bf75436a78b91581283bdd9aae498cc3ad866831abe936e",
+    "saved.log": "8bc847e3b62a89209bf75436a78b91581283bdd9aae498cc3ad866831abe936e"
+  },
+  "group_and_layer": true,
+  "model": "S44-R12",
+  "objects": 90054,
+  "omissions": 94360,
+  "profile": "695d2c5e87258fd96ea89e961524ffe40e578182020dea4c79da92da69713b61",
+  "release": "BLOCKED",
+  "saved": "60dffe3986656644c4ecbfc6a51e607f345e94339dc307ed5364da67c78c5c7a",
+  "slot_references": 2,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4"
+}

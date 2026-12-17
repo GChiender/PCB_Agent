@@ -1,0 +1,27 @@
+{
+  "changed": [
+    "TSC05_TD1N",
+    "TSC05_TD1P"
+  ],
+  "layers": {
+    "5": 256,
+    "7": 256,
+    "9": 256,
+    "11": 256,
+    "16": 256,
+    "18": 256,
+    "20": 256,
+    "22": 256
+  },
+  "model": "S44-R6",
+  "paths": 2048,
+  "pins": 4096,
+  "release": "BLOCKED",
+  "sources": {
+    "mesh5": "573ae52844c085d6eb479a6f33cdc228128a28f3c6d97c9cd5452c11d6b5bfe1",
+    "mesh6": "573ac20f0db3fca31727db54b2abddedc95484c3d294b2c45371443aab746e49",
+    "original_guided": "b23f1d90a56e8e014ad06661bdcb17a741304621605bb9b1e8313d7771e1392d",
+    "repaired": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c"
+  },
+  "unchanged_touches": 866607
+}

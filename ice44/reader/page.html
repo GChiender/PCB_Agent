@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#10171b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>IceCube · 44 层主板审图</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<a class="skip" href="#board">跳到版图</a>
+<header>
+ <div class="identity">
+  <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 18 3l15 7-15 7ZM3 17l15 7 15-7M3 24l15 7 15-7"/></g></svg>
+  <div class="brand">PCB<span> Agent</span></div>
+  <b class="divider"></b>
+  <h1>IceCube<span> 交换主板</span></h1>
+  <span id="revision"></span>
+ </div>
+ <div class="audit"><strong>练习 · 未放行</strong><button id="inspect">核验记录</button></div>
+</header>
+<main>
+ <section class="drawing" aria-label="交互版图">
+  <nav class="toolbar" aria-label="视图">
+   <div id="modes" class="selection" aria-label="布线显示">
+    <button data-mode="draw" aria-pressed="true">重画版</button><button data-mode="old">原板</button><button data-mode="both">叠加</button>
+   </div>
+   <div class="filters">
+    <label><input type="checkbox" id="copper" checked>铜区</label>
+    <label><input type="checkbox" id="pads" checked>焊盘</label>
+    <label><input type="checkbox" id="vias" checked>过孔</label>
+    <label><input type="checkbox" id="ids" checked>位号</label>
+   </div>
+  </nav>
+  <div id="stage">
+   <canvas id="board" tabindex="0" aria-label="主板顶视图，滚轮或双指缩放，拖动平移，点选差分对。按 Home 适配全板。"></canvas>
+   <div class="canvasHead"><span id="layerName">全部铜层</span> <span id="layerInfo"></span></div>
+   <div id="loading" role="status">正在载入离线版图…</div>
+   <div id="hover" hidden></div>
+   <div class="zoom">
+    <button id="plus" title="放大 (+)" aria-label="放大">＋</button>
+    <button id="minus" title="缩小 (-)" aria-label="缩小">−</button>
+    <button id="home" title="适配全板 (Home)" aria-label="适配全板">
+     <svg viewBox="0 0 22 22" width="19" height="19" aria-hidden="true"><path d="M3 8V3h5M14 3h5v5M3 14v5h5M19 14v5h-5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    </button>
+   </div>
+   <div class="scale"><i id="ruler"></i><span id="scale"></span></div>
+  </div>
+  <div class="status">
+   <div class="legend"><span class="tx">发送 TX</span><span class="rx">接收 RX</span><span class="trace" id="fitLabel">新画中段</span><span class="source" hidden id="oldLabel">原线</span></div>
+   <output id="location">370 × 265 mm</output><output id="factor">1.0×</output>
+  </div>
+ </section>
+ <aside aria-label="审图工具">
+  <section class="lookup">
+   <div class="line"><h2 id="lookupHeading">差分对</h2><span class="muted" id="coverage">1,024 对</span></div>
+   <div class="finder">
+    <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="5.8"/><path d="m12 12 5.5 5.5"/></svg>
+    <input id="search" type="search" placeholder="输入网络、针脚或位号" aria-label="查找网络、针脚或位号" autocomplete="off" spellcheck="false">
+    <button id="locate">定位</button>
+    <div id="list" hidden></div>
+   </div>
+   <div id="message" role="status"></div>
+   <div class="pairHeader line">
+    <b id="active"></b><span id="pairLayer"></span>
+    <div class="pairNav">
+     <button id="prev" title="上一对" aria-label="上一对">‹</button>
+     <button id="next" title="下一对" aria-label="下一对">›</button>
+    </div>
+   </div>
+   <div id="details" aria-live="polite"></div>
+   <div class="actions"><button id="fitPair">放大此对</button><button id="focusLayer">只看本层</button></div>
+  </section>
+  <section class="stack">
+   <div class="line"><h2>铜层 <span>44</span></h2><button id="all" aria-pressed="true">查看全板</button></div>
+   <div id="layers" aria-label="选择一个铜层"></div>
+   <div class="legend"><span class="tx">TX</span><span class="rx">RX</span><span class="gnd">地</span><span class="supply">电源 / 混合</span><span class="ctrl">其他</span></div>
+  </section>
+  <section class="provenance"><span id="origin"></span><code id="seal"></code></section>
+ </aside>
+</main>
+<dialog id="report">
+ <div class="line"><h2>核验记录</h2><button id="close">关闭</button></div>
+ <div id="findings"></div>
+</dialog>
+<script id="dataset" type="application/octet-stream">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

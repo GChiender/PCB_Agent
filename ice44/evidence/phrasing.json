@@ -1,0 +1,413 @@
+{
+  "questions": "3f473d95e3ebca7e7fb817068b0cc16d2b2b651043192c254acfdfd91b943010",
+  "notes": "9e42ab13649b9f19e667b14274a1e94a1c7ad0133d18ddc4a3f2d7f0239ed1cb",
+  "local_e5": {
+    "total": 22,
+    "top1": 22,
+    "top3": 22,
+    "cases": [
+      {
+        "target": "ICE02",
+        "hits": [
+          "ICE02",
+          "ICE83",
+          "ICE71"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE06",
+        "hits": [
+          "ICE06",
+          "B08",
+          "ICE87"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE07",
+        "hits": [
+          "ICE07",
+          "ICE24",
+          "ICE80"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE08",
+        "hits": [
+          "ICE08",
+          "ICE43",
+          "F03"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE10",
+        "hits": [
+          "ICE10",
+          "ICE86",
+          "B07"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE12",
+        "hits": [
+          "ICE12",
+          "ICE83",
+          "ICE59"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE13",
+        "hits": [
+          "ICE13",
+          "ICE42",
+          "ICE63"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE16",
+        "hits": [
+          "ICE16",
+          "ICE32",
+          "ICE17"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE19",
+        "hits": [
+          "ICE19",
+          "ICE55",
+          "ICE56"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE23",
+        "hits": [
+          "ICE23",
+          "D04",
+          "ICE03"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE24",
+        "hits": [
+          "ICE24",
+          "ICE07",
+          "ICE40"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE26",
+        "hits": [
+          "ICE26",
+          "B01",
+          "ICE30"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE28",
+        "hits": [
+          "ICE28",
+          "ICE84",
+          "G02"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE29",
+        "hits": [
+          "ICE29",
+          "ICE82",
+          "ICE83"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE30",
+        "hits": [
+          "ICE30",
+          "ICE29",
+          "ICE32"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE31",
+        "hits": [
+          "ICE31",
+          "ICE53",
+          "ICE63"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE32",
+        "hits": [
+          "ICE32",
+          "ICE14",
+          "ICE52"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE35",
+        "hits": [
+          "ICE35",
+          "ICE55",
+          "ICE30"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE36",
+        "hits": [
+          "ICE36",
+          "ICE83",
+          "ICE81"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE37",
+        "hits": [
+          "ICE37",
+          "ICE48",
+          "ICE51"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE38",
+        "hits": [
+          "ICE38",
+          "ICE11",
+          "F04"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE39",
+        "hits": [
+          "ICE39",
+          "ICE62",
+          "G01"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "public_fts": {
+    "total": 22,
+    "top1": 22,
+    "top3": 22,
+    "cases": [
+      {
+        "target": "ICE02",
+        "hits": [
+          "ICE02",
+          "ICE86",
+          "ICE83"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE06",
+        "hits": [
+          "ICE06",
+          "ICE87",
+          "ICE40"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE07",
+        "hits": [
+          "ICE07",
+          "ICE43",
+          "ICE12"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE08",
+        "hits": [
+          "ICE08",
+          "ICE43",
+          "ICE67"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE10",
+        "hits": [
+          "ICE10",
+          "ICE89",
+          "ICE62"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE12",
+        "hits": [
+          "ICE12",
+          "ICE72",
+          "ICE83"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE13",
+        "hits": [
+          "ICE13",
+          "ICE42",
+          "ICE84"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE16",
+        "hits": [
+          "ICE16",
+          "ICE32",
+          "ICE86"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE19",
+        "hits": [
+          "ICE19",
+          "ICE55",
+          "ICE50"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE23",
+        "hits": [
+          "ICE23",
+          "ICE03"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE24",
+        "hits": [
+          "ICE24",
+          "ICE07",
+          "ICE65"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE26",
+        "hits": [
+          "ICE26",
+          "ICE36",
+          "ICE06"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE28",
+        "hits": [
+          "ICE28",
+          "ICE22",
+          "ICE84"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE29",
+        "hits": [
+          "ICE29",
+          "ICE83",
+          "ICE82"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE30",
+        "hits": [
+          "ICE30",
+          "ICE47",
+          "ICE88"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE31",
+        "hits": [
+          "ICE31",
+          "ICE43",
+          "ICE22"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE32",
+        "hits": [
+          "ICE32",
+          "ICE51",
+          "ICE49"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE35",
+        "hits": [
+          "ICE35",
+          "ICE30",
+          "ICE83"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE36",
+        "hits": [
+          "ICE36",
+          "ICE02",
+          "ICE27"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE37",
+        "hits": [
+          "ICE37",
+          "ICE48",
+          "ICE50"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE38",
+        "hits": [
+          "ICE38",
+          "ICE40",
+          "ICE05"
+        ],
+        "rank": 1
+      },
+      {
+        "target": "ICE39",
+        "hits": [
+          "ICE39",
+          "ICE62",
+          "ICE54"
+        ],
+        "rank": 1
+      }
+    ]
+  }
+}

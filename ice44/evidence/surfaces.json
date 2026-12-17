@@ -1,0 +1,318 @@
+{
+  "geometry": "4f21e8f7c051c9fd9b9ad8ec8e7aad4c8d8b435e221980600930ea38880d62cc",
+  "layers": [
+    {
+      "bodies": 3997,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 1,
+      "points": 192402
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 367,
+      "holes_by_centre": 6568,
+      "layer": 2,
+      "points": 416800
+    },
+    {
+      "bodies": 950,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 3,
+      "points": 476463
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 4,
+      "points": 407735
+    },
+    {
+      "bodies": 229,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 5,
+      "points": 461373
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 6,
+      "points": 398289
+    },
+    {
+      "bodies": 199,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 7,
+      "points": 465634
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 8,
+      "points": 382332
+    },
+    {
+      "bodies": 183,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 9,
+      "points": 370741
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 10,
+      "points": 375916
+    },
+    {
+      "bodies": 194,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 11,
+      "points": 370671
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 12,
+      "points": 368940
+    },
+    {
+      "bodies": 4,
+      "extra_bodies": 4216,
+      "holes_by_centre": 29387,
+      "layer": 13,
+      "points": 859286
+    },
+    {
+      "bodies": 3,
+      "extra_bodies": 4151,
+      "holes_by_centre": 28470,
+      "layer": 14,
+      "points": 829164
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 15,
+      "points": 373612
+    },
+    {
+      "bodies": 275,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 16,
+      "points": 334819
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 17,
+      "points": 390081
+    },
+    {
+      "bodies": 215,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 18,
+      "points": 300372
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 19,
+      "points": 393409
+    },
+    {
+      "bodies": 184,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 20,
+      "points": 282032
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 21,
+      "points": 378584
+    },
+    {
+      "bodies": 106,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 22,
+      "points": 312766
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 23,
+      "points": 393688
+    },
+    {
+      "bodies": 135,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 24,
+      "points": 253526
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 355,
+      "holes_by_centre": 5159,
+      "layer": 25,
+      "points": 408792
+    },
+    {
+      "bodies": 5,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 26,
+      "points": 928136
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 586,
+      "holes_by_centre": 10600,
+      "layer": 27,
+      "points": 304553
+    },
+    {
+      "bodies": 71,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 28,
+      "points": 246845
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 586,
+      "holes_by_centre": 10600,
+      "layer": 29,
+      "points": 304553
+    },
+    {
+      "bodies": 14,
+      "extra_bodies": 649,
+      "holes_by_centre": 15102,
+      "layer": 30,
+      "points": 446544
+    },
+    {
+      "bodies": 14,
+      "extra_bodies": 780,
+      "holes_by_centre": 17168,
+      "layer": 31,
+      "points": 534787
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 586,
+      "holes_by_centre": 10600,
+      "layer": 32,
+      "points": 304553
+    },
+    {
+      "bodies": 18,
+      "extra_bodies": 911,
+      "holes_by_centre": 18378,
+      "layer": 33,
+      "points": 527770
+    },
+    {
+      "bodies": 11,
+      "extra_bodies": 592,
+      "holes_by_centre": 14552,
+      "layer": 34,
+      "points": 419131
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 586,
+      "holes_by_centre": 10600,
+      "layer": 35,
+      "points": 304553
+    },
+    {
+      "bodies": 22,
+      "extra_bodies": 693,
+      "holes_by_centre": 11155,
+      "layer": 36,
+      "points": 402000
+    },
+    {
+      "bodies": 21,
+      "extra_bodies": 690,
+      "holes_by_centre": 11205,
+      "layer": 37,
+      "points": 402990
+    },
+    {
+      "bodies": 4,
+      "extra_bodies": 441,
+      "holes_by_centre": 11482,
+      "layer": 38,
+      "points": 367360
+    },
+    {
+      "bodies": 2,
+      "extra_bodies": 564,
+      "holes_by_centre": 10281,
+      "layer": 39,
+      "points": 299825
+    },
+    {
+      "bodies": 15,
+      "extra_bodies": 464,
+      "holes_by_centre": 11726,
+      "layer": 40,
+      "points": 375530
+    },
+    {
+      "bodies": 2,
+      "extra_bodies": 463,
+      "holes_by_centre": 11833,
+      "layer": 41,
+      "points": 371321
+    },
+    {
+      "bodies": 39,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 42,
+      "points": 319641
+    },
+    {
+      "bodies": 1,
+      "extra_bodies": 586,
+      "holes_by_centre": 11468,
+      "layer": 43,
+      "points": 342467
+    },
+    {
+      "bodies": 1061,
+      "extra_bodies": 0,
+      "holes_by_centre": 0,
+      "layer": 44,
+      "points": 63756
+    }
+  ],
+  "masks": "0f70d571a7290201e98ba7415fb8d2dc57e27ba8f966b321375b3f42a9287ec8",
+  "source": {
+    "profiles.tsv": "3f6f2300daa1ae78aeafb67631932a14e8788e7216329e45a06db2efc81ead11",
+    "special.tsv": "313f8ff459f337235201cc26c9edef27f63acbd66617bdf069a64b0d265619b8"
+  }
+}

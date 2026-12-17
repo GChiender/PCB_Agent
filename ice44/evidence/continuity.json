@@ -1,0 +1,28 @@
+{
+  "contacts": 873151,
+  "context": "334038ffc544138021a70e5c047f0271510c410472668d071aa9b0fdd28e3939",
+  "electrical_signoff": false,
+  "foreign_objects_by_net": 1451,
+  "foreign_overlaps": {
+    "AP": 67,
+    "AV": 307892,
+    "PP": 222,
+    "PW": 148
+  },
+  "graph": "aa942466a6bc96a5888732423088a9a4fb3d23bc3ff7d3cf6aa728e7791553b0",
+  "joined": 5182,
+  "layers": 44,
+  "named": 5182,
+  "objects": {
+    "A": 7990,
+    "P": 34292,
+    "V": 55673,
+    "W": 12115
+  },
+  "release": "BLOCKED",
+  "single_contact_unnamed": 655,
+  "split": 0,
+  "tsc_foreign": 0,
+  "tsc_joined": 2048,
+  "uncontacted_groups": 845
+}

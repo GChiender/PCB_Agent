@@ -1,0 +1,18 @@
+{
+  "chains": 224,
+  "edited": 6046,
+  "impedance_verified": false,
+  "layers": {
+    "24": 424,
+    "28": 4766,
+    "42": 856
+  },
+  "nets": 178,
+  "parent": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "parents": "e5d20b47907cbc7064a3b12ee56cf9263254858c078705ab6f39e6222d8401b7",
+  "release": "BLOCKED",
+  "revision": "S44-R9",
+  "source": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca",
+  "target_mm": 0.1143,
+  "threshold_mm": 0.11
+}

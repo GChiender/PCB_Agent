@@ -1,0 +1,469 @@
+{
+  "brd": "cfcd265881eef64772251e2d67f44f81c9eea7b9242ccb12b347ae78748b0c6d",
+  "entries": [
+    {
+      "layers": [
+        1,
+        4,
+        5
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 2,
+      "text_object": 313683,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        1,
+        8,
+        9
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 4,
+      "text_object": 212821,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        1,
+        10,
+        11
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 4,
+      "text_object": 1434675,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        1,
+        19,
+        20
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 8,
+      "text_object": 1435199,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        26,
+        6,
+        5
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 558,
+      "text_object": 352823,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        8,
+        7
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 554,
+      "text_object": 303662,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        10,
+        9
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 530,
+      "text_object": 352154,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        12,
+        11
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 528,
+      "text_object": 350571,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        17,
+        16
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 522,
+      "text_object": 354254,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        19,
+        18
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 524,
+      "text_object": 352292,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        21,
+        20
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 522,
+      "text_object": 354824,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        23,
+        22
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 516,
+      "text_object": 354513,
+      "tolerance_mil": 2,
+      "tsc": 512,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        26,
+        25,
+        24
+      ],
+      "measured_mm": null,
+      "nominal_mil": 4,
+      "quantity": 4,
+      "text_object": 1814648,
+      "tolerance_mil": 2,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    {
+      "layers": [
+        44,
+        6,
+        5
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 12,
+      "text_object": 351515,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        8,
+        7
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 16,
+      "text_object": 355637,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        10,
+        9
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 2,
+      "text_object": 355123,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        12,
+        11
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 8,
+      "text_object": 355858,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        17,
+        16
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 6,
+      "text_object": 355684,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        19,
+        18
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 4,
+      "text_object": 1474803,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        21,
+        20
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 2,
+      "text_object": 1814650,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    {
+      "layers": [
+        44,
+        25,
+        24
+      ],
+      "measured_mm": null,
+      "nominal_mil": 7,
+      "quantity": 4,
+      "text_object": 1814652,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    }
+  ],
+  "graphics": [
+    1,
+    10
+  ],
+  "groups": {
+    "1": {
+      "marked": 18,
+      "nominal_mil": 7,
+      "tables": 4,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    },
+    "26": {
+      "marked": 4258,
+      "nominal_mil": 4,
+      "tables": 9,
+      "tolerance_mil": 2,
+      "tsc": 4096,
+      "window_mm": [
+        0.0508,
+        0.1524
+      ]
+    },
+    "44": {
+      "marked": 54,
+      "nominal_mil": 7,
+      "tables": 8,
+      "tolerance_mil": 5,
+      "tsc": 0,
+      "window_mm": [
+        0.0508,
+        0.3048
+      ]
+    }
+  },
+  "machining_approved": false,
+  "marks": "09107e9d58d84d72664d814c4d14025b71d84287bfa3e9e289b14bbaae5e49e3",
+  "material_rows_in_reader": 0,
+  "measured_mm": null,
+  "metadata": {
+    "assigned_stack": null,
+    "drawing_classes": {
+      "Board Geometry": 4,
+      "Manufacturing": 4,
+      "Package Geometry": 3,
+      "Package Keepin": 1,
+      "Package Keepout": 3,
+      "Route Keepin": 1
+    },
+    "material_defaults_mil": {
+      "COPPER": 1.2,
+      "FR-4": 8.0
+    },
+    "stackup_verified": false
+  },
+  "reader": "f38fb8f48031eb78d654a78a79453e580b634f93",
+  "related_notes": {
+    "capability": [
+      1435458,
+      1435451,
+      1435457
+    ],
+    "copper_request": 299871,
+    "default_finished_size": [
+      307847,
+      1267658
+    ],
+    "flatness": [
+      1435459,
+      2002169,
+      78754
+    ],
+    "general_class": [
+      349229,
+      1267057,
+      1435461
+    ],
+    "permitted_internal_removal": 787751,
+    "plug_condition": 1864784,
+    "press_fit": [
+      365849,
+      1434670,
+      1267827,
+      1435460
+    ],
+    "pth_minimum": [
+      356233,
+      355903
+    ],
+    "requires_gerber_inputs": [
+      1436598,
+      307871
+    ],
+    "resin_dk": 1814644,
+    "teardrop": [
+      362886,
+      1112599,
+      1812011
+    ],
+    "unassigned_tolerance": 1841606
+  },
+  "release": "BLOCKED",
+  "tsv": "22d24f228af985e69379878e04a7d3b6365194312dc8412ba4b5d9e20201894f"
+}

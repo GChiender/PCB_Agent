@@ -1,0 +1,99 @@
+{
+  "cases": {
+    "10": {
+      "hole_progress": {
+        "55918": 371
+      },
+      "object_count": 967783,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "d2fabcb76708dc2c22f4f37d68a6b8fecdfb0d41bf7230eb555c84610ab6460a",
+      "reports": 632
+    },
+    "11": {
+      "hole_progress": {
+        "55918": 366
+      },
+      "object_count": 967644,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "1c3ba9c9236e1bccf2667c18bc82e3b41d631577a204b555f9fd1fa5c0cc8d1f",
+      "reports": 621
+    },
+    "12": {
+      "hole_progress": {
+        "55918": 358,
+        "967644": 1
+      },
+      "object_count": 967644,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "c2b07a946725e3da6d0ee639ccb401898069a5f909480c94e64b1fe2f21e9fb3",
+      "reports": 621
+    },
+    "4": {
+      "hole_progress": {
+        "55918": 348
+      },
+      "object_count": 989365,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "91824001230f4390112fe2d9de90a993593e036bcbbd3dad50bd538c7672d4f1",
+      "reports": 6700
+    },
+    "5": {
+      "hole_progress": {
+        "55918": 317
+      },
+      "object_count": 967690,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "c3ed66b57ec1ad7ac7ed1d0f6fe90c26775a6c5a43c8a8fa0f306cb1491c744c",
+      "reports": 6692
+    },
+    "6": {
+      "hole_progress": {
+        "55918": 342
+      },
+      "object_count": 967782,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "bdb02f6bf9b33314c8a30cb21f7db2d6e115982a9b515b16b1d7180b08cb3c02",
+      "reports": 6690
+    },
+    "7": {
+      "hole_progress": {
+        "55918": 379
+      },
+      "object_count": 967783,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "9550821f3dc8e1284f2939600b47e0c3c6ca2b5ecbfa9d4a77c00d44fe82d2c9",
+      "reports": 6690
+    },
+    "8": {
+      "hole_progress": {
+        "55918": 361
+      },
+      "object_count": 967783,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "59bcde947a7a958f47d3967bd67168731185007c5350f1a77629b609fb0c2656",
+      "reports": 6678
+    },
+    "9": {
+      "hole_progress": {
+        "55918": 370
+      },
+      "object_count": 967783,
+      "paired_holes": 621,
+      "polygons": 14,
+      "raw": "4a1a64642e2c1d3c24f0b7bb95389250e21573b0f06079199ed22dbb2ee5ce33",
+      "reports": 632
+    }
+  },
+  "executor_sha256": "a4964c61cbfbe553e9d51f71bc56742928dc645b3a8ca3f7d2c91046439be728",
+  "filter": "All objects first, then a set of round bores before the pair assertion",
+  "release": "BLOCKED",
+  "rules_sha256": "7447ce9cb524fe1c23e165f61ea8e0e6f79ddd16142c4d3fdabb46b06b50f430"
+}

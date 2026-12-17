@@ -22,3 +22,12 @@ output/*
 !output/lowpass/
 !output/button/
 !output/divider/
+
+# Private IceCube source copies, derived models and restored review packets.
+/Review/
+IceCube-S44-review.zip
+S44-R[0-9]*.lht
+S44-R[0-9]*.step
+S44-R[0-9]*.glb
+icesmb.brd
+Meta_IceCube_design_package_*.zip

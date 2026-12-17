@@ -1,0 +1,208 @@
+{
+  "changes": "a3aa923a8a8c428cffcaaf1f447c02686d989ce763bfecb9c95fcf4712b3236f",
+  "edited": 4732,
+  "layers": {
+    "5": 908,
+    "9": 1863,
+    "11": 1961
+  },
+  "pairs": [
+    {
+      "after_mm": 0.080640691,
+      "before_mm": 0.07582829,
+      "layer": 5,
+      "legs": [
+        {
+          "after_mm": 23.606521356,
+          "before_mm": 23.606520463,
+          "change_mm": 8.93e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.107842,
+          "movement_mm": 0.002540496,
+          "no_compensation_mm": 0.00154335,
+          "vertices": 170
+        },
+        {
+          "after_mm": 23.614105073,
+          "before_mm": 23.614104154,
+          "change_mm": 9.19e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.160271,
+          "movement_mm": 0.002540657,
+          "no_compensation_mm": -0.010527907,
+          "vertices": 332
+        }
+      ],
+      "names": [
+        "C_TH6_PCIE_TXP_0",
+        "C_TH6_PCIE_TXN_0"
+      ],
+      "no_compensation_mm": 0.080366226
+    },
+    {
+      "after_mm": 0.080439541,
+      "before_mm": 0.075785754,
+      "layer": 5,
+      "legs": [
+        {
+          "after_mm": 27.858857487,
+          "before_mm": 27.858857645,
+          "change_mm": -1.58e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.017025,
+          "movement_mm": 0.002540549,
+          "no_compensation_mm": 0.00355417,
+          "vertices": 113
+        },
+        {
+          "after_mm": 27.846210724,
+          "before_mm": 27.846212827,
+          "change_mm": -2.103e-06,
+          "fixed": 3,
+          "max_rotation_deg": 1.15528,
+          "movement_mm": 0.002540432,
+          "no_compensation_mm": -0.01389445,
+          "vertices": 297
+        }
+      ],
+      "names": [
+        "C_TH6_PCIE_TXN_1",
+        "C_TH6_PCIE_TXP_1"
+      ],
+      "no_compensation_mm": 0.08043921
+    },
+    {
+      "after_mm": 0.080860511,
+      "before_mm": 0.075783553,
+      "layer": 9,
+      "legs": [
+        {
+          "after_mm": 225.928706054,
+          "before_mm": 225.928707259,
+          "change_mm": -1.206e-06,
+          "fixed": 3,
+          "max_rotation_deg": 1.107746,
+          "movement_mm": 0.00254054,
+          "no_compensation_mm": 0.000632072,
+          "vertices": 391
+        },
+        {
+          "after_mm": 225.928902473,
+          "before_mm": 225.92890387,
+          "change_mm": -1.398e-06,
+          "fixed": 3,
+          "max_rotation_deg": 1.209618,
+          "movement_mm": 0.002540605,
+          "no_compensation_mm": -0.010743609,
+          "vertices": 610
+        }
+      ],
+      "names": [
+        "SCM_PCIE_TH6_TX2_N",
+        "SCM_PCIE_TH6_TX2_P"
+      ],
+      "no_compensation_mm": 0.080860511
+    },
+    {
+      "after_mm": 0.080893547,
+      "before_mm": 0.075818944,
+      "layer": 9,
+      "legs": [
+        {
+          "after_mm": 210.345572845,
+          "before_mm": 210.345571972,
+          "change_mm": 8.73e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.055247,
+          "movement_mm": 0.002540314,
+          "no_compensation_mm": 0.003212953,
+          "vertices": 316
+        },
+        {
+          "after_mm": 210.338062622,
+          "before_mm": 210.3380618,
+          "change_mm": 8.23e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.153628,
+          "movement_mm": 0.002540429,
+          "no_compensation_mm": -0.014409672,
+          "vertices": 552
+        }
+      ],
+      "names": [
+        "SCM_PCIE_TH6_TX3_N",
+        "SCM_PCIE_TH6_TX3_P"
+      ],
+      "no_compensation_mm": 0.080893547
+    },
+    {
+      "after_mm": 0.080883946,
+      "before_mm": 0.075809599,
+      "layer": 11,
+      "legs": [
+        {
+          "after_mm": 225.469219565,
+          "before_mm": 225.469219898,
+          "change_mm": -3.32e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.11264,
+          "movement_mm": 0.002540399,
+          "no_compensation_mm": 0.000503024,
+          "vertices": 397
+        },
+        {
+          "after_mm": 225.470152974,
+          "before_mm": 225.47015403,
+          "change_mm": -1.056e-06,
+          "fixed": 3,
+          "max_rotation_deg": 1.182103,
+          "movement_mm": 0.002540574,
+          "no_compensation_mm": -0.011475166,
+          "vertices": 542
+        }
+      ],
+      "names": [
+        "SCM_PCIE_TH6_TX1_N",
+        "SCM_PCIE_TH6_TX1_P"
+      ],
+      "no_compensation_mm": 0.080883946
+    },
+    {
+      "after_mm": 0.080711971,
+      "before_mm": 0.075636691,
+      "layer": 11,
+      "legs": [
+        {
+          "after_mm": 223.806055497,
+          "before_mm": 223.80605584,
+          "change_mm": -3.43e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.109399,
+          "movement_mm": 0.002540528,
+          "no_compensation_mm": 0.000677668,
+          "vertices": 415
+        },
+        {
+          "after_mm": 223.801462469,
+          "before_mm": 223.801461794,
+          "change_mm": 6.75e-07,
+          "fixed": 3,
+          "max_rotation_deg": 1.155314,
+          "movement_mm": 0.002540627,
+          "no_compensation_mm": -0.010676418,
+          "vertices": 611
+        }
+      ],
+      "names": [
+        "SCM_PCIE_TH6_TX0_N",
+        "SCM_PCIE_TH6_TX0_P"
+      ],
+      "no_compensation_mm": 0.080711971
+    }
+  ],
+  "parent": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c",
+  "release": "BLOCKED",
+  "revision": "S44-R8",
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "timing_signoff": false
+}

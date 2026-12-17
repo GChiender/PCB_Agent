@@ -1,0 +1,35 @@
+{
+  "details": "c7cf7400e2e1647d0729e995166a0f9692fa7e3f9be47f1921cba98e29b47d71",
+  "devices": 165,
+  "dnp": 64,
+  "electrical_signoff": false,
+  "erc_findings": 0,
+  "footprints": false,
+  "kicad": "9.0.9",
+  "model": "S44-R12",
+  "negative": {
+    "erc_findings": 0,
+    "rejected": true,
+    "swapped": [
+      "PL3220.3",
+      "PL3221.3"
+    ]
+  },
+  "nets": 150,
+  "pages": 5,
+  "printed": 32,
+  "project": {
+    "Core.kicad_pro": "ba713851086cefca1cd73a9f295c6fd063077e06696a7ec4c12cf07d5b633fbf",
+    "Core.kicad_sch": "858e03fcaca4f398f4e726cee4d3c5664a5c5c79e59efacc0b46e583ad0df1b9",
+    "Core.kicad_sym": "7be8d8ce7550abdc4e90b8ebfd5b64561d90042ac905859d1f17586c04957bc1",
+    "Power01.kicad_sch": "583945e713796e7bc4bcf9f338a6308a6f314c4e0916f1e48ea23384322ce7a4",
+    "Power02.kicad_sch": "8edee5718b95a108a16c006adda5a96f912111fdea2473103e24886978f0773b",
+    "Power03.kicad_sch": "e2d39fd85f4e08f821b01c74d50ddeb845f421494a4be907958c800f96a9dbe4",
+    "Power04.kicad_sch": "3fad47142a655a75d5c84ebd4faaeefdfdc5aef3c007ab888d8b5472107bd4f2",
+    "sym-lib-table": "67f303f1235b1ee219048c5a732a4380e747ac22fe7437e554b679567be9b381"
+  },
+  "release": "BLOCKED",
+  "scope": "Core PWM, selected switch pins, RC options and 4-terminal connectivity only",
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "terminals": 1144
+}

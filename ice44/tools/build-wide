@@ -1,0 +1,68 @@
+#!/bin/bash
+# Isolated pcb-rnd 3.0.3 headless training build. No sudo, no system install.
+set -euo pipefail
+export LC_ALL=C
+[[ $# == 1 || $# == 2 ]] || { echo "usage: $0 NEW_DIR [DEB_CACHE]" >&2; exit 2; }
+here=$(cd "$(dirname "$0")" && pwd -P)
+base=$(realpath -m "$1")
+cache=""
+if [[ $# == 2 ]]; then cache=$(realpath -e "$2"); fi
+[[ "$base" =~ ^/[A-Za-z0-9_./+-]+$ && $(uname -m) == x86_64 ]] || exit 2
+mkdir -m 700 "$base"
+cd "$base"
+mkdir eda runhome
+while read -r sha path; do
+  file=${path##*/}
+  if [[ "$cache" ]]; then
+    cp -- "$cache/$file" "$file"
+  else
+    curl --fail --location --proto '=https' --max-time 90 --retry 2 \
+      -o "$file" "https://archive.ubuntu.com/ubuntu/$path"
+  fi
+  printf '%s  %s\n' "$sha" "$file" | sha256sum -c -
+  if [[ "$file" == *.deb ]]; then dpkg-deb -x "$file" eda; fi
+done <"$here/ubuntu.sha256"
+tar -xjf pcb-rnd_3.0.3.orig.tar.bz2
+export LIBRND_PREFIX=$base/eda/usr
+export CPATH=$LIBRND_PREFIX/include
+export LIBRARY_PATH=$LIBRND_PREFIX/lib:$LIBRND_PREFIX/lib/x86_64-linux-gnu
+export LD_LIBRARY_PATH=$LIBRARY_PATH
+export PATH=$LIBRND_PREFIX/bin:/usr/bin:/bin:$PATH
+sed -i "s|^LIBRND_PREFIX=.*|LIBRND_PREFIX=$LIBRND_PREFIX|" "$LIBRND_PREFIX/share/librnd3/librnd.mak"
+cd pcb-rnd-3.0.3
+if [[ -n "${S44_OBSERVE:-}" ]]; then
+  python3 "$here/../observe.py" "$S44_OBSERVE"
+fi
+sed -i -E 's/^(#define PCB_MAX_LAYER +)38 /\196 /' src/globalconst.h
+grep -E '^#define PCB_MAX_LAYER +96 ' src/globalconst.h
+./configure --prefix="$base/wide" --all=disable --buildin-io_lihata --buildin-io_tedax --buildin-drc_query --buildin-query --buildin-report --buildin-export_stat --buildin-export_svg --buildin-export_bom --buildin-export_xy --buildin-export_gerber --buildin-export_excellon --buildin-lib_compat_help --buildin-lib_netmap --buildin-lib_polyhelp --buildin-propedit --buildin-act_read --buildin-fp_fs
+make -j4
+make install
+cd "$base"
+if [[ -d wide/lib/pcb-rnd/plugins ]]; then
+  mv wide/lib/pcb-rnd/{plugins,desktop-plugins}
+fi
+ln -s "$base/pcb-rnd-3.0.3/font/default_arc.lht" runhome/default_font
+python3 - <<'PY'
+from pathlib import Path
+import re
+p=Path('wide/etc/pcb-rnd/conf_core.lht')
+s=p.read_text()
+a=s.index('li:layer = {')+len('li:layer = {')
+b=s.index('\n\t\t\t\t}',a)
+colors=re.findall(r'\{#[0-9a-f]{6}\}',s[a:b])
+if len(colors)<8:
+    raise ValueError('unknown palette')
+p.write_text(s[:a]+''.join('\n\t\t\t\t\t'+';'.join(colors[:8])+';' for _ in range(12))+s[b:])
+PY
+cat >pcb44 <<'EOF'
+#!/bin/sh
+set -eu
+base=$(dirname "$(realpath "$0")")
+export LD_LIBRARY_PATH=$base/eda/usr/lib:$base/eda/usr/lib/x86_64-linux-gnu
+export HOME=$base/runhome
+cd "$base/runhome"
+exec "$base/wide/bin/pcb-rnd" "$@"
+EOF
+chmod 700 pcb44
+"$base/pcb44" --version

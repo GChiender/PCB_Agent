@@ -1,0 +1,18 @@
+{
+  "bom-details.json": "a96a4ea5aa2ec7677a1d7b5bebb5be5b3a09c9abc26ae14cdc632cfc90d4c714",
+  "mechanical.json": "c01b356c2dfb96e3ffa07f8e093228694c9fa3f8f726e644abdd4a070b9d722e",
+  "reference.json": "6b652a9b7d6534e0b21be08461849a5dc6654d8560ff1f1ad4bc3ab700432f2b",
+  "tables/charts.tsv": "c7e67861effa27cc46c4bf412688ba623f7a8b1bca1d50dab803e54122bfa1be",
+  "tables/components.tsv": "222cdc5a0b33af7ea80dbf770d1d27195ef533c67b712e0ad9d787192f1f28cc",
+  "tables/cutouts.tsv": "8b7b7ae17d6f91ae52631fb42e0239df0555574c6f6b3dff328955e49f0c65a0",
+  "tables/edges.tsv": "b9992568f583cf548b432fd488bd06540e526713ddb5962a3eefd670077cad26",
+  "tables/layers.tsv": "c3dea15c51c369a1815aad0916bcb9db172220eda0dfce3e7cef8238a48c2682",
+  "tables/nets.tsv": "71ac7bc0d2eb316215428844be2e6e7e7c2484bfd7a78bd186c35ba419cd6fb4",
+  "tables/pads.tsv": "e00e199012c4d1d1d49346294d71023d5cfc059fd0b3c1250cad6cc919973494",
+  "tables/pins.tsv": "aec4eae93447d2e14ea06c4f336025e6ca280396a8f22359a50cda3312ec0862",
+  "tables/poses.tsv": "363077f199ef648816963e98c6e42db516c379f9bb9ca02f72774188aa783e83",
+  "tables/regions.tsv": "a49a717aea6b65424ef92ebac76bee86d6d7203c8fefca8e19fce54f405bb670",
+  "tables/traces.tsv": "3a1e0f99108e106879b36fe72c69fd78cc455963ba47135e8ea1b65f75a8f315",
+  "tables/vias.tsv": "1ec75cb634bb57120bce029a5363e12dfe5609134c4f68f2cd1e54f3ee33c7c7",
+  "tsc.json": "a3604c5c65c404b0424a99d24dafe4083f1bbefa60d739994f92103b680e91d9"
+}

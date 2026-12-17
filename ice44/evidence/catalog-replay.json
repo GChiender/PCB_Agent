@@ -1,0 +1,95 @@
+{
+  "alternate_rejected": true,
+  "alternate_version": 3053004,
+  "alternative": "199124f2a58fc9298742565a567685fe5b3701572a206254168bcbb03c7300c3",
+  "differing_byte_offset": [
+    99
+  ],
+  "primary_version": 3053002,
+  "registered": "c39eaccf58cc03a0c08e5feee7f7805ac98af5f64def7d61e826034191b8f7e1",
+  "release": "BLOCKED",
+  "repeat": "c39eaccf58cc03a0c08e5feee7f7805ac98af5f64def7d61e826034191b8f7e1",
+  "source": "https://www.sqlite.org/fileformat.html",
+  "tables": {
+    "added": {
+      "rows": 3,
+      "values": "22b78048b50aadf8659ad9cfaa5cc713aaa21bdf076267e255339086b301efff"
+    },
+    "body": {
+      "rows": 110073,
+      "values": "091d02b73d6a0e807254d7cec90129e720b1df6017c6b46c2e84f7c48e89f8cf"
+    },
+    "density": {
+      "rows": 44,
+      "values": "6f534d85ebc472f49f691adf1ef44158919df3be733589bb7431e612b6c26944"
+    },
+    "edits": {
+      "rows": 4737,
+      "values": "d0394ec77e218a4422d2e52cb1afab809d7274a0dd09324359bdcec23fb05ab3"
+    },
+    "exceptions": {
+      "rows": 9436,
+      "values": "17505ce8255059ff6f1785ad22d468cb94a149ffd1c591212bb771c9b2586425"
+    },
+    "finding": {
+      "rows": 621,
+      "values": "46ae363a9cb31d4e98d9a68557a3aa25f643fbd72c888f8b6a33afad69c851de"
+    },
+    "legend": {
+      "rows": 34292,
+      "values": "38d2562c24fdb8a88cc1ff961b60eea77788bffd60f5fc28989bfd8ab7d2aed9"
+    },
+    "meta": {
+      "rows": 22,
+      "values": "5c0edcf1c6c539520a0d0d116ee3880ed5175f6da346b09a66d959bd52ab7d76"
+    },
+    "network": {
+      "rows": 5850,
+      "values": "95357c72739072f2f08be5a6b078fe007851109b3e6f399a4272b6ed296b7720"
+    },
+    "object": {
+      "rows": 1242,
+      "values": "06d8596af2dd5c7a358a0798db736da4b6cfd0fb5688cc9c79a543b2e19ebc58"
+    },
+    "pair_delta": {
+      "rows": 1024,
+      "values": "a01d9f17fd3d00c56185a151cc163d289dba89c0969f7da67b20913be899e655"
+    },
+    "parent": {
+      "rows": 175975,
+      "values": "488cf6cfe753cca1bb5cb913a619f91ab129d695c051e8dc0ea0972f793059a6"
+    },
+    "projection": {
+      "rows": 95,
+      "values": "7daf7f07b4923f31860ab12a0d7fde556b33da5d0f468914c65c4fabbbadc0e8"
+    },
+    "recess": {
+      "rows": 4330,
+      "values": "4cd71bf568d711d667df5c7fe00860787e2296b546a604126c8dc04675705c42"
+    },
+    "resized": {
+      "rows": 6046,
+      "values": "519cf80fad51aecdd97febcb13a311a53e66b49e8024c36ab2efae6ab917291f"
+    },
+    "retired": {
+      "rows": 207,
+      "values": "cc745452c2435a23c7f3f37caeb5e038bb338f40d78d7649788afd0f15d9a3ac"
+    },
+    "sides": {
+      "rows": 1242,
+      "values": "7ca1d162852549f87354334d9009ef55b5858b2521df35716d3c1f4cd718c1b5"
+    },
+    "signal": {
+      "rows": 2144,
+      "values": "a187b671739513424d7d1b636438e375545c3f10ed754553235e583209814fd1"
+    },
+    "supply": {
+      "rows": 592,
+      "values": "afd16b4142d5ddda9b5b8c2176eaadb2d183280376614e39d8002081dc892d4a"
+    },
+    "web": {
+      "rows": 88,
+      "values": "c30a3378eaf0237fab9e9818b0ca1007d01d96dcf42f93c0948ef24871ff666a"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "additions": 1,
+  "bodies": 110212,
+  "circuits": 5837,
+  "findings": 632,
+  "lines": 175975,
+  "networks": 5850,
+  "objects": 1264,
+  "pages": 43,
+  "pins": 34292,
+  "release": "BLOCKED",
+  "revision": "S44-R9",
+  "segments": 59727,
+  "sha256": "dc9d038a1509e5996d09288c5cd8abff0a3147696d9537ea32b9a900d11a3445",
+  "signals": 2144,
+  "sources": {
+    "R9": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca",
+    "clock": "63e08e15ed37e91343a6476afb1b8ae158a3a6926776ed4e81d73f4e47e1e0f0",
+    "contacts": "05e3da87f0b46383aeb218033274f0347f3475a49a78968d5e56d9c39c0b1c91",
+    "edits": "a3aa923a8a8c428cffcaaf1f447c02686d989ce763bfecb9c95fcf4712b3236f",
+    "index": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+    "locations": "bd18cfcbfef5e1d49544ee76b0d87e28b31a0d90ec93b968a9868437919b5f52",
+    "parents": "e5d20b47907cbc7064a3b12ee56cf9263254858c078705ab6f39e6222d8401b7",
+    "whole": "4a1a64642e2c1d3c24f0b7bb95389250e21573b0f06079199ed22dbb2ee5ce33",
+    "widen": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca"
+  },
+  "thin_lines": 0,
+  "thin_origins": {},
+  "widened": 6046
+}

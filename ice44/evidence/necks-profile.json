@@ -1,0 +1,51 @@
+{
+  "affected_named": 46,
+  "affected_tsc": 0,
+  "covering_objects": {
+    "A": 80,
+    "AP": 1515
+  },
+  "details": "75fb38eb5371e054d5f2b405af9743486ecfb66d369b97577a9570eae34509ed",
+  "graph": "6ae52ac83886439d8a1f626f9dc4126c953e0f93a4df687655fd4225a1029e84",
+  "inward_per_object_mm": 0.0127,
+  "lost_types": {
+    "AA": 207,
+    "AV": 22,
+    "PV": 159,
+    "VV": 149488,
+    "VW": 3
+  },
+  "markers_covered": 1595,
+  "markers_uncovered": 0,
+  "mode": "barrel",
+  "model": "R6",
+  "quad_segs": 8,
+  "release": "BLOCKED",
+  "removed": 149879,
+  "separated_nets": 1,
+  "summary": {
+    "contacts": 716718,
+    "electrical_signoff": false,
+    "foreign_objects_by_net": 0,
+    "foreign_overlaps": {},
+    "joined": 5181,
+    "layers": 44,
+    "named": 5182,
+    "objects": {
+      "A": 9249,
+      "P": 34292,
+      "V": 55673,
+      "W": 12115
+    },
+    "release": "BLOCKED",
+    "single_contact_unnamed": 655,
+    "split": 1,
+    "tsc_foreign": 0,
+    "tsc_joined": 2048,
+    "uncontacted_groups": 2104
+  },
+  "types_split": {
+    "A": 32
+  },
+  "vanished": 0
+}

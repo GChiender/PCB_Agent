@@ -1,0 +1,917 @@
+{
+  "index": {
+    "version": "pcb-1/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "model": "intfloat/multilingual-e5-small",
+    "dim": 384,
+    "cards": 202,
+    "source_sha256": "1df37bab1d89e985452cffa0cf1e940a059bbddf44bdba90bb97d906b3236ef4",
+    "retrieval": "FTS5/BM25 + E5 cosine + RRF(60) + numeric token bonus",
+    "refs": {
+      "video": 31,
+      "doc": 337,
+      "lab": 346
+    }
+  },
+  "scope": "自拟检索回归，不计作盲测或工程验收",
+  "probes": 89,
+  "top1": 89,
+  "top3": 89,
+  "validated_refs": 291,
+  "cases": [
+    {
+      "question": "IceCube 交换主板和外置光模块怎么分工",
+      "target": "ICE01",
+      "hits": [
+        "ICE01",
+        "ICE24",
+        "ICE09"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "IceCube 44层 N+M 厚度和表面处理",
+      "target": "ICE02",
+      "hits": [
+        "ICE02",
+        "ICE56",
+        "ICE59"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "340m 是板上差分对的长度吗",
+      "target": "ICE03",
+      "hits": [
+        "ICE03",
+        "ICE17",
+        "USB32"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "S44 题面答卷怎么防止盲测泄漏",
+      "target": "ICE04",
+      "hits": [
+        "ICE04",
+        "ICE26",
+        "ICE27"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "S44 只改反焊盘能否解决 2048 次 DRC 冲突",
+      "target": "ICE05",
+      "hits": [
+        "ICE05",
+        "D01",
+        "ICE29"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "pcb-rnd 只看到 26 层如何检查叠层",
+      "target": "ICE06",
+      "hits": [
+        "ICE06",
+        "B08",
+        "ICE02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "U1.EG113 到 J17.A2 走 TSC00_TD0P 吗",
+      "target": "ICE07",
+      "hits": [
+        "ICE07",
+        "USB26",
+        "D04"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "IceCube 网名极性反了 lane remap",
+      "target": "ICE08",
+      "hits": [
+        "ICE08",
+        "ICE43",
+        "D04"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "SMB 的 TX RX 哪些层用来收发",
+      "target": "ICE09",
+      "hits": [
+        "ICE09",
+        "USB27",
+        "USB08"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "翻面的 285 个镜像孔跨哪些层",
+      "target": "ICE10",
+      "hits": [
+        "ICE10",
+        "M02",
+        "ICE60"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "钻孔表里有多少测试标记不能算孔",
+      "target": "ICE11",
+      "hits": [
+        "ICE11",
+        "ICE10",
+        "ICE86"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "L26 背钻 MNC 和残桩 MFG_STUB",
+      "target": "ICE12",
+      "hits": [
+        "ICE12",
+        "ICE68",
+        "B09"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "SG 回流地孔离信号孔多远",
+      "target": "ICE13",
+      "hits": [
+        "ICE13",
+        "ICE42",
+        "ICE30"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "地平面窗口交叠总数相同够不够",
+      "target": "ICE14",
+      "hits": [
+        "ICE14",
+        "ICE32",
+        "ICE49"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R3E 为什么 DRC 通过还有同层电源间距问题",
+      "target": "ICE15",
+      "hits": [
+        "ICE15",
+        "USB35",
+        "ICE05"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R3F 重布线占了多少米",
+      "target": "ICE16",
+      "hits": [
+        "ICE16",
+        "ICE15",
+        "D01"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "差分 skew 等长偏斜最大值和传播延时",
+      "target": "ICE17",
+      "hits": [
+        "ICE17",
+        "ICE65",
+        "USB32"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R3F 对内最小间距 0.08072 是否能送厂",
+      "target": "ICE18",
+      "hits": [
+        "ICE18",
+        "ICE17",
+        "USB35"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "90 个 STEP 孔位和 64 处固定孔怎样去重",
+      "target": "ICE19",
+      "hits": [
+        "ICE19",
+        "ICE55",
+        "Q64"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "ME103 ME104 板边地环越界",
+      "target": "ICE20",
+      "hits": [
+        "ICE20",
+        "P04",
+        "H02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "139 个偏心焊盘的镜像和旋转怎么校验",
+      "target": "ICE21",
+      "hits": [
+        "ICE21",
+        "M02",
+        "F03"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "对照版里异形焊盘和槽孔如何简化",
+      "target": "ICE22",
+      "hits": [
+        "ICE22",
+        "G02",
+        "P02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "BOM 07 与 08 的 BCM78914B0KFRBG 如何选",
+      "target": "ICE23",
+      "hits": [
+        "ICE23",
+        "ICE24",
+        "G03"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "J17 在 BOM 找不到，线束 F0801 归谁",
+      "target": "ICE24",
+      "hits": [
+        "ICE24",
+        "USB50",
+        "G03"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Rongchun Zhou 和 Reza Niazmand 介绍的机内线束",
+      "target": "ICE25",
+      "hits": [
+        "ICE25",
+        "ICE03",
+        "USB50"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "IceCube 能否让资深工程师签核并直接投板",
+      "target": "ICE26",
+      "hits": [
+        "ICE26",
+        "ICE25",
+        "ICE22"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "同名同坐标两个孔如何避免连通假通过",
+      "target": "ICE27",
+      "hits": [
+        "ICE27",
+        "M03",
+        "ICE63"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "SH173X069_NSM 铜形和镀覆长槽怎么还原",
+      "target": "ICE28",
+      "hits": [
+        "ICE28",
+        "ICE84",
+        "ICE46"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "307892 次异网过孔覆盖是否说明原板短路",
+      "target": "ICE29",
+      "hits": [
+        "ICE29",
+        "ICE30",
+        "ICE82"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "XP0R8V_PT_VDDC_2 孔心压线如何修订",
+      "target": "ICE30",
+      "hits": [
+        "ICE30",
+        "USB06",
+        "ICE19"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "21675 块碎铜孤岛能删吗",
+      "target": "ICE31",
+      "hits": [
+        "ICE31",
+        "R02",
+        "ICE53"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "TSC46_RD3N 投影待查的原因",
+      "target": "ICE32",
+      "hits": [
+        "ICE32",
+        "ICE30",
+        "ICE49"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R5 的 8131 个铜区是否都回读了",
+      "target": "ICE33",
+      "hits": [
+        "ICE33",
+        "ICE39",
+        "ICE31"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "两只端子间有哪些换层路径可以走查",
+      "target": "ICE34",
+      "hits": [
+        "ICE34",
+        "ICE38",
+        "B07"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "TSC05_TD1N 为什么需要重画",
+      "target": "ICE35",
+      "hits": [
+        "ICE35",
+        "R02",
+        "ICE65"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "两个叠孔俯视图相交 621 对怎么处理",
+      "target": "ICE36",
+      "hits": [
+        "ICE36",
+        "ICE83",
+        "ICE60"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "PCIe 临界净距弦高误差",
+      "target": "ICE37",
+      "hits": [
+        "ICE37",
+        "ICE48",
+        "USB14"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "如何核对 4096 引脚的实际换层路径",
+      "target": "ICE38",
+      "hits": [
+        "ICE38",
+        "ICE34",
+        "B07"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R6 索引 660076 和全板 836345 段对照",
+      "target": "ICE39",
+      "hits": [
+        "ICE39",
+        "ICE44",
+        "ICE66"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "KiCad 17 页互连原理图怎么找 J17",
+      "target": "ICE40",
+      "hits": [
+        "ICE40",
+        "S03",
+        "ICE07"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "9436 个无盘层过孔用统一盘径会怎样",
+      "target": "ICE41",
+      "hits": [
+        "ICE41",
+        "ICE62",
+        "USB33"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "候选接地孔与上下两片地铜的 12288 次接触怎么核对",
+      "target": "ICE42",
+      "hits": [
+        "ICE42",
+        "ICE61",
+        "ICE41"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "互换一对正负网名后 ERC 仍为零如何发现错脚",
+      "target": "ICE43",
+      "hits": [
+        "ICE43",
+        "ICE77",
+        "D04"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "655 条全局标签悬空从哪来",
+      "target": "ICE44",
+      "hits": [
+        "ICE44",
+        "S04",
+        "ICE31"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "U25.3 经过哪几个器件接到 U1.DF100",
+      "target": "ICE45",
+      "hits": [
+        "ICE45",
+        "ICE80",
+        "Q42"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "0.0254 mm 端点内缩到零怎么验证",
+      "target": "ICE46",
+      "hits": [
+        "ICE46",
+        "ICE05",
+        "ICE56"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "U1.E99 怎样补强接地搭接",
+      "target": "ICE47",
+      "hits": [
+        "ICE47",
+        "ICE54",
+        "ICE80"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "六对 PCIe 分开后最小净距 0.080439541 怎么算",
+      "target": "ICE48",
+      "hits": [
+        "ICE48",
+        "ICE37",
+        "ICE18"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "48 个开窗都没换为什么还要检查回流",
+      "target": "ICE49",
+      "hits": [
+        "ICE49",
+        "ICE14",
+        "ICE32"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "6046 条细线的原图元数量是多少",
+      "target": "ICE50",
+      "hits": [
+        "ICE50",
+        "ICE88",
+        "ICE86"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "把控制线全加宽到 4.5 mil 会怎样",
+      "target": "ICE51",
+      "hits": [
+        "ICE51",
+        "B08",
+        "USB47"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "TH6_IPROC_G_MDC_7 参考层开窗怎么躲",
+      "target": "ICE52",
+      "hits": [
+        "ICE52",
+        "ICE32",
+        "ICE49"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "207 对只有点接触的铜片如何清理",
+      "target": "ICE53",
+      "hits": [
+        "ICE53",
+        "ICE31",
+        "ICE46"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "L134.2 和 PR611.1 的搭接警告怎么复现",
+      "target": "ICE54",
+      "hits": [
+        "ICE54",
+        "D03",
+        "S04"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "ME99 螺孔孔径为什么相差 0.0102",
+      "target": "ICE55",
+      "hits": [
+        "ICE55",
+        "ICE35",
+        "F02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "STEP 8736 个开口怎么验收",
+      "target": "ICE56",
+      "hits": [
+        "ICE56",
+        "X01",
+        "ICE19"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "GLB 板厚为什么在第二轴",
+      "target": "ICE57",
+      "hits": [
+        "ICE57",
+        "X02",
+        "X03"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "4330 个背钻孔如何与 21 张表匹配",
+      "target": "ICE58",
+      "hits": [
+        "ICE58",
+        "ICE60",
+        "ICE11"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "96.9 mil 能当 L26 与下一层的厚度吗",
+      "target": "ICE59",
+      "hits": [
+        "ICE59",
+        "ICE83",
+        "X02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "716 对扩径后的背钻投影多了几处",
+      "target": "ICE60",
+      "hits": [
+        "ICE60",
+        "ICE83",
+        "ICE64"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "V271716 在哪层离铜最近",
+      "target": "ICE61",
+      "hits": [
+        "ICE61",
+        "ICE64",
+        "ICE67"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "94360 处不出铜环编辑器另存后怎么核实",
+      "target": "ICE62",
+      "hits": [
+        "ICE62",
+        "ICE41",
+        "ICE20"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "36506 个孔壁侧接删掉后还连得上吗",
+      "target": "ICE63",
+      "hits": [
+        "ICE63",
+        "B09",
+        "ICE62"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "逐层铜环下背钻邻近范围移出 1734 条",
+      "target": "ICE64",
+      "hits": [
+        "ICE64",
+        "ICE61",
+        "ICE83"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "TSC07_RD4P 末端差值为什么比接出处小",
+      "target": "ICE65",
+      "hits": [
+        "ICE65",
+        "ICE66",
+        "ICE17"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "135377 个沿线位置有多少对峰值在中间",
+      "target": "ICE66",
+      "hits": [
+        "ICE66",
+        "ICE65",
+        "ICE50"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "用同参数中心距能代替主干最小铜距吗",
+      "target": "ICE67",
+      "hits": [
+        "ICE67",
+        "ICE66",
+        "ICE65"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "MFG_STUB 为空怎样查 4±2 mil 和 7±5 mil 的残桩公差",
+      "target": "ICE68",
+      "hits": [
+        "ICE68",
+        "ICE12",
+        "ICE59"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "压接成品孔径和镀铜厚度各是多少",
+      "target": "ICE69",
+      "hits": [
+        "ICE69",
+        "B14",
+        "ICE83"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "47.5 mm BGA 位置怎样验收平整度",
+      "target": "ICE70",
+      "hits": [
+        "ICE70",
+        "Q43",
+        "ICE68"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "LayerStackUp 和默认铜厚能推导介质吗",
+      "target": "ICE71",
+      "hits": [
+        "ICE71",
+        "B08",
+        "ICE69"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R12 逐层残铜率最高最低各在哪一层",
+      "target": "ICE72",
+      "hits": [
+        "ICE72",
+        "ICE86",
+        "ICE62"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "CU-5.19.14 对应哪一格局部铜分布",
+      "target": "ICE73",
+      "hits": [
+        "ICE73",
+        "ICE15",
+        "ICE67"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "PU2978 PWM16 输出是几脚分到哪些支路",
+      "target": "ICE74",
+      "hits": [
+        "ICE74",
+        "S04",
+        "ICE75"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "辅助绕组为什么由 16A 跨到 1B",
+      "target": "ICE75",
+      "hits": [
+        "ICE75",
+        "ICE76",
+        "ICE74"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "C3316 R3028 在 PCB 却不在物料表的原因",
+      "target": "ICE76",
+      "hits": [
+        "ICE76",
+        "ICE30",
+        "P01"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "PL3220.3 和 PL3221.3 接反能过 ERC 吗",
+      "target": "ICE77",
+      "hits": [
+        "ICE77",
+        "USB42",
+        "S04"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "1356 个核心电源端子怎样分组",
+      "target": "ICE78",
+      "hits": [
+        "ICE78",
+        "ICE80",
+        "USB12"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "C1762.1 经哪根过孔到地球",
+      "target": "ICE79",
+      "hits": [
+        "ICE79",
+        "ICE80",
+        "ICE47"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "560 颗去耦有多少两端都能直连过孔",
+      "target": "ICE80",
+      "hits": [
+        "ICE80",
+        "ICE86",
+        "USB07"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "WEB-27 的 V1428614 距 V457646 多远",
+      "target": "ICE81",
+      "hits": [
+        "ICE81",
+        "ICE82",
+        "M02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "TSC39_TD4 的 WEB-X-12 怎么算出 0.295148 mm",
+      "target": "ICE82",
+      "hits": [
+        "ICE82",
+        "ICE81",
+        "X03"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "L26 L27 层压界面异网投影为何从 252 对变 330 对",
+      "target": "ICE83",
+      "hits": [
+        "ICE83",
+        "ICE60",
+        "ICE61"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "P2385495 长槽距离 P2482029 的槽边间距",
+      "target": "ICE84",
+      "hits": [
+        "ICE84",
+        "ICE35",
+        "F02"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "297 个文件复算时 R5 的 model 字段怎么核对",
+      "target": "ICE85",
+      "hits": [
+        "ICE85",
+        "ICE33",
+        "M04"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "R12 整板 DRC 还有多少条问题涉及多少对象",
+      "target": "ICE86",
+      "hits": [
+        "ICE86",
+        "D01",
+        "ICE33"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "为什么 hole_overlap 有 967644 和 55918 两个分母",
+      "target": "ICE87",
+      "hits": [
+        "ICE87",
+        "ICE36",
+        "ICE47"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "从 6700 到 621 各版规则报告是怎样减少的",
+      "target": "ICE88",
+      "hits": [
+        "ICE88",
+        "ICE86",
+        "ICE36"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "358063 行 SQLite 复算后仅文件头不同能否直接替换",
+      "target": "ICE89",
+      "hits": [
+        "ICE89",
+        "ICE85",
+        "USB41"
+      ],
+      "rank": 1
+    }
+  ],
+  "blind": {
+    "cards": 15,
+    "ice_cards": 0,
+    "source_sha256": "7ad5711a1df83b4191b1be9fc13d7e88204942b8a571b948f00e0459e99eb90b"
+  }
+}

@@ -1,0 +1,3018 @@
+[
+  {
+    "id": "ICE01",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "先锁定交换芯片版本和主板边界",
+    "tags": "IceCube SMB TH6C Broadcom Tomahawk 6C PHYless OSFP PIC",
+    "evidence": "Meta 有两种 IceCube 平台。本例对应 Broadcom TH6C 和 R4118-B0001-05。64 个 OSFP 用户口位于外置接口卡，高速通道从主板经过飞线连接到接口卡。",
+    "action": "先锁主板版本，再将 512 路全双工拆成 512 对发送和 512 对接收。只追踪主板上的 16 个线缆接口，另两块接口卡不计入这块板。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-session",
+        "kind": "video",
+        "label": "Zhou、Niazmand 05:16 · Meta 102.4T Ethernet Switch",
+        "short": "Zhou、Niazmand 05:16 · Meta 102.4T Ethernet Switch",
+        "url": "https://www.youtube.com/watch?v=39tvEfs9LuA&t=316s#t=316"
+      },
+      {
+        "source": "ice-versions",
+        "label": "Meta 工程团队 · IceCube 版本",
+        "short": "Meta 工程团队 · IceCube 版本",
+        "url": "https://engineering.fb.com/2026/10/12/open-source/ocp-summit-2026-powering-ai-with-open-innovations-in-scale-up-scale-out-and-scale-across-networks/",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-spec",
+        "label": "OCP 设计规格 v1.0.0 第 6 页",
+        "short": "OCP 设计规格 v1.0.0 第 6 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/11/Meta-IceCube-OCP-Design-Specification-v1.0.0-final.pdf#page=6",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-talk",
+        "label": "Zhou、Niazmand 讲义第 2 页",
+        "short": "Zhou、Niazmand 讲义第 2 页",
+        "url": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE02",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "44 层如何拆为 26＋18",
+    "tags": "IceCube SMB N+M 叠层 层压 ENEPIG EM892K2 厚度 5.62",
+    "evidence": "两位 Meta 讲者的官方讲义将 SMB 标为 26＋18 层，370 × 265 mm，厚 5.62 mm、容差 ±7%，表面处理 ENEPIG。层名 L26_BOTTOM_N1 与 L27_TOP_GND 对应分界。09:55 画面与讲义一致，中文字幕误写成 NPI。",
+    "action": "按前后两段复核孔跨层。讲义列出的 EM892K2、MC24PV、EM370Z 和 MC24P 仍缺逐层厚度、铜厚与阻抗公差，不能据此均分介质。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-session",
+        "kind": "video",
+        "label": "Zhou、Niazmand 09:55 · Meta 102.4T Ethernet Switch",
+        "short": "Zhou、Niazmand 09:55 · Meta 102.4T Ethernet Switch",
+        "url": "https://www.youtube.com/watch?v=39tvEfs9LuA&t=595s#t=595"
+      },
+      {
+        "source": "ice-talk",
+        "label": "Zhou、Niazmand 讲义第 7 页",
+        "short": "Zhou、Niazmand 讲义第 7 页",
+        "url": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sessions",
+        "label": "录像画面与字幕差异",
+        "short": "录像画面与字幕差异",
+        "url": "../ice44/evidence/session.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE03",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "铜缆和板上差分线分别计长",
+    "tags": "IceCube SMB 340m 212G PAM4 走线 线束 flyover",
+    "evidence": "讲义第五页给出的 340 m 属于铜缆示意图。第六页展示装机线束。R3F 的 175.706 m 是 2,048 根板内导体平面长度之和，统计对象和计数口径都不同。",
+    "action": "核对总长度之前写清求和单位是单根导体还是整对。做通道预算时逐路分列封装、PCB、连接器、线缆和对端，不能用汇总长度代替插损。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-session",
+        "kind": "video",
+        "label": "Zhou、Niazmand 07:18 · Meta 102.4T Ethernet Switch",
+        "short": "Zhou、Niazmand 07:18 · Meta 102.4T Ethernet Switch",
+        "url": "https://www.youtube.com/watch?v=39tvEfs9LuA&t=438s#t=438"
+      },
+      {
+        "source": "ice-talk",
+        "label": "Zhou、Niazmand 讲义第 5–6 页",
+        "short": "Zhou、Niazmand 讲义第 5–6 页",
+        "url": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-spec",
+        "label": "OCP 设计规格 v1.0.0 第 14 页",
+        "short": "OCP 设计规格 v1.0.0 第 14 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/11/Meta-IceCube-OCP-Design-Specification-v1.0.0-final.pdf#page=14",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE04",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "题面作答如何避免泄漏",
+    "tags": "IceCube SMB 盲测 冻结 隔离 答卷 SHA256",
+    "evidence": "独立作答目录只有题面和通用工具。首稿用逻辑边界，没有真实球位。核卷方接触过参考资料，后续按原板修订的部分属于有参考的练习。",
+    "action": "先验题面与七个冻结文件的摘要，再揭晓图纸。综合索引与逐网库均留在隔离检索之外。复用这块板不能计为新题成绩。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-prompt",
+        "label": "隔离题面",
+        "short": "隔离题面",
+        "url": "../ice44/PROMPT.md",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-frozen",
+        "label": "首稿假设",
+        "short": "首稿假设",
+        "url": "../ice44/attempt/README.md",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pin",
+        "label": "端点提取与校验",
+        "short": "端点提取与校验",
+        "url": "../ice44/reference.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE05",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "先找出净距问题的原因",
+    "tags": "IceCube SMB R1 R2 差分间距 反焊盘 DRC 2048",
+    "evidence": "首稿的线宽为 0.10 mm，中心距 0.25 mm，名义边距恰在 0.15 mm 练习阈值。编辑器报 2,048 条冲突。只扩大反焊盘没有改善。",
+    "action": "保留原端点与规则，把中心距单独改为 0.35 mm 后重新导出网表和 DRC。R2 未再报告冲突。这个数值只适用于该练习。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-trial",
+        "label": "单变量对照",
+        "short": "单变量对照",
+        "url": "../ice44/evidence/trials/controls.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-r2",
+        "label": "题面练习 EDA 回读",
+        "short": "题面练习 EDA 回读",
+        "url": "../ice44/evidence/native.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE06",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "pcb-rnd 导出时如何区别有效层统计和叠层截断",
+    "tags": "IceCube SMB 44层 pcb-rnd EDA 空层 回读 物理层 层数统计 有效铜层 保留层 层序 截断",
+    "evidence": "高速练习保留全部 44 个铜层组和 43 个介质分隔。R3F 的对象止于 L26。单独的全板对照文件让 44 层都含几何。pcb-rnd 的编辑器统计报告按有内容的铜层计数，可能小于文件中的物理铜层数。",
+    "action": "按 tEDAx 逐层核对顺序、名称与正反面，再查每层是否有对象。分清当前运行文件和全板对照文件，不能用层名推断布满全板。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-actual",
+        "label": "导出几何逐物件核验",
+        "short": "导出几何逐物件核验",
+        "url": "../ice44/roundtrip.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE07",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "逐脚核对交换芯片与连接器",
+    "tags": "IceCube SMB U1.EG113 J17.A2 TSC00_TD0P TSC0_TD1P 引脚 球位",
+    "evidence": "原理图 119–126 页的 U1 网络与 164–171 页的 J17–J32 端点逐一对应。TSC00_TD0P 从 U1.EG113 到 J17.A2，球功能名为 TSC0_TD1P。",
+    "action": "按网络、芯片球位、功能名和线缆触点四列交叉检查。查同名正负线必须分别核对。读 PDF 跨行标签时还要核对文本在页面上的列位置。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 119–126 页",
+        "short": "SMB 图纸 08 第 119–126 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 164–171 页",
+        "short": "SMB 图纸 08 第 164–171 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-terms",
+        "label": "逐网查询及覆盖检查",
+        "short": "逐网查询及覆盖检查",
+        "url": "../ice44/ledger.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE08",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "极性和通道号不能按名称直连",
+    "tags": "IceCube SMB 极性反转 P N swap lane remap 512 922 768",
+    "evidence": "1,024 对中，512 对网名与功能名的极性标签对调，922 对的通道号不同，768 对的 TSC 组号不同。三种现象有交集。",
+    "action": "先验证每对两端唯一、功能对应、落在同一连接器，再对照芯片配置与固件映射。标签互换不能单独说明接反或已获支持。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 119–126 页",
+        "short": "SMB 图纸 08 第 119–126 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-compare",
+        "label": "料号、图纸和版图核对",
+        "short": "料号、图纸和版图核对",
+        "url": "../ice44/compare.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE09",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "发送和接收分别在哪些层",
+    "tags": "IceCube SMB TX RX TD RD L05 L07 L09 L11 L16 L18 L20 L22",
+    "evidence": "原板 TSC 发送布在 L5、7、9、11，接收布在 L16、18、20、22。每层 128 对。相邻参考层的并集有 10 层。",
+    "action": "从 BRD 信号链反查层号，再确认前后两层的铜区和开窗。按功能计层时把其余控制与电源信号层单列。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sg",
+        "label": "窗口身份核查",
+        "short": "窗口身份核查",
+        "url": "../ice44/planes.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE10",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "过孔名与实际板面相反时怎样确认",
+    "tags": "IceCube SMB 镜像 翻面 L42 L43 孔跨层 短孔钻孔表",
+    "evidence": "285 条短孔记录的模板名带 1-2 或 1-3，却带翻面标记。按反面解释，L43–44 与 L42–44 的数量分别为 1,395、877，与表格吻合。144 条还能直接找到同网线端。",
+    "action": "名称、跨度字段、翻面位、钻孔表与线端同时检查。其余孔只能报告汇总支持。该解释仅限本版文件，不能当作通用格式定义。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-asm",
+        "label": "孔类和引脚复算",
+        "short": "孔类和引脚复算",
+        "url": "../ice44/assembly.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE11",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "区分测试标记、孔记录和实际孔位",
+    "tags": "IceCube SMB 55673 16646 55984 孔表 测试点 机械孔",
+    "evidence": "72,319 条相关记录中，55,673 条为过孔记录，另 16,646 条为单层测试标记。加入 311 条器件孔后，7 张表的数量合计 55,984。",
+    "action": "先按跨度与孔径核对表，再合并同一物理位置上的装配标记。汇总数量不能直接生成钻孔文件。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-asm",
+        "label": "孔类和引脚复算",
+        "short": "孔类和引脚复算",
+        "url": "../ice44/assembly.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE12",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "哪一层是背钻不能切到的层",
+    "tags": "IceCube SMB 背钻 backdrill MNC MFG_STUB L26 盲孔 残桩",
+    "evidence": "4,096 个高速信号过孔在图纸上跨 L1–26。21 张背钻表给出了起止层、不可切到的层和最大深度等信息。示例中止于 L6 的行保护 L5。残桩栏空白，另查加工图注释 5 可知 L26 侧目标。",
+    "action": "按孔对象逐条关联工艺层序、入钻面和保护层。拿到板厂叠层、实测截面和实际孔程序前，禁止把名义跨层当作成品残桩。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-pin",
+        "label": "端点提取与校验",
+        "short": "端点提取与校验",
+        "url": "../ice44/reference.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE13",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "附近的地孔能证明回流连续吗",
+    "tags": "IceCube SMB SG 回流 地孔 窗口 开窗 参考平面",
+    "evidence": "按本版孔表，在每个高速信号孔附近可找到不同的 SG 候选地孔，共 4,096 个。中心距范围为 0.572417–0.610617 mm。",
+    "action": "核实地孔跨层、实际接地、反焊盘和地铜连续性。邻近几何只是候选条件，不能证明高频回流阻抗、屏蔽或串扰达标。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sg",
+        "label": "窗口身份核查",
+        "short": "窗口身份核查",
+        "url": "../ice44/planes.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE14",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "地平面有开窗时怎样检查",
+    "tags": "IceCube SMB SG 覆铜 参考面 跨缝 8192 新增 12",
+    "evidence": "相邻 10 层 SG 含 22,746 个窗口。原有 8,192 个线与窗口的投影交叠集中在发射和接收端的过孔附近。早期重画中段另增 12 个。",
+    "action": "按网、层、窗口编号比较前后集合。除了集合相等，还要求中段不进入窗口。R3F 满足这两项。投影验算不能代替实际回流分析。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sg",
+        "label": "窗口身份核查",
+        "short": "窗口身份核查",
+        "url": "../ice44/planes.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-control",
+        "label": "重布线前后的冲突计数",
+        "short": "重布线前后的冲突计数",
+        "url": "../ice44/evidence/trials/iterations.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE15",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "IceCube R3E 漏检的同层供电铜区",
+    "tags": "IceCube SMB DRC 同层电源 地铜 冲突 19 21 净距",
+    "evidence": "IceCube SMB 的 R3E 高速子模型未包含全部供电铜区。即使本地 DRC 已通过，叠加原板上同层的 1,585 个铜区仍查出 19 处重叠和 2 处净距不足。",
+    "action": "把同层外部铜区与相邻参考层窗口都列为布线障碍。独立地在最终量化坐标上重测，R3F 的同层铜区净距保守下界为 0.111167 mm。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-control",
+        "label": "重布线前后的冲突计数",
+        "short": "重布线前后的冲突计数",
+        "url": "../ice44/evidence/trials/iterations.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-paths",
+        "label": "禁布与拟合筛选",
+        "short": "禁布与拟合筛选",
+        "url": "../ice44/reroute.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-screen",
+        "label": "独立几何核验",
+        "short": "独立几何核验",
+        "url": "../ice44/review.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE16",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R3F 中段重布线的总长度和占比",
+    "tags": "IceCube SMB R3F 104.73 米 59.61% 重布线 三次曲线 中段 切线 高速线长度占比 保留引出 端部 逃线 主干",
+    "evidence": "保留两端引出、过孔与接点，用成对截面和切向约束重新拟合 1,024 对差分线的中段。新画中段合计 104.731 米，约为导体平面总长的 59.61%。余下 70.975 米 沿用端部并细分圆弧。",
+    "action": "拟合时排除方向交叉、距离不足与原线重合的候选。保存每对切点和偏移量。注明已看到原图的范围，不得把整块参考布线算作独立设计。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-paths",
+        "label": "禁布与拟合筛选",
+        "short": "禁布与拟合筛选",
+        "url": "../ice44/reroute.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-control",
+        "label": "重布线前后的冲突计数",
+        "short": "重布线前后的冲突计数",
+        "url": "../ice44/evidence/trials/iterations.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE17",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "对内长度差与传播延时",
+    "tags": "IceCube SMB 偏斜 skew P N 等长 长度漂移 延时 眼图",
+    "evidence": "R3F 单线平面长度相对原图最大变化为 0.798429 mm。P 减 N 的有符号差值最大变化为 0.003056 mm，最终同一对的绝对长度差最大为 0.228965 mm。",
+    "action": "分别检查差值本身与差值变化。要换算延时，还需层别、介质、封装、过孔、连接器、线缆模型和链路要求，不能把平面等长直接报成皮秒偏差。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-screen",
+        "label": "独立几何核验",
+        "short": "独立几何核验",
+        "url": "../ice44/review.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE18",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "练习规则覆盖到哪里",
+    "tags": "IceCube SMB 最小间距 DRC 0.0762 0.08072 组间 非目标 规则限值 全板间距的适用边界",
+    "evidence": "在本轮几何里，对内最小净距 0.08072 mm，对间 0.15128 mm，异网孔盘代理 0.10114 mm，非目标线段 0.38087 mm。R3F 编辑器的练习净距为 0.0762 mm。",
+    "action": "把原生规则、独立核验和板厂规则分开。保留分组最小值、采样精度和实际参与检查的对象。不要套用 R2 的 0.15 mm 或把练习阈值送厂。 R3F 的孔盘核对未包含编号镀孔。完整接地焊盘检查见 ICE35。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-screen",
+        "label": "独立几何核验",
+        "short": "独立几何核验",
+        "url": "../ice44/review.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-trial",
+        "label": "单变量对照",
+        "short": "单变量对照",
+        "url": "../ice44/evidence/trials/controls.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE19",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "孔位如何与 STEP 做机械配准",
+    "tags": "IceCube SMB STEP 90 孔位 64 固定孔 冷板 螺钉 重复",
+    "evidence": "04 版 STEP 与 05 版 BRD 的 90 个 ME 孔心能对应，最大平面偏差 0.0001782 mm。64 个接口固定位置分别有 J 和 ME 记录，56 个完全重合，8 个差一个坐标单位。",
+    "action": "按位置、直径、来源与装配归属合并显示，保留双份引用。还须核定实际版本、紧固件、冷板压紧和上下方净空。文件内配准不能替代装配公差。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-me",
+        "label": "设计包 · ME 04 图纸与总装 STEP",
+        "short": "设计包 · ME 04 图纸与总装 STEP",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE20",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "两个板边地环和一个长圆槽",
+    "tags": "IceCube SMB ME103 ME104 越界 板边 0.22 槽孔 6.3",
+    "evidence": "ME103、ME104 对应的上下表面 SG 铜环投影超出名义边界约 0.22 mm。L44 还有一块未命名区域与 6.3 × 5.3 mm 长圆槽重合。",
+    "action": "保留原始轮廓，核实板厂铣边、局部镀层、机械开槽与电气隔离要求。未取得加工资料前既不自动裁切，也不判原板制造不良。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-me",
+        "label": "设计包 · ME 04 图纸与总装 STEP",
+        "short": "设计包 · ME 04 图纸与总装 STEP",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-proto",
+        "label": "简化形状模型",
+        "short": "简化形状模型",
+        "url": "../ice44/context.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE21",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "为何引脚原点和铜盘中心不同",
+    "tags": "IceCube SMB 偏心焊盘 旋转 镜像 封装 139 34445",
+    "evidence": "先在封装内旋转并加入焊盘偏移，按装配面镜像，再按器件角度旋转和平移。139 个非零偏移得到解释。34,445 条引脚的重算坐标与原板边框中心偏差最大 0.000254 mm。",
+    "action": "在非对称焊盘和底面器件上分别试算。这个偏差反映文件坐标一致性，仍须用封装图、阻焊、钢网和装配资料复核焊盘形状。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-asm",
+        "label": "孔类和引脚复算",
+        "short": "孔类和引脚复算",
+        "url": "../ice44/assembly.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE22",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "全板对照的焊盘和孔有哪些简化",
+    "tags": "IceCube SMB 全板模型 近似 焊盘 焊膏 异形 44 层",
+    "evidence": "初版 Context 复核了 8,313 个带引脚的元件和 34,292 个电气端点。2,435 个自定义形状按矩形包络表示，两个镀覆长槽用圆孔代理，另有 64 条共享固定记录合并显示。R4 和 R5 的修正见 ICE28。",
+    "action": "回读逐项核对线、物件和轮廓。凡涉及焊盘开口、特殊镀覆、重叠铜、测试点和机械槽，回到原生工程与厂家资料复核。这一模型没有整板电气签核。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-proto",
+        "label": "简化形状模型",
+        "short": "简化形状模型",
+        "url": "../ice44/context.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-actual",
+        "label": "导出几何逐物件核验",
+        "short": "导出几何逐物件核验",
+        "url": "../ice44/roundtrip.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE23",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "07 和 08 的核心料号如何选择",
+    "tags": "IceCube SMB BOM 07 08 U1 BCM78914B1KFRBG BCM78914B0KFRBG R345 R519",
+    "evidence": "两份 SMB 清单各有 7,239 个位号，都指向 R4118-B0001-05。07 的 U1 是 BCM78914B1KFRBG，08 是 BCM78914B0KFRBG。SCH 也变化。R345、R504 仅见于 07，R344、R519 仅见于 08。",
+    "action": "按总成、板号和版本比对。必须取得工程更改单、硅版本支持和固件适用性，再冻结实装清单。不能根据数字较大直接决定器件。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-bom",
+        "label": "设计包 · SMB 07 与总装 08",
+        "short": "设计包 · SMB 07 与总装 08",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-compare",
+        "label": "料号、图纸和版图核对",
+        "short": "料号、图纸和版图核对",
+        "url": "../ice44/compare.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE24",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "布局有接口，为什么清单里没有",
+    "tags": "IceCube SMB J17 J32 UltraPass 线束 PIC 归属 F0801 F0808 ASP DNP",
+    "evidence": "J17–J32 在板上有触点，在两份 SMB BOM 都查不到对应位号。总装列有 8 组线缆，F0801 与 F0808 的尾版和图纸不同。另有 150 条预成型焊料记录只在清单中。",
+    "action": "按主板、接口卡和总装拆开查线束归属。1,215 个仅在版图出现的位号不能直接标为不贴装。查装配图、替代料、选件和工艺耗材。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-bom",
+        "label": "设计包 · SMB 07 与总装 08",
+        "short": "设计包 · SMB 07 与总装 08",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 164–171 页",
+        "short": "SMB 图纸 08 第 164–171 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE25",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "读懂现场工程师讲解的证据边界",
+    "tags": "IceCube SMB OCP Summit Rongchun Zhou Reza Niazmand 机内线束 散热",
+    "evidence": "2026 OCP 议程把两位讲者、录像和讲义列在同一场。讲义第 4–7 页给出散热分区、铜缆分组、装机照片与 SMB 参数。已核对 05:16 整机分区、07:18 线束图、08:48 实机线束照片和 09:55 板级参数。",
+    "action": "把照片作为相对位置和走线空间的线索，用主板图纸确认触点。弯曲半径、扎带固定、拔插顺序和维修空间需逐项另查。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-session",
+        "kind": "video",
+        "label": "Zhou、Niazmand 08:48 · Meta 102.4T Ethernet Switch",
+        "short": "Zhou、Niazmand 08:48 · Meta 102.4T Ethernet Switch",
+        "url": "https://www.youtube.com/watch?v=39tvEfs9LuA&t=528s#t=528"
+      },
+      {
+        "source": "ice-sessions",
+        "label": "录像画面与字幕差异",
+        "short": "录像画面与字幕差异",
+        "url": "../ice44/evidence/session.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-program",
+        "label": "OCP 2026 议程 · Meta 102.4T Ethernet Switch",
+        "short": "OCP 2026 议程 · Meta 102.4T Ethernet Switch",
+        "url": "https://www.opencompute.org/events/ocp-summit/2026-ocp-global-summit/recorded-content/",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-talk",
+        "label": "Zhou、Niazmand 讲义第 4–7 页",
+        "short": "Zhou、Niazmand 讲义第 4–7 页",
+        "url": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-spec",
+        "label": "OCP 设计规格 v1.0.0 第 6 页",
+        "short": "OCP 设计规格 v1.0.0 第 6 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/11/Meta-IceCube-OCP-Design-Specification-v1.0.0-final.pdf#page=6",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE26",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "什么时候才有资格交给工程师签核",
+    "tags": "IceCube SMB 投板 放行 DFM SI PI ERC 冷板 供电 首板实测 生产 投产 打样 打板 交厂 发厂 下单 签核条件",
+    "evidence": "目前可复查题面练习、参考版图、局部重画、两类几何漏检和编辑器回读。尚无全板新原理图、供电和管理时序验证、板厂定稿或样机测试。 当前不能交厂打板。",
+    "action": "提交签核前，先补齐引脚与料号版本、全板 ERC/DRC、SI/PI 和链路预算、铜厚叠层和孔程序、热与装配验证。工程师签核、制造审查与首板功能实测分别留证。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-ctx",
+        "label": "全板几何回读",
+        "short": "全板几何回读",
+        "url": "../ice44/evidence/context.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-fit",
+        "label": "高速子模型与量测",
+        "short": "高速子模型与量测",
+        "url": "../ice44/evidence/guided.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-spec",
+        "label": "OCP 设计规格 v1.0.0 第 19 页",
+        "short": "OCP 设计规格 v1.0.0 第 19 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/11/Meta-IceCube-OCP-Design-Specification-v1.0.0-final.pdf#page=19",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE27",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "连通检查如何避免同名网络假通过",
+    "tags": "IceCube SMB S44 接触图 路径证据 5182 网表 拆分 飞线",
+    "evidence": "按接触面建图，线、焊盘、过孔和铜区各为节点。同一铜层且轮廓相交才加入同网接触。异网相交另列，不允许它把两个孤段接起来。初版 5,182 条具名网各自连通，仍有 308,329 个异网物件与层的组合相交。",
+    "action": "同名、同坐标仍要查跨层范围。L1–26 与 L27–44 两只同轴孔若没有其他连接，端点仍分属两组。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-mesh",
+        "label": "按实际铜面构建接触图",
+        "short": "按实际铜面构建接触图",
+        "url": "../ice44/continuity.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-cross",
+        "label": "原始几何接触筛查",
+        "short": "原始几何接触筛查",
+        "url": "../ice44/evidence/continuity.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-four",
+        "label": "R4 接触筛查",
+        "short": "R4 接触筛查",
+        "url": "../ice44/evidence/continuity4.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE28",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "还原特殊焊盘轮廓和镀覆长槽",
+    "tags": "IceCube SMB SH173X069_NSM SH173X098_NSM 自定义铜形 J1.GH2 2435 轮廓",
+    "evidence": "在 8 类自定义焊盘上按 BRD 的形状指针解出 2,435 个铜形。按装配面局部镜像后旋转。两个 J1 固定槽按宽 0.9906 mm、长 2.0066 mm 另建了机械形状。R4 回读得到 156 个圆形镀覆端子孔和 2 个槽。",
+    "action": "不以矩形包络替代内凹铜形。初版 L44 的 222 个异网焊盘重叠、148 个焊盘与导线重叠在 R4 消失。9,162 个孔型与焊盘定义均核对层掩码和几何。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-land",
+        "label": "分层焊盘与槽形",
+        "short": "分层焊盘与槽形",
+        "url": "../ice44/lands.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-model4",
+        "label": "R4 回读",
+        "short": "R4 回读",
+        "url": "../ice44/evidence/model4.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-shapes",
+        "label": "五版焊盘定义比对",
+        "short": "五版焊盘定义比对",
+        "url": "../ice44/evidence/prototypes.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-cross",
+        "label": "原始几何接触筛查",
+        "short": "原始几何接触筛查",
+        "url": "../ice44/evidence/continuity.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE29",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "为何铜面会覆盖大量异网过孔",
+    "tags": "IceCube SMB R4 反焊盘 负片 异网铜区 307892 中心",
+    "evidence": "初版模型有 307,892 个异网孔盘与区域的逐层重叠。部分 BRD 轮廓没有显式避开异网孔。R4 仅在异网孔心严格位于铜区内且该层存在对应尺寸时构造开窗。",
+    "action": "保留原始解释，对新增窗口做正反例和邻层投影检查。此假设需要与 Allegro 原生输出及板厂底片比对。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-mask",
+        "label": "反焊盘建模条件",
+        "short": "反焊盘建模条件",
+        "url": "../ice44/relief.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-cross",
+        "label": "原始几何接触筛查",
+        "short": "原始几何接触筛查",
+        "url": "../ice44/evidence/continuity.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-four",
+        "label": "R4 接触筛查",
+        "short": "R4 接触筛查",
+        "url": "../ice44/evidence/continuity4.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE30",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R4 电源对地短路的两种原因",
+    "tags": "IceCube SMB 3V3 2V2 0V8 XP3R3V_SMB XP2R2V_SMB XP0R8V_PT_VDDC_2 SG 孔心压线 边界 净距过小 J7.1",
+    "evidence": "R4 还剩 18 处异网交叠。SG 与 XP3R3V_SMB 在 L13、31、33 共有 8 处，与 XP2R2V_SMB 在 L40 有 2 处。这 10 处都来自 J1、J2、J7 上 4 个接地端子的开窗小于所建内层焊盘。另外 4 个地孔的中心落在 L33 和 L34 的 XP0R8V_PT_VDDC_2 边界线上，另计 8 处。",
+    "action": "分开验证边界点和孔环。前者延用该层给定反焊盘，后者在 R5 中明确试加每侧 0.1016 mm。局部重测最小 0.100637 mm，这一数值不适用于其余位置。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-four",
+        "label": "R4 接触筛查",
+        "short": "R4 接触筛查",
+        "url": "../ice44/evidence/continuity4.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-joins",
+        "label": "触点和投影逐项比对",
+        "short": "触点和投影逐项比对",
+        "url": "../ice44/evidence/contacts.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-changes",
+        "label": "铜区修订单",
+        "short": "铜区修订单",
+        "url": "../ice44/evidence/revision.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-edit",
+        "label": "局部修改条件",
+        "short": "局部修改条件",
+        "url": "../ice44/revision.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE31",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "21675 块孤岛如何取舍",
+    "tags": "IceCube SMB R5 21675 孤岛 碎铜 浮铜 无网络 845 孤立铜片 孤立铜皮 删铜 无脚 铜岛 悬空 覆铜",
+    "evidence": "R4 建模切出了 21,675 个无接触的具名网碎片。每个都是切分后的独立区域，没有端点、导线、孔和相邻铜，总面积约 75.84 平方毫米。R5 单独去掉这批碎片，866,607 条同网接触逐项相同。",
+    "action": "不按面积删除来源不明的铜。845 个未命名且无端点的几何分组仍需复核，不能凭标签认作废铜。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-changes",
+        "label": "铜区修订单",
+        "short": "铜区修订单",
+        "url": "../ice44/evidence/revision.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-joins",
+        "label": "触点和投影逐项比对",
+        "short": "触点和投影逐项比对",
+        "url": "../ice44/evidence/contacts.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-four",
+        "label": "R4 接触筛查",
+        "short": "R4 接触筛查",
+        "url": "../ice44/evidence/continuity4.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-five",
+        "label": "R5 接触筛查",
+        "short": "R5 接触筛查",
+        "url": "../ice44/evidence/continuity5.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE32",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "五条高速引出段下的推定开窗",
+    "tags": "IceCube SMB TSC46_RD3N TSC46_RD6N TSC60_TD3P TSC60_TD5P TSC60_TD7P 邻层投影 22 处 参考地面 地平面开窗 引出段",
+    "evidence": "10 张相邻 SG 平面每层推定新增 5,159 个开窗位置。五条导线在其参考层上有 22 个导线、层与孔位组合投影相交。原有走线和 R3F 复算结果一致，新画中段未命中。",
+    "action": "审图页可在核验记录中逐项定位。保留两版结果，再用真实叠层、制造开窗与回流仿真检查，不把投影相交直接算成短路。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-joins",
+        "label": "触点和投影逐项比对",
+        "short": "触点和投影逐项比对",
+        "url": "../ice44/evidence/contacts.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-mask",
+        "label": "反焊盘建模条件",
+        "short": "反焊盘建模条件",
+        "url": "../ice44/relief.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sg",
+        "label": "窗口身份核查",
+        "short": "窗口身份核查",
+        "url": "../ice44/planes.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE33",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R5 整板模型回读保留了哪些对象",
+    "tags": "IceCube SMB R5 8131 铜区 240225 开窗 17325633 顶点 9162 44 层回读",
+    "evidence": "8,131 个铜区、240,225 个内开窗、17,325,633 个轮廓顶点、90,054 个焊盘与孔实例，以及 836,253 条线或边线均有回读证据，44 个铜层都有内容。R5 保留 R3F 的高速路由，其余走线来自原版的几何转换。",
+    "action": "按图形编号和层核对，另按封装核对孔径、层掩码及自定义轮廓。提交给审图人时附模型简化和未审核项。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-model5",
+        "label": "R5 回读",
+        "short": "R5 回读",
+        "url": "../ice44/evidence/model5.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-shapes",
+        "label": "五版焊盘定义比对",
+        "short": "五版焊盘定义比对",
+        "url": "../ice44/evidence/prototypes.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-actual",
+        "label": "导出几何逐物件核验",
+        "short": "导出几何逐物件核验",
+        "url": "../ice44/roundtrip.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE34",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "怎样追溯两只端子间的换层路径",
+    "tags": "IceCube SMB R5 几何见证 端子 路径 866607 接触 走查",
+    "evidence": "按起点和终点的完整位号及脚号检索，先确认名称唯一、属于同网。以同层实际接触为边，找经过的物件数最少的一条路径，并返回各次接触的铜层。",
+    "action": "检索时只接受经核验的私有接触索引。大铜面上的最少接触路径无法确定电流密度或真实电长度。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-walk",
+        "label": "同网路径查询",
+        "short": "同网路径查询",
+        "url": "../ice44/trace.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-joins",
+        "label": "触点和投影逐项比对",
+        "short": "触点和投影逐项比对",
+        "url": "../ice44/evidence/contacts.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-five",
+        "label": "R5 接触筛查",
+        "short": "R5 接触筛查",
+        "url": "../ice44/evidence/continuity5.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE35",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "L5 的 TSC05_TD1N 与 ME99.3 净距不足",
+    "tags": "IceCube SMB R5 R6 TSC05_TD1N ME99.3 L5 过近 0.012565 接地焊盘",
+    "evidence": "R5 的 TSC05_TD1N 从 ME99.3 接地焊盘旁擦过，需重画该差分对。按线心到圆心距离扣半线宽与盘半径后，净距仅 0.012565 mm。把 158 个镀孔或槽端子纳入障碍后，只重算这一对，局部净距变为 0.582702 mm。",
+    "action": "先检查异网相交，再独立量测实体间距。不要排除 ME 位号下带网络的盘。R6 全部高速线到这类端子的最小保守距离为 0.102083 mm。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-dist5",
+        "label": "重算前的对象间距",
+        "short": "重算前的对象间距",
+        "url": "../ice44/evidence/gaps5.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-fix6",
+        "label": "高速线局部修订",
+        "short": "高速线局部修订",
+        "url": "../ice44/evidence/repair.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-dist6",
+        "label": "重算后的对象间距",
+        "short": "重算后的对象间距",
+        "url": "../ice44/evidence/gaps6.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE36",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "俯视图上重叠的孔是否真的冲突",
+    "tags": "IceCube SMB 621 对投影相交 55918 圆孔 层跨度 压合 473",
+    "evidence": "55,918 个圆孔和两只镀槽中，621 对圆孔发生平面投影相交，逐层核对均无共用铜层。473 对属于 L1–26 与 L27–44 的组合。",
+    "action": "先核对配对和层对，再查钻偏、二次压合与加工余量。按层错开的图形仍需板厂评估。不能凭二维报警删除过孔，也不能直接豁免。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-bore",
+        "label": "钻孔投影复算",
+        "short": "钻孔投影复算",
+        "url": "../ice44/evidence/drills.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-asm",
+        "label": "孔类和引脚复算",
+        "short": "孔类和引脚复算",
+        "url": "../ice44/assembly.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-model6",
+        "label": "R6 完整几何回读",
+        "short": "R6 完整几何回读",
+        "url": "../ice44/evidence/model6.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE37",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "PCIe 线对的弦高收敛怎样判读",
+    "tags": "IceCube SMB R6 PCIe 弦高收敛 0.0762 六对 临界间距 L11",
+    "evidence": "原有 PCIe 线对在 L5、L9、L11 各保留两处临界间距。弦高上限从 0.0005 mm 减至 0.0000005 mm 后，五对趋近 0.0762 mm，一对仍约为 0.076006 mm。 对原始直线和圆弧直接求最近点，六处分别有两处达到名义值、三处偏差小于 0.000001 mm，一处为 0.076005725 mm。最大偏差约 0.1943 微米，仍小于一个 0.254 微米的 BRD 坐标单位。",
+    "action": "对原始弧分级加密，使用线心最短距离扣除两边半线宽。比较高精度采样与工艺能力时必须分别保留量化误差、原始精度和板厂规则。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-paired",
+        "label": "逐对弦高复算",
+        "short": "逐对弦高复算",
+        "url": "../ice44/evidence/convergence.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-dist6",
+        "label": "重算后的对象间距",
+        "short": "重算后的对象间距",
+        "url": "../ice44/evidence/gaps6.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-slots",
+        "label": "直线及圆弧最小间距",
+        "short": "直线及圆弧最小间距",
+        "url": "../ice44/evidence/arcs.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE38",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "4,096 个引脚的换层路径验证",
+    "tags": "IceCube SMB R6 层号 钻孔 4096 引脚 接触见证 866607 网络路径 逐网追溯 过孔编号 接触库 焊盘 2048 高速线",
+    "evidence": "把 4096 个 ASIC 和线缆端引脚分别与孔 ID 配对，再从接触库追踪。2,048 条路径均为端子、过孔、导线、过孔、端子四次接触。只有该导线所在层与表层允许作为接点。",
+    "action": "对每条路径核对两只孔的身份和连接顺序，拒绝同网错孔。分别读 R5、R6 的节点和 866,607 条物理接触，不能只比较总数。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-closure",
+        "label": "两版数据库核对",
+        "short": "两版数据库核对",
+        "url": "../ice44/evidence/closure.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-proof",
+        "label": "路径核对算法",
+        "short": "路径核对算法",
+        "url": "../ice44/closure.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-graph6",
+        "label": "R6 接触图",
+        "short": "R6 接触图",
+        "url": "../ice44/evidence/continuity6.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE39",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "全板回读怎样防止混用旧图和新索引",
+    "tags": "IceCube SMB R6 660076 836345 覆盖 9162 17325633 版本 摘要 索引 版本混用 板框 几何对象计数 文件回读",
+    "evidence": "R6 中 660,076 段高速线、175,975 段普通线与 294 段轮廓共计 836,345 段。回读包括 17,325,633 个铜区顶点和 9,162 个焊盘与孔定义。两版逐段对照只允许受影响的一对高速线发生改变。 这些数量含板框线和槽边线。",
+    "action": "查询前核对版本和输入摘要，回读后比对按层的几何摘要、端点和所有定义。资料检索库不能替代逐网台账和接触图。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-model6",
+        "label": "R6 完整几何回读",
+        "short": "R6 完整几何回读",
+        "url": "../ice44/evidence/model6.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ledger6",
+        "label": "R6 逐网索引",
+        "short": "R6 逐网索引",
+        "url": "../ice44/evidence/ledger6.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pads6",
+        "label": "R6 焊盘原型",
+        "short": "R6 焊盘原型",
+        "url": "../ice44/evidence/prototypes6.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-closure",
+        "label": "两版数据库核对",
+        "short": "两版数据库核对",
+        "url": "../ice44/evidence/closure.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE40",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "如何从 J17 的 KiCad 分图回查实际端子",
+    "tags": "IceCube SMB KiCad 分层原理图 17 页 A3 128 条信号 导出网表 J17 J32 引脚 互连",
+    "evidence": "一页总览与 16 页信号分图覆盖交换芯片 U1 和 J17 至 J32。每页 64 根 TX 和 64 根 RX。按 KiCad XML 回查 pcb-rnd 的 tEDAx，2,048 条网络、4,096 个端子、引脚功能及方向与相应证据一致。",
+    "action": "先从板上的网络或引脚定位，再查分图所列页码。核对原始页号、星号标记和功能脚，不能拿这份缺电源和管理支路的图更新整板。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sheets",
+        "label": "17 页 KiCad 导出核对",
+        "short": "17 页 KiCad 导出核对",
+        "url": "../ice44/evidence/schematic.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-schtest",
+        "label": "网表、断线与错接对照",
+        "short": "网表、断线与错接对照",
+        "url": "../ice44/sheets.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-closure",
+        "label": "两版数据库核对",
+        "short": "两版数据库核对",
+        "url": "../ice44/evidence/closure.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE41",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "无独立铜环的层怎样计入接触图",
+    "tags": "IceCube SMB V005C015_ANTI23 9436 94360 非功能焊盘 无盘层 统一盘径 孔壁 866597",
+    "evidence": "9,436 个过孔在十个内层不带独立盘，涉及 94,360 个层位置。R6 原生文件用统一盘径作保守外包。逐层缩回到名义孔径的孔壁模型后，同网接触由 866,607 减为 866,597，减少的十条属于同一对接地孔。",
+    "action": "分清独立焊盘、镀孔壁和相邻同网覆铜。即使取消无盘层与同网铜区的所有连接，5,182 个具名网络也仍逐网连通。孔壁厚度、加工和回流性能未由此验证。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-viafaces",
+        "label": "逐层孔盘复核",
+        "short": "逐层孔盘复核",
+        "url": "../ice44/evidence/viafaces.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-facecode",
+        "label": "孔盘判读与边界试验",
+        "short": "孔盘判读与边界试验",
+        "url": "../ice44/viafaces.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-reader",
+        "label": "过孔索引与分图跳转",
+        "short": "过孔索引与分图跳转",
+        "url": "../ice44/inspection.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE42",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "回流候选孔真的接到邻接地平面吗",
+    "tags": "IceCube SMB SG 12288 接地点 4096 候选接地孔 L2 上下参考面 同片地铜",
+    "evidence": "每端各选一个回流候选，共 4,096 个不同的 SG 孔。交换芯片侧中心距为 0.572417 至 0.583206 mm，接口侧为 0.610363 至 0.610617 mm。在统一盘径和逐层孔盘模型中，两端候选孔分别接到 L2 及走线层上下相同的铜区，核实 12,288 个直接接触。",
+    "action": "核对孔所属网络、坐标、层对、落点及同层铜区身份。仍需检查局部开窗与回流绕路，不能用共区替代通道仿真。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-taps",
+        "label": "接地候选孔与地铜",
+        "short": "接地候选孔与地铜",
+        "url": "../ice44/evidence/returns.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sgproof",
+        "label": "三面共区检查",
+        "short": "三面共区检查",
+        "url": "../ice44/return_paths.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-viafaces",
+        "label": "逐层孔盘复核",
+        "short": "逐层孔盘复核",
+        "url": "../ice44/evidence/viafaces.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE43",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "KiCad 分图的断线和极性网名互换实验",
+    "tags": "IceCube SMB KiCad 9.0.9 U1 J17 线缆接口 PN 互换 ERC 零报告 错脚 标号对调 断线 悬空 引脚名 板图网表交叉",
+    "evidence": "在 J17 分图副本移除 A2 脚的发送导线，KiCad 报两个未接引脚和一个悬空标签。另一个副本只对调 TSC00_TD0P 和 TSC00_TD0N 的网络标签，ERC 为零。两份错误网表均被逐脚比对拒绝。",
+    "action": "把网名、球位、接口脚、方向与芯片功能名分别核对。区分参考设计已有的映射与转录时引入的偏差。保留两份负例，不能用 ERC 单独决定放行。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-schtest",
+        "label": "网表、断线与错接对照",
+        "short": "网表、断线与错接对照",
+        "url": "../ice44/sheets.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sheets",
+        "label": "17 页 KiCad 导出核对",
+        "short": "17 页 KiCad 导出核对",
+        "url": "../ice44/evidence/schematic.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pin",
+        "label": "端点提取与校验",
+        "short": "端点提取与校验",
+        "url": "../ice44/reference.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE44",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "全板引脚图的 655 条悬空标签从何而来",
+    "tags": "IceCube SMB 引脚连接图 43 页 KiCad 全局标签 8311 34292 5837 匿名端子 ANONPART FID040 全局悬空 global_label_dangling",
+    "evidence": "按端子重建的 43 页图覆盖 8,311 个带网络的器件、34,292 个端子和 5,837 个网络。10 个无位号物件的脚名同为 ?.1，索引用原件编号分别标识。KiCad 的 655 条全局标签警告逐个 UUID 匹配匿名单脚网。",
+    "action": "保留每个匿名网和原始编号。逐脚比对编辑器导出的网表。无源代理符号不能证明供电、电气方向或功能正确。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-pinmap",
+        "label": "全板引脚图与悬空告警核对",
+        "short": "全板引脚图与悬空告警核对",
+        "url": "../ice44/evidence/pinmap.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pincheck",
+        "label": "逐脚校验与标号保护",
+        "short": "逐脚校验与标号保护",
+        "url": "../ice44/pinmap.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE45",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "沿 U25.3 的时钟输出追到 U1.DF100",
+    "tags": "IceCube SMB SI5361 PLL0 16 对参考时钟 R582 C2551 时钟扇出 AC 耦合 OUT0 TH6_TSC63_PLL0_REFCLKP",
+    "evidence": "原图第 101、104 页各 8 对时钟经电阻与电容接第 128 页。U25.3 经 R582 和 C2551 至 U1.DF100。图上分别为 0 Ω 和 0.01 µF。32 路共 96 个铜网，192 个端子与导出网表逐一对应。",
+    "action": "电阻、电容两侧分别查网。再查对应装配版本、配置和负载。核算延迟需计入器件、孔及封装，电容不当作直流通路。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 101 页",
+        "short": "SMB 图纸 08 第 101 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 104 页",
+        "short": "SMB 图纸 08 第 104 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 128 页",
+        "short": "SMB 图纸 08 第 128 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-clocks",
+        "label": "16 对参考时钟网表和原图核对",
+        "short": "16 对参考时钟网表和原图核对",
+        "url": "../ice44/evidence/clocks.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-clockcode",
+        "label": "时钟输出级逐段核对",
+        "short": "时钟输出级逐段核对",
+        "url": "../ice44/clocks.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE46",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "收缩后只有 0.0254 mm 宽的端点如何核对",
+    "tags": "IceCube SMB S001X001-NSM 小标记 1595 锚点 0.0127 收缩 内缩 试算 接触点消失",
+    "evidence": "逐个铜对象每侧退 0.0127 mm 时，1,595 个 S001X001-NSM 端点按名义尺寸会缩至零。保留中心作为探针，80 个由同网铜区覆盖，另外 1,515 个还叠有同网焊盘。",
+    "action": "只允许已核定的这一类小标记使用中心探针。重新计算同层接触，禁止孤立探针之间搭桥。这是独立的几何试算，不能据此批准生产。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-reduced",
+        "label": "逐对象内缩试验",
+        "short": "逐对象内缩试验",
+        "url": "../ice44/evidence/necks.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-twomodel",
+        "label": "逐层孔盘内缩试验",
+        "short": "逐层孔盘内缩试验",
+        "url": "../ice44/evidence/necks-profile.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-offset",
+        "label": "接触重算代码",
+        "short": "接触重算代码",
+        "url": "../ice44/necks.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE47",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "U1.E99 和 V1077872 之间为什么要补线",
+    "tags": "IceCube SMB 接地球 SG 顶层 0.011647587 0.099648579 0.1524 焊盘搭接 R7 接触裕量",
+    "evidence": "R6 的 U1.E99 与接地孔 V1077872 在 L1 重合深度为 0.011647587 mm。每个对象单边收缩 0.0127 mm 后，这个接地球从同网端子中分离。R7 加入长 0.428788413 mm、宽 0.1524 mm 的线段。",
+    "action": "核对两个端点及同网归属。新增两条接触，最近异网铜约 0.567027 mm。分别重算统一盘径、逐层孔盘及收缩试验。几何连接不证明载流能力。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-reduced",
+        "label": "逐对象内缩试验",
+        "short": "逐对象内缩试验",
+        "url": "../ice44/evidence/necks.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-patch7",
+        "label": "R7 顶层接地补强",
+        "short": "R7 顶层接地补强",
+        "url": "../ice44/evidence/stitch.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-p7",
+        "label": "按层孔盘复核补线",
+        "short": "按层孔盘复核补线",
+        "url": "../ice44/evidence/stitch-profile.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE48",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R8 如何把六对 PCIe 线从临界间距移开",
+    "tags": "IceCube SMB PCIe R8 四千七百三十二 4732 弦 0.080439541 C_TH6_PCIE_TXN_1 间距补偿",
+    "evidence": "第 5、9、11 层各试调两对。两端、层、各段线宽与宽度变化点固定。共调整 4,732 个线段，最大顶点位移约 2.54 µm。按线段扫掠边缘算得六对中的最小净距为 0.080439541 mm。",
+    "action": "逐对复算变化前后的折线路径和最近位置，再查全板其他导体。全板多边形近似得到 0.0804400573 mm，两个数的量测方法不同。不能据此批准阻抗或时序。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-pc8",
+        "label": "R8 六对 PCIe 间距测量",
+        "short": "R8 六对 PCIe 间距测量",
+        "url": "../ice44/evidence/pcie.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-chk8",
+        "label": "R8 全板接触核对",
+        "short": "R8 全板接触核对",
+        "url": "../ice44/evidence/pcicheck.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE49",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "48 个开窗身份不变，回流为何仍需检查",
+    "tags": "IceCube SMB 锁定端点 附近顶点固定 48 个窗口 回流绕行 12 处增加 参考面身份 SCM_PCIE_TH6_TX1_N",
+    "evidence": "R8 核对 48 组线段与开窗身份，没有新增窗口，12 处投影面积局部增大，合计面积减少约 0.00547 mm²。将靠近窗口的点都锁定后，有三对净距仍低于练习值。",
+    "action": "对每个开窗保存前后投影。总面积下降可能掩盖局部增量。需要结合回流、封装、换层和材料做电气复核。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-w8",
+        "label": "开窗轮廓对照",
+        "short": "开窗轮廓对照",
+        "url": "../ice44/evidence/launch.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pc8",
+        "label": "R8 六对 PCIe 间距测量",
+        "short": "R8 六对 PCIe 间距测量",
+        "url": "../ice44/evidence/pcie.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-chk8",
+        "label": "R8 全板接触核对",
+        "short": "R8 全板接触核对",
+        "url": "../ice44/evidence/pcicheck.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE50",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "6046 条细线报告实际涉及多少个原始图元",
+    "tags": "IceCube SMB 窄线 2401 原始弧 6046 thin copper 224 路径 178 网络 24 28 42 层 线宽归因",
+    "evidence": "0.11 mm 练习线宽下，R6 的 6,046 条告警对应 2,401 个原始图元、224 条连续路径、178 个网络。L28 有 4,766 条，L42 有 856 条，L24 有 424 条。",
+    "action": "按线段 ID 找原始图元、弧段序号和网络。圆弧离散会改变报告数量。不能按数量直接推算物理缺陷或板厂良率。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-origin7",
+        "label": "窄线与圆弧逐段归属",
+        "short": "窄线与圆弧逐段归属",
+        "url": "../ice44/evidence/lineage7.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-at6",
+        "label": "R6 编辑器报告与原生物件",
+        "short": "R6 编辑器报告与原生物件",
+        "url": "../ice44/evidence/locations6.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE51",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R9 控制线路统一加宽的副作用",
+    "tags": "IceCube SMB 控制线 I2C SPI MDIO 4.5 mil 0.1143 mm TH6_PCIE_PERST_L INTR WAKE 参考面投影",
+    "evidence": "仅对原有窄线作 0.1143 mm 试算，中心线、过孔和端点不变。L24、L28、L42 的受影响路径最小异网净距分别为 0.09398、0.123952、0.10795 mm。在 L28 发现相邻地面两处新增开窗投影。",
+    "action": "从原始层号与网络逐项选择。PCIe 中断、唤醒和复位属于这批控制线，不能按前缀选入高速通道。单查这三层的净距不足以放行。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-w9",
+        "label": "R9 线宽试算",
+        "short": "R9 线宽试算",
+        "url": "../ice44/evidence/widen.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ws9",
+        "label": "控制线到相邻地面的投影",
+        "short": "控制线到相邻地面的投影",
+        "url": "../ice44/evidence/wcheck.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-origin7",
+        "label": "窄线与圆弧逐段归属",
+        "short": "窄线与圆弧逐段归属",
+        "url": "../ice44/evidence/lineage7.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE52",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "TH6_IPROC_G_MDC_7 如何绕开上下参考面的缺口",
+    "tags": "IceCube SMB MDC7 过孔 V272527 V787336 L27 L29 W1210779 四个折点 匹配 0.022606 R10",
+    "evidence": "R10 让第 28 层该路径的四个折点在 X 和 Y 各减 0.022606 mm。一侧延长与另一侧缩短的斜线等长，平面全长保持 16.620063 mm。对两孔盘的净距为 0.148082 和 0.148336 mm。",
+    "action": "核对移动前后每段方向、过孔位置和端点，再检查 L27 与 L29。R9 新碰到的开窗已避开。已有开窗处的投影面积仍有增长，需要另验。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-b10",
+        "label": "R10 两个孔盘之间的净距",
+        "short": "R10 两个孔盘之间的净距",
+        "url": "../ice44/evidence/balance.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-bc10",
+        "label": "按层孔盘复核控制信号",
+        "short": "按层孔盘复核控制信号",
+        "url": "../ice44/evidence/balanced-profile.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-ws9",
+        "label": "控制线到相邻地面的投影",
+        "short": "控制线到相邻地面的投影",
+        "url": "../ice44/evidence/wcheck.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE53",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "207 对点接触的铜区能否视为已经连接",
+    "tags": "IceCube SMB 141 浮铜 仅有点接触 12.03 DOT 207 铜片 R11 无孔 孤岛",
+    "evidence": "9 条编辑器搭接告警引出了 207 对只在点上相遇的铜区。逐一查邻接图后，R11 仅清除 141 块没有其他接触的铜片，共约 12.03 mm²。相邻层没有走线压在这些铜片投影内。",
+    "action": "先查焊盘、孔、线、铜区与相邻走线，再辨认接触面积。不得按面积大小一刀切。复算时验证原有其余 866,402 条接触逐一保留。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-at6",
+        "label": "R6 编辑器报告与原生物件",
+        "short": "R6 编辑器报告与原生物件",
+        "url": "../ice44/evidence/locations6.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-i11",
+        "label": "R11 点接触和焊盘搭接",
+        "short": "R11 点接触和焊盘搭接",
+        "url": "../ice44/evidence/islands.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-g11",
+        "label": "R11 逐层导电接触",
+        "short": "R11 逐层导电接触",
+        "url": "../ice44/evidence/finalcheck.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE54",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "L134.2 和 PR611.1 的搭接告警如何复现",
+    "tags": "IceCube SMB R11 broken net 焊盘与铜区完全重合 显式连接 0.6580632 两网切片 断开飞线",
+    "evidence": "原模型中两个焊盘和铜区分别重合 0.6580632 mm²。截取本板 2 个网络的 15 个器件，原编码报 2 条搭接不足。各加一条完全位于原铜区内的 0.381 mm 宽线段后告警消失，几何铜面积未变。",
+    "action": "故意断开同一截段，编辑器报 2 条飞线，接回后消失。区分物理铜形与编辑器对图元的解释，保留原生报告和反例，复查完整网络。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-cases",
+        "label": "两网截取试验",
+        "short": "两网截取试验",
+        "url": "../ice44/evidence/padcase.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-i11",
+        "label": "R11 点接触和焊盘搭接",
+        "short": "R11 点接触和焊盘搭接",
+        "url": "../ice44/evidence/islands.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-g11",
+        "label": "R11 逐层导电接触",
+        "short": "R11 逐层导电接触",
+        "url": "../ice44/evidence/finalcheck.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE55",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "机械中心一致为什么仍要检查孔径差",
+    "tags": "IceCube SMB ME99 固定孔 3.73 3.7338 孔径 7.2898 STEP 装配版本差 0.0102",
+    "evidence": "90 个机械中心对齐，但 B0001-05 板文件与 B0001-04 装配文件的孔径有四组差值。64 个为 +0.0038 mm，14 个为 +0.0036 mm，8 个为 −0.0036 mm，4 个为 −0.0102 mm。",
+    "action": "先确认坐标变换和版本，再按孔号核对标称、钻头、镀后孔径和配合件。ME99 中央孔与同一位号周边带网焊盘要分开查。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-body3",
+        "label": "STEP 板体与机械孔",
+        "short": "STEP 板体与机械孔",
+        "url": "../ice44/evidence/body.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-me",
+        "label": "设计包 · ME 04 图纸与总装 STEP",
+        "short": "设计包 · ME 04 图纸与总装 STEP",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE56",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "STEP 板体的 8736 处贯穿开口如何验证",
+    "tags": "IceCube SMB 三维板体 8733 圆孔 两个镀槽 轮廓槽 47185 非贯穿孔 5.62 mm OpenCascade",
+    "evidence": "以标称厚度 5.62 mm 建单一板体，开 8,733 个圆通孔、2 个金属化槽的空腔和 1 个轮廓槽。回读实体体积为 540680.8834763 mm³，与解析值相符。",
+    "action": "校验轮廓、孔轴、半径、体积和上下表面。由于缺少层间实厚，47,185 个非贯穿孔未挖出，未建器件与镀层。不能据此做背钻或整机干涉签核。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-body3",
+        "label": "STEP 板体与机械孔",
+        "short": "STEP 板体与机械孔",
+        "url": "../ice44/evidence/body.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-me",
+        "label": "设计包 · ME 04 图纸与总装 STEP",
+        "short": "设计包 · ME 04 图纸与总装 STEP",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE57",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "GLB 为什么将板厚放在第二个轴",
+    "tags": "IceCube SMB glTF 米 Y up 678436 三角形 Euler 欧拉数 -17470 封闭网格 单位换算",
+    "evidence": "板体网格有 678,436 个三角形。每条有向边都能配到反向边，独立读取为一个封闭体。8,736 处贯通空腔对应欧拉数 −17,470。glTF 以米表示，正 Y 轴朝上。",
+    "action": "回读后换回毫米，按宽、厚、高的顺序与 STEP 比对。体积差包含圆弧离散误差，显示图不能替代实体尺寸。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-mesh3",
+        "label": "GLB 三角网格",
+        "short": "GLB 三角网格",
+        "url": "../ice44/evidence/solid.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-tr3",
+        "label": "网格独立回读",
+        "short": "网格独立回读",
+        "url": "../ice44/evidence/import.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-body3",
+        "label": "STEP 板体与机械孔",
+        "short": "STEP 板体与机械孔",
+        "url": "../ice44/evidence/body.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE58",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "4330 根背钻标记如何按 21 张表逐孔验证",
+    "tags": "IceCube SMB 保护层 MNC_LAYER 方向 4258 54 18 2F 字段 4096 信号过孔 234",
+    "evidence": "在这个 BRD 版本上，非零标记的高字节与末层向前的层差相符，低字节与首层向后的层差相符。4,258 根由 L26 方向解释，54 根由 L44 方向解释，18 根由 L1 方向解释。21 张表的数量分别吻合。",
+    "action": "分别验证每个孔的原始线段端点、统一盘径和逐层孔盘图。保护层都能找到对应走线，推定的挖除范围没有其他同网接入。这是一份文件的归因，不能推广为文件格式规范。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-bd",
+        "label": "21 张表与逐孔匹配",
+        "short": "21 张表与逐孔匹配",
+        "url": "../ice44/evidence/backdrill.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE59",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "为什么表内两组最大深度相减都是 96.9 mil",
+    "tags": "IceCube SMB 八组上限差 96.9 介质厚度 L26 L44 不可切到的层 制造残桩",
+    "evidence": "由第 26 层和第 44 层方向向同一信号层核对时，8 组表内上限的差值都为 96.9 mil。它跨越多层及其间的介质。单独一层压后厚度与实际可保留残桩均未知。",
+    "action": "使用相同保护层作为比较基准，读取表头的起始面、单位与限制含义。查板厂成品截面、轴向误差和余桩要求，禁止把差值当作层间隙或钻程。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-ref",
+        "label": "SMB 逐网核对汇总",
+        "short": "SMB 逐网核对汇总",
+        "url": "../ice44/evidence/reference.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-bd",
+        "label": "21 张表与逐孔匹配",
+        "short": "21 张表与逐孔匹配",
+        "url": "../ice44/evidence/backdrill.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE60",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "背钻外径投影为何多出 95 对重叠",
+    "tags": "IceCube SMB 716 对 扩径投影 95 621 73 TSC 背钻投影和压合 78 额外相交",
+    "evidence": "按原孔径有 621 对投影重叠，73 对含带背钻标记的孔。按表中较大的刀具直径沿整个孔跨度保守投影后，共 716 对。新增的 95 对都涉及 TSC，78 对位于 L26 与 L27 的分界两侧。",
+    "action": "分开记录原孔与扩大投影，避免将两种统计相加。这 716 对均不共用铜层。真实钻尖、对位、分步压合及深度公差仍待核实。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-bd",
+        "label": "21 张表与逐孔匹配",
+        "short": "21 张表与逐孔匹配",
+        "url": "../ice44/evidence/backdrill.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sweep",
+        "label": "背钻投影与 55,816 个孔层位置",
+        "short": "背钻投影与 55,816 个孔层位置",
+        "url": "../ice44/evidence/sweep.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE61",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "背钻投影到周边铜的最近距离怎样核对",
+    "tags": "IceCube SMB V271716 L12 A2571627_0 55816 0.151914549 背钻铜距 逐层投影",
+    "evidence": "将 4,330 个标记展开到推定会经过的 55,816 个孔层位置，排除本孔自己的盘，保留其他同网与异网铜。统一孔盘几何下，最近点出现在 L12，V271716 到铜区 A2571627_0 约为 0.151915 mm。",
+    "action": "先核对接触图，再查每层轮廓。仅统计 0.25 mm 范围内的最近邻，超过范围只作下界。该量没有纳入轴向偏差、孔径偏差、钻尖或板厂工艺容限。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sweep",
+        "label": "背钻投影与 55,816 个孔层位置",
+        "short": "背钻投影与 55,816 个孔层位置",
+        "url": "../ice44/evidence/sweep.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-bd",
+        "label": "21 张表与逐孔匹配",
+        "short": "21 张表与逐孔匹配",
+        "url": "../ice44/evidence/backdrill.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE62",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R12 在编辑器里如何核实 94360 处无环层",
+    "tags": "IceCube SMB on noshape 铜层组 1308144 孔壁 1372286 原生有效性 9436 过孔 保存后回读",
+    "evidence": "对 9,436 根过孔在 L3、5、7、9、11、16、18、20、22、24 上设置不出独立环。编辑器按层、按组各读一次，直接读与另存后回读的结果一致。有效铜面数从 1,402,504 降到 1,308,144，钻孔所涉及的层位置保持 1,372,286。",
+    "action": "先核 44 层顺序，再读有效形状。无独立盘不等于该层没有孔壁，也不代表板厂同意生产。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-omit",
+        "label": "缺盘的十个层号",
+        "short": "缺盘的十个层号",
+        "url": "../ice44/evidence/omissions.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-oldmask",
+        "label": "统一孔盘直接及保存后读回",
+        "short": "统一孔盘直接及保存后读回",
+        "url": "../ice44/evidence/runtime11.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-masks",
+        "label": "逐层孔盘直接及保存后读回",
+        "short": "逐层孔盘直接及保存后读回",
+        "url": "../ice44/evidence/runtime12.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE63",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "去掉无环层 36506 个侧向接点会断路吗",
+    "tags": "IceCube SMB 保守图 R12 SG 829893 5182 845 无功能盘 孔壁侧接",
+    "evidence": "在保留孔的纵向连接前提下，去掉依赖无环层孔壁投影的 36,506 个接点，保留 829,893 个同网接点。5,182 个具名网络各自连通。另有 845 个无引脚的几何连通组。高速 2,048 条路径与 12,288 个候选地孔直连接点核对不变。",
+    "action": "按源孔号与层号删除接点，复算每个连通分量。无引脚组需单独追查，不能用具名网连通代替高频回流核验。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-strict",
+        "label": "无环层去除侧向接触",
+        "short": "无环层去除侧向接触",
+        "url": "../ice44/evidence/ringcheck.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-masks",
+        "label": "逐层孔盘直接及保存后读回",
+        "short": "逐层孔盘直接及保存后读回",
+        "url": "../ice44/evidence/runtime12.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE64",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "改用逐层铜环后背钻附近哪几处发生变化",
+    "tags": "IceCube SMB 52999 1734 96 逐层无环 背钻 邻近半径",
+    "evidence": "比较同一批孔的 55,816 个层位置，0.25 mm 搜索范围内有 52,999 条最近邻记录不变、96 条改变、1,734 条移出范围。另 987 个位置在两次都未命中。最近间隙仍在 L12，约 0.151915 mm。",
+    "action": "按孔号与层号比对，没命中只表示超过搜索半径。不能推断该层没有铜。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-masked",
+        "label": "分层盘径与背钻扫掠",
+        "short": "分层盘径与背钻扫掠",
+        "url": "../ice44/evidence/sweep-profile.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sweep",
+        "label": "背钻投影与 55,816 个孔层位置",
+        "short": "背钻投影与 55,816 个孔层位置",
+        "url": "../ice44/evidence/sweep.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-omit",
+        "label": "缺盘的十个层号",
+        "short": "缺盘的十个层号",
+        "url": "../ice44/evidence/omissions.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE65",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "TSC07_RD4 为什么只看终点会遗漏主干峰值",
+    "tags": "IceCube SMB L20 0.835516 TSC07_RD4P TSC07_RD4N 累积长度差 P N 沿线峰值 差分偏斜",
+    "evidence": "在 L20 从 U1 侧信号孔心累计 P 减 N，R12 主干接出处为 −0.835516 mm，连接器侧孔心为 −0.201234 mm。把接点投回原板，按真实圆弧积分，原板对应值为 −0.838213 与 −0.203936 mm。",
+    "action": "沿同参数截面核查，分清原有扇出与重画部分。不要把局部最大差值全部归因于重画。几何差不能代替传播时间。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-section",
+        "label": "主干剖面与原板切点",
+        "short": "主干剖面与原板切点",
+        "url": "../ice44/evidence/tandem.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-curves",
+        "label": "对应点距离与真实铜距",
+        "short": "对应点距离与真实铜距",
+        "url": "../ice44/tandem.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE66",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "主干沿线 135377 个位置如何与实际走线配准",
+    "tags": "IceCube SMB 同参数 内部峰值 575 对 TSC09_TD4 TSC36_TD5 TSC27_RD7 660076 终点误差",
+    "evidence": "重读 660,076 段定向线，逐根核层、宽和坐标。1,024 对主干共有 135,377 个对应点，575 对的最大绝对差在主干内部。末端绝对差最大为 TSC36_TD5 的 0.228965 mm，末端有符号差改变最多的是 TSC27_RD7，约 0.003056 mm。",
+    "action": "先对比 P、N 相同拟合参数位置，再单独检查两个过孔之间的总差。即便是 RX 也沿 U1 至接口方向累计。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-section",
+        "label": "主干剖面与原板切点",
+        "short": "主干剖面与原板切点",
+        "url": "../ice44/evidence/tandem.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-curves",
+        "label": "对应点距离与真实铜距",
+        "short": "对应点距离与真实铜距",
+        "url": "../ice44/tandem.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE67",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "同参数中心距可以直接拿来判最小铜距吗",
+    "tags": "IceCube SMB 等参数 截面 节距 弦段 0.403280057 0.253419585 真实最近点",
+    "evidence": "在新主干对应弦段间线性插值，得到同参数中心距 0.403280 至 0.404373 mm。另算两条折线上所有点之间的最近距离，扣掉两个半线宽，新主干两线间的最小铜距为 0.253420 mm。",
+    "action": "两根线最近的点可能位于不同参数处。还要检查接口扇出、其他差分对和周围全部铜，不要把新主干数据外推到全板。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-curves",
+        "label": "对应点距离与真实铜距",
+        "short": "对应点距离与真实铜距",
+        "url": "../ice44/tandem.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-section",
+        "label": "主干剖面与原板切点",
+        "short": "主干剖面与原板切点",
+        "url": "../ice44/evidence/tandem.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE68",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "MFG_STUB 为空时能否查到残桩公差",
+    "tags": "IceCube SMB 加工图注释 5 4±2 mil 7±5 mil N_BOT 0.0508 0.1524 保护层 残桩目标",
+    "evidence": "沿图形文字另查加工图注释 5，将起层、止层和不可切到的层配对。L26 侧的 9 组共 4,258 孔，目标 4 ± 2 mil，即 0.0508 至 0.1524 mm。L44 侧 8 组和 L1 侧 4 组为 7 ± 5 mil。",
+    "action": "再核对 21 组的孔数。不能套用另一位置指向不明的 ±4 mil 放宽字样，也不能把最近铜距当作残桩。实际孔深和切片另取证。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-fab",
+        "label": "加工图注释与背钻组",
+        "short": "加工图注释与背钻组",
+        "url": "../ice44/evidence/fabrication.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sourcefab",
+        "label": "加工图文字的版本和位置",
+        "short": "加工图文字的版本和位置",
+        "url": "../ice44/fabrication.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-bd",
+        "label": "21 张表与逐孔匹配",
+        "short": "21 张表与逐孔匹配",
+        "url": "../ice44/evidence/backdrill.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE69",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "加工图的压接孔与通孔镀铜要求如何区分",
+    "tags": "IceCube SMB DFM press fit 成品孔径 ±2mil ±3mil 铜厚 IPC 镀层 环宽 0.8mil 3级",
+    "evidence": "图注 1 对整板与电测用 2 级，对镀层与环宽用 3 级。镀通孔孔铜厚度在无另注时，平均至少 1 mil，单点至少 0.8 mil。图注 3 对无特别说明的成品孔径用 ±3 mil，压接孔用 ±2 mil。",
+    "action": "将刀具、成品孔和孔铜分列。按图注 6 与 10 向板厂索取压接孔钻刀、平均孔铜以及压接孔和非镀孔孔径实测报告。勿套用通用直径公差。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fab",
+        "label": "加工图注释与背钻组",
+        "short": "加工图注释与背钻组",
+        "url": "../ice44/evidence/fabrication.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sourcefab",
+        "label": "加工图文字的版本和位置",
+        "short": "加工图文字的版本和位置",
+        "url": "../ice44/fabrication.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE70",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "47.5 mm 以上 BGA 怎样核验平面变化",
+    "tags": "IceCube SMB 加工图注释 9 丝印角 对角线 -6mil +2mil 平整度 Cpk 1.33 出货",
+    "evidence": "本图注释 9 要求 47.5 mm 及以上的 BGA 区从丝印角沿对角测量，平面变化在 −6 至 +2 mil，出货提供平整度数据。图注 7 提出过程能力 Cpk ≥ 1.33。",
+    "action": "在板厂报告中标出各封装区域、测量基准、样本和分布。板体模型中的水平面与该批次的工艺能力无关。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-fab",
+        "label": "加工图注释与背钻组",
+        "short": "加工图注释与背钻组",
+        "url": "../ice44/evidence/fabrication.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-body3",
+        "label": "STEP 板体与机械孔",
+        "short": "STEP 板体与机械孔",
+        "url": "../ice44/evidence/body.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE71",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "BRD 内嵌的 LayerStackUp 可以代替压合表吗",
+    "tags": "IceCube SMB XML 默认厚度 FR-4 8mil COPPER 1.2mil 叠构 Gerber SI",
+    "evidence": "这个版本的 XML 列出了 16 项绘图层类别。默认铜厚 1.2 mil 和 FR-4 厚 8 mil 没有逐层对应关系。当前解析器也没有读到有序材料行。图注 11 与 12 指向 Gerber 包的叠构和信号完整性文件。",
+    "action": "按版本索取逐层铜厚、压合介质、材料参数和 SI 约束。交叉核对 26＋18 和板厚公差。解析器没有返回不表示原始设计从未配置这些信息。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fab",
+        "label": "加工图注释与背钻组",
+        "short": "加工图注释与背钻组",
+        "url": "../ice44/evidence/fabrication.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sourcefab",
+        "label": "加工图文字的版本和位置",
+        "short": "加工图文字的版本和位置",
+        "url": "../ice44/fabrication.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-talk",
+        "label": "Zhou、Niazmand 讲义第 7 页",
+        "short": "Zhou、Niazmand 讲义第 7 页",
+        "url": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE72",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "44 层哪层残铜率最高和最低",
+    "tags": "IceCube SMB 图注 8 DFM 逐层残铜率 L18 15.657 L25 93.559 5895.94567 去环减铜",
+    "evidence": "按 R12 名义几何，铜面取并集再扣穿过该层的名义孔，除以扣去轮廓槽的板框面积 98,019.20 mm²。L18 约 15.657%，L25 约 93.559%。与 R11 同一算法比较，省去独立铜环后各层合计少 5,895.95 mm²。",
+    "action": "返回加工图注释 8，向板厂索取每层实际残铜率。几何数值未计入背钻扩孔、补铜、镀覆和蚀刻。不能用其替代板厂报告。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fab",
+        "label": "加工图注释与背钻组",
+        "short": "加工图注释与背钻组",
+        "url": "../ice44/evidence/fabrication.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-fill",
+        "label": "R12 逐层残铜率",
+        "short": "R12 逐层残铜率",
+        "url": "../ice44/evidence/density.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-surf",
+        "label": "分层积分方法",
+        "short": "分层积分方法",
+        "url": "../ice44/density.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-omit",
+        "label": "缺盘的十个层号",
+        "short": "缺盘的十个层号",
+        "url": "../ice44/evidence/omissions.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE73",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "CU-5.19.14 如何查找局部铜分布",
+    "tags": "IceCube SMB 43956 37×27 残铜热图 10mm 顶行 5mm 局部密度 正交积分",
+    "evidence": "每层分为 37 列和 27 行。格号从左下角起，最后一行高 5 mm。CU-5.19.14 对应 L5 的 X 180 至 190、Y 130 至 140 mm。横向 0.005 mm 和纵向 0.0025 mm 积分的整层结果相差最多 0.003731 个百分点，单格最多 0.238266 个百分点。",
+    "action": "从热图跳回该格并切换上下层，检查局部铜面突变。正交复算只度量数值算法的一致性，仍共用相同的圆弧和孔形近似。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-fill",
+        "label": "R12 逐层残铜率",
+        "short": "R12 逐层残铜率",
+        "url": "../ice44/evidence/density.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-surf",
+        "label": "分层积分方法",
+        "short": "分层积分方法",
+        "url": "../ice44/density.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-fab",
+        "label": "加工图注释与背钻组",
+        "short": "加工图注释与背钻组",
+        "url": "../ice44/evidence/fabrication.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE74",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "PU2978 的 16 路 PWM 怎样分到 32 条支路",
+    "tags": "IceCube SMB 核心电源 0.8V VDDC PWM16 55脚 PR3213 PU3217 CORE-16A 输入组 0 和 1",
+    "evidence": "原图第 79 页从 PU2978 各 PWM 输出分出两条路径，第 80 至 95 页分别为 A、B。PWM16 从 55 脚出发，经 PR3213 到 PU3217.28，属于 16A。A 和 B 输入分别接到 VIN_0 与 VIN_1。",
+    "action": "先查功能名旁的脚号。不能用序号反推，PWM14 是 1 脚，PWM15 是 56 脚。沿各支路逐个核对六个输入脚、八个开关脚和十个地脚。不能推断真实运行相位。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 79–95 页",
+        "short": "SMB 图纸 08 第 79–95 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pcore",
+        "label": "电源支路和去耦路径的提取",
+        "short": "电源支路和去耦路径的提取",
+        "url": "../ice44/core.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pdraw",
+        "label": "核心供电分图与错接对照",
+        "short": "核心供电分图与错接对照",
+        "url": "../ice44/evidence/powerdraw.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE75",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "为什么辅助绕组从 16A 跨到 1B",
+    "tags": "IceCube SMB 四端电感 辅助连接 PL3220.3 PL3053.2 16A1B 15A 2A 15B 2B 32 条支路 顺序",
+    "evidence": "32 个电感的 1 脚属于独立开关网，4 脚都进入 XP0R8V_TH6_VDDC。按 2、3 脚连接顺序，从 PL3045 到 PL3224，依次为 A 奇数、A 偶数、B 奇数、B 偶数。PL3220.3 与 PL3053.2 同属 VDD_CORE_S_16A1B。",
+    "action": "搜索 CORE-16A，查看下一支路。用实际端子连图，要求每步唯一且 32 个节点都访问一次。切勿按位号递增连线或把顺序当作绕组极性。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 80–95 页",
+        "short": "SMB 图纸 08 第 80–95 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-pcore",
+        "label": "电源支路和去耦路径的提取",
+        "short": "电源支路和去耦路径的提取",
+        "url": "../ice44/core.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE76",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "为什么板上有吸收支路却不进两份物料表",
+    "tags": "IceCube SMB NO_ASSY=TRUE DNP 64 个 RC PC1488 C3316 R3028 SNB 选装 开关节点",
+    "evidence": "每条支路的开关节点旁各有一对可选电容和电阻。逐个按图形文字位置核对 NO_ASSY 标记，两份物料清单都未列这 64 个位置。1B 的 C3316、R3028 位号前缀与其余支路不一样。",
+    "action": "保留焊盘、电气邻接和不装属性，在 KiCad 网表核查 DNP 集合。不能根据 PCB 上存在铜盘推断实际焊接状态。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 80–95 页",
+        "short": "SMB 图纸 08 第 80–95 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-bom",
+        "label": "设计包 · SMB 07 与总装 08",
+        "short": "设计包 · SMB 07 与总装 08",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pdraw",
+        "label": "核心供电分图与错接对照",
+        "short": "核心供电分图与错接对照",
+        "url": "../ice44/evidence/powerdraw.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pcore",
+        "label": "电源支路和去耦路径的提取",
+        "short": "电源支路和去耦路径的提取",
+        "url": "../ice44/core.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE77",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "交换 PL3220.3 和 PL3221.3 为什么 ERC 仍为零",
+    "tags": "IceCube SMB KiCad 5 页供电分图 核心供电 150 网 1144 165 端子置换 假阴性",
+    "evidence": "原图与 BRD 核对后建立五页互连分图。165 个器件的局部连接包括 150 个网络和 1,144 个端子。在临时副本中交换两个 3 脚对应的网络，两版的 ERC 均无报告。",
+    "action": "在导出网表中逐网核对完整的位号和引脚集合，且要求唯一。负例只有指定的两个端子对调，端子检查将它退回。中性引脚的 ERC 不验证供电功能。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-pdraw",
+        "label": "核心供电分图与错接对照",
+        "short": "核心供电分图与错接对照",
+        "url": "../ice44/evidence/powerdraw.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-emit",
+        "label": "供电分图导出与端子比对",
+        "short": "供电分图导出与端子比对",
+        "url": "../ice44/powerdraw.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE78",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "1356 个核心供电端子如何拆分",
+    "tags": "IceCube SMB 561 个 U1 球位 760 颗电容 32 个电感 3 个电阻 XP0R8V_TH6_VDDC VDDC_101 第146页",
+    "evidence": "按第 146 页双侧列方向逐行匹配 VDDC_1 至 VDDC_561 和球位。XP0R8V_TH6_VDDC 有 561 个 U1 球、760 个电容端子、32 个电感输出端及 3 个电阻端子。760 颗电容的另一脚均为 SG。",
+    "action": "分别对照原理图、BRD、编辑器导出的 tEDAx 和 R12 接触图。完整端子集合一致仅证实名义连通，不足以推导负载电流、纹波、压降和功率裕量。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 146 页",
+        "short": "SMB 图纸 08 第 146 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 151–152 页",
+        "short": "SMB 图纸 08 第 151–152 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pcore",
+        "label": "电源支路和去耦路径的提取",
+        "short": "电源支路和去耦路径的提取",
+        "url": "../ice44/core.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE79",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "C1762.1 的地端为什么没有焊盘直连孔",
+    "tags": "IceCube SMB CAP-C1762 W1588720 A3632820 V256841 U1.BN109 1.559593 接地 34 条",
+    "evidence": "在 L44，C1762.1 先经过短线 W1588720 到铜区 A3632820。按接触步数筛选后有 34 个候选。孔心平面偏移最小的 V256841 约为 1.559593 mm，经该孔到达 L1 的 U1.BN109。",
+    "action": "从电容接地焊盘出发，最多经过两个附加铜对象，找一根孔能接到同网球位的路径。偏移按两中心点计算，不是电流走过的距离。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pcore",
+        "label": "电源支路和去耦路径的提取",
+        "short": "电源支路和去耦路径的提取",
+        "url": "../ice44/core.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-strict",
+        "label": "无环层去除侧向接触",
+        "short": "无环层去除侧向接触",
+        "url": "../ice44/evidence/ringcheck.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 151 页",
+        "short": "SMB 图纸 08 第 151 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE80",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "560 颗核心去耦电容哪些不能只查直连过孔",
+    "tags": "IceCube SMB 背面去耦区 557 559 供电端 地端 C1799 C1896 PC3226 C1163 U1.AY102 U1.CJ103",
+    "evidence": "按封装和网络筛选 U1 背面的核心去耦位置，包含 PC3226 而不包括 C1163。559 个供电端与 557 个接地端可直接经一孔追至 U1。C1799 两端需经过铜区，C1762 和 C1896 的接地端各需额外铜对象。",
+    "action": "按同网同层接触判定，不按平面近邻分配。U1.AY102 和 U1.CJ103 未找到这样的直接电容对应关系。接触路径不能代替去耦阻抗与回路电感测量。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-core",
+        "label": "核心电源分支与球位证据",
+        "short": "核心电源分支与球位证据",
+        "url": "../ice44/evidence/core.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-pcore",
+        "label": "电源支路和去耦路径的提取",
+        "short": "电源支路和去耦路径的提取",
+        "url": "../ice44/core.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 95 页",
+        "short": "SMB 图纸 08 第 95 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-sch",
+        "label": "SMB 图纸 08 第 151–152 页",
+        "short": "SMB 图纸 08 第 151–152 页",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE81",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "WEB-27 同层最窄的两个孔在什么网络",
+    "tags": "IceCube SMB V1428614 V457646 孔边距 0.2032 0.4572 0.254 XP12R0V_XP0R8V_TH6_VDDC_VIN_0",
+    "evidence": "L27 上 V1428614 与 V457646 都属于同一条供电网。孔心距 0.4572 mm，减去两孔半径之和 0.254 mm 后，孔边距是 0.2032 mm。它也是本次推定扩径模型中所有共层孔的最小值。",
+    "action": "在 R12 离线图查 WEB-27。切层后重新选出该层最小值。间距对象是名义孔边，别把铜环、焊盘边或图面保护层混进来。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-webs",
+        "label": "逐层孔边距与长槽遍历",
+        "short": "逐层孔边距与长槽遍历",
+        "url": "../ice44/evidence/webs.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-webcode",
+        "label": "投影与分层孔距复算",
+        "short": "投影与分层孔距复算",
+        "url": "../ice44/webs.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE82",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "WEB-X-12 的异网孔距为什么要减两次半径",
+    "tags": "IceCube SMB TSC39_TD4 V103359 V211243 0.295148 异网孔边距 0.3048",
+    "evidence": "L12 的 V103359 和 V211243 分别在 TSC39_TD4 的正负网上。中心距 0.599948 mm，按推定经过层采用 0.3048 mm 外径，各减半个直径后得到 0.295148 mm。该模型下第 6 至 26 层异网最小值相同，孔对可能不同。",
+    "action": "用 WEB-X-12 检查异网最小值，换到保护层后改用该层的实际孔径。不能用这一距离推断制造公差余量。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-webs",
+        "label": "逐层孔边距与长槽遍历",
+        "short": "逐层孔边距与长槽遍历",
+        "url": "../ice44/evidence/webs.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-webcode",
+        "label": "投影与分层孔距复算",
+        "short": "投影与分层孔距复算",
+        "url": "../ice44/webs.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE83",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "层压分界两侧有多少对异网孔投影",
+    "tags": "IceCube SMB L26 L27 330 252 界面 异网投影 孔轴向余量 背钻外径",
+    "evidence": "原孔径投影相交的 621 对孔中，有 473 对分跨 L26 和 L27 分界，其中 252 对属于不同网络。按背钻外径作保守投影，716 对中有 551 对分跨这道分界，其中 330 对异网。没有发现共用铜层的投影交叠孔对。",
+    "action": "先找两边各自的起止面和保护层，再查压合后介质厚度、实际停钻位置和工厂公差。不能直接把两个相邻层号之间的距离当成安全余量。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-webs",
+        "label": "逐层孔边距与长槽遍历",
+        "short": "逐层孔边距与长槽遍历",
+        "url": "../ice44/evidence/webs.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-webcode",
+        "label": "投影与分层孔距复算",
+        "short": "投影与分层孔距复算",
+        "url": "../ice44/webs.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-talk",
+        "label": "Zhou、Niazmand 讲义第 7 页",
+        "short": "Zhou、Niazmand 讲义第 7 页",
+        "url": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+        "kind": "doc"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE84",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "长槽到邻孔不能只量槽中心",
+    "tags": "IceCube SMB P2385494 P2385495 V1046263 P2482029 2.095754 0.486664 槽边",
+    "evidence": "沿长槽两端圆弧中心之间的轴段取最近点，再减去两物体的半径。P2385494 最近的是 V1046263，间距 2.095754 mm。P2385495 最近的是 P2482029，间距 0.486664 mm。这两处均在普通邻域筛选半径之外。",
+    "action": "额外遍历每只长槽和其余所有开口，分别检查短边圆弧和直边。槽的加工余量还需结合工艺和公差另核。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-webs",
+        "label": "逐层孔边距与长槽遍历",
+        "short": "逐层孔边距与长槽遍历",
+        "url": "../ice44/evidence/webs.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-webcode",
+        "label": "投影与分层孔距复算",
+        "short": "投影与分层孔距复算",
+        "url": "../ice44/webs.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-brd",
+        "label": "设计包 · B0001-05 R01",
+        "short": "设计包 · B0001-05 R01",
+        "url": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+        "kind": "doc"
+      }
+    ]
+  },
+  {
+    "id": "ICE85",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "从恢复的原件重建后应该逐字节相同吗",
+    "tags": "IceCube SMB 297 个文件 重放 摘要 兼容 SQLite 72 步 19771496743 R5 model",
+    "evidence": "从已核对的输入重建，对照清单中 297 个文件逐字节相同，共 19,771,496,743 字节。R5 的一个间距报告后来补了 model 字段，该差异独立检查。编辑器耗时、路径、原生日志等不能全都按字节比较。",
+    "action": "复查软件版本、输入 SHA-256、每个版本的原图与另存图、端点、规则类目与数据库。摘要不符则退回定位差异。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-reload",
+        "label": "重建摘要与文件差异",
+        "short": "重建摘要与文件差异",
+        "url": "../ice44/evidence/repeat.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-rebuild",
+        "label": "从同版原件重新建立数据",
+        "short": "从同版原件重新建立数据",
+        "url": "../ice44/reconstruct.py",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-guide72",
+        "label": "离线复核命令",
+        "short": "离线复核命令",
+        "url": "../ice44/reproduce.md",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE86",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R12 整板 DRC 还有多少条未决",
+    "tags": "IceCube SMB R12 621 条 0 飞线 1242 对象 72 TSC 原生 设计规则未通过",
+    "evidence": "R12 原生报告无飞线、无短接组合，仍有 621 条孔投影报告，涉及 1,242 个对象。72 对中至少一个过孔在高速网络上。每一对都能在原始跨度表中找到，未发现两孔共用铜层。",
+    "action": "在 R12 页查 DRC-1，查看两孔的网络、实际层跨度和投影。另核压合工艺。不得把无飞线转写成 DRC 通过。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-whole12",
+        "label": "逐版原生规则检查",
+        "short": "逐版原生规则检查",
+        "url": "../ice44/evidence/whole.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-locator12",
+        "label": "违规孔对与原件跨度匹配",
+        "short": "违规孔对与原件跨度匹配",
+        "url": "../ice44/evidence/locations12.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-mapper12",
+        "label": "原生报告的对象定位算法",
+        "short": "原生报告的对象定位算法",
+        "url": "../ice44/locate.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE87",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "为什么 hole_overlap 进度会出现两种总数",
+    "tags": "IceCube SMB 967644 55918 进度行 圆孔 pcb-rnd R12 判读 两阶段",
+    "evidence": "同一条规则会先遍历全部对象，再枚举圆孔。R12 的 836348 个线对象、90054 个孔盘、7990 个铜区、8313 个器件及每个器件的 3 个辅助标记相加为 967644。随后的圆孔枚举范围是 55918。时间采样可能刚好记录到前一阶段。",
+    "action": "先用回读对象数检查筛选阶段，只有在实际比对前且累积违规为零才能按筛选解释。必须另见正确的圆孔比较范围、连续诊断编号和检查结束记录。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-scan12",
+        "label": "进度行与扫描范围",
+        "short": "进度行与扫描范围",
+        "url": "../ice44/evidence/progress.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-whole12",
+        "label": "逐版原生规则检查",
+        "short": "逐版原生规则检查",
+        "url": "../ice44/evidence/whole.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-mapper12",
+        "label": "原生报告的对象定位算法",
+        "short": "原生报告的对象定位算法",
+        "url": "../ice44/locate.py",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE88",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "整板规则的计数为什么分阶段下降",
+    "tags": "IceCube SMB 6700 6692 6690 6678 632 621 版本轨迹 6046 11",
+    "evidence": "整板原生报告数依次为 R4 的 6700、R5 的 6692、R6 和 R7 的 6690、R8 的 6678、R9 和 R10 的 632、R11 和 R12 的 621。R9 消除了 6046 条线宽报告，R11 消除了 11 条搭接报告。R12 单独复核分层孔盘，报告数没有变化。",
+    "action": "固定规则值、板版本和回读模型再比较。追溯到对象，核对连通图、移动线段与新增开窗。不得用减少报告的数量推断阻抗或良率。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-whole12",
+        "label": "逐版原生规则检查",
+        "short": "逐版原生规则检查",
+        "url": "../ice44/evidence/whole.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-locator12",
+        "label": "违规孔对与原件跨度匹配",
+        "short": "违规孔对与原件跨度匹配",
+        "url": "../ice44/evidence/locations12.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-scan12",
+        "label": "进度行与扫描范围",
+        "short": "进度行与扫描范围",
+        "url": "../ice44/evidence/progress.json",
+        "kind": "lab"
+      }
+    ]
+  },
+  {
+    "id": "ICE89",
+    "chapter": "IceCube 44 层交换主板",
+    "title": "R12 逐对象查询库换环境后 SHA-256 不同怎么办",
+    "tags": "IceCube SMB SMB-R12.sqlite 358063 行 20 张表 第100字节 SQLite 3.53.2 3.53.4",
+    "evidence": "两次在 SQLite 3.53.2 构建的登记文件逐字节一致。在 3.53.4 环境构建时，20 张表、358063 行按列排序核对一致。文件只在偏移 99 处相异，该处属于写入程序的版本号。替代文件仍会被查询入口拒绝。",
+    "action": "先核对来源与文件头，再比表结构、每列值和完整性。不能通过修改文件头或更换摘要来复用旧核验结果。",
+    "scope": "reference-study",
+    "refs": [
+      {
+        "source": "ice-cat",
+        "label": "R12 逐对象核对目录",
+        "short": "R12 逐对象核对目录",
+        "url": "../ice44/evidence/catalog12.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-catcheck",
+        "label": "两版 SQLite 内容和版本字节比较",
+        "short": "两版 SQLite 内容和版本字节比较",
+        "url": "../ice44/evidence/catalog-replay.json",
+        "kind": "lab"
+      },
+      {
+        "source": "ice-guide72",
+        "label": "离线复核命令",
+        "short": "离线复核命令",
+        "url": "../ice44/reproduce.md",
+        "kind": "lab"
+      }
+    ]
+  }
+]

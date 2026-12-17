@@ -1,0 +1,36 @@
+{
+  "candidates": 4096,
+  "checked_both_models": true,
+  "conductors": 2048,
+  "direct_taps": 12288,
+  "distance_mm": {
+    "asic": [
+      0.572417,
+      0.583206
+    ],
+    "socket": [
+      0.610363,
+      0.610617
+    ]
+  },
+  "index": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+  "model": "S44-R6",
+  "native": "573ac20f0db3fca31727db54b2abddedc95484c3d294b2c45371443aab746e49",
+  "release": "BLOCKED",
+  "resolved": "6ae52ac83886439d8a1f626f9dc4126c953e0f93a4df687655fd4225a1029e84",
+  "same_region_pairs": {
+    "2": 2048,
+    "4": 256,
+    "6": 512,
+    "8": 512,
+    "10": 512,
+    "12": 256,
+    "15": 256,
+    "17": 512,
+    "19": 512,
+    "21": 512,
+    "23": 256
+  },
+  "si_signoff": false,
+  "witnesses": "d08d879d7e41ecf0f53af9a8eaaa0e03fddd0948807df67353df6b8c6dca3126"
+}

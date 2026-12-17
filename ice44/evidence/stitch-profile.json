@@ -1,0 +1,92 @@
+{
+  "added_joins": 2,
+  "basis": "d5120d4185fef1b809ada6c52dbbfadbf3508962c59f8a49c96e1cc36168244e",
+  "controlled_graph": "6ae52ac83886439d8a1f626f9dc4126c953e0f93a4df687655fd4225a1029e84",
+  "details": "9ae15aa401ddf251f5440be571d3e0cff53601f59f370045dde2207699b28dd6",
+  "electrical_signoff": false,
+  "graph": "69cf2003339de5d41b16e4b4d095651b9664fffea959061dc9d25373b27f9389",
+  "inward_per_object_mm": 0.0127,
+  "local": {
+    "added_length_mm": 0.428788413,
+    "closest_type": "V",
+    "common_chord_after_mm": 0.1524,
+    "common_chord_mm": 0.099648579,
+    "layer": 1,
+    "named_net": "SG",
+    "nearby_tsc_mm": 0.567027405,
+    "nearest_foreign_mm": 0.567027405,
+    "overlap_mm": 0.011647587,
+    "site": "U1.E99",
+    "via": "V1077872",
+    "width_mm": 0.1524
+  },
+  "mode": "barrel",
+  "model": "S44-R7",
+  "normal": {
+    "contacts": 866599,
+    "electrical_signoff": false,
+    "foreign_objects_by_net": 0,
+    "foreign_overlaps": {},
+    "joined": 5182,
+    "layers": 44,
+    "named": 5182,
+    "objects": {
+      "A": 8131,
+      "P": 34292,
+      "V": 55673,
+      "W": 12116
+    },
+    "release": "BLOCKED",
+    "single_contact_unnamed": 655,
+    "split": 0,
+    "tsc_foreign": 0,
+    "tsc_joined": 2048,
+    "uncontacted_groups": 845
+  },
+  "release": "BLOCKED",
+  "sensitivity": {
+    "affected_named": 46,
+    "affected_tsc": 0,
+    "covering_objects": {
+      "A": 80,
+      "AP": 1515
+    },
+    "lost_types": {
+      "AA": 207,
+      "AV": 22,
+      "PV": 159,
+      "VV": 149488,
+      "VW": 3
+    },
+    "markers_covered": 1595,
+    "markers_uncovered": 0,
+    "removed": 149879,
+    "separated_nets": 0,
+    "summary": {
+      "contacts": 716720,
+      "electrical_signoff": false,
+      "foreign_objects_by_net": 0,
+      "foreign_overlaps": {},
+      "joined": 5182,
+      "layers": 44,
+      "named": 5182,
+      "objects": {
+        "A": 9249,
+        "P": 34292,
+        "V": 55673,
+        "W": 12116
+      },
+      "release": "BLOCKED",
+      "single_contact_unnamed": 655,
+      "split": 0,
+      "tsc_foreign": 0,
+      "tsc_joined": 2048,
+      "uncontacted_groups": 2104
+    },
+    "types_split": {
+      "A": 32
+    },
+    "vanished": 0
+  },
+  "source": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c"
+}

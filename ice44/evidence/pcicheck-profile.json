@@ -1,0 +1,90 @@
+{
+  "below_rule": 0,
+  "clearances": [
+    0.0804400573,
+    0.0806409238,
+    0.0808015314,
+    0.080936982,
+    0.0809711852,
+    0.0809768201
+  ],
+  "contacts_preserved": 866599,
+  "details": "9ae15aa401ddf251f5440be571d3e0cff53601f59f370045dde2207699b28dd6",
+  "electrical_signoff": false,
+  "graph": "14d6192a7e218f5ff991f8731c2513ccd6ce40a2713544bd7184d553f3b2e119",
+  "min_gap_mm": 0.0804400573,
+  "mode": "barrel",
+  "model": "S44-R8",
+  "near": "b192904c713234133b1a68a9755241a4d5fe8ec82c868d1841b2501966263273",
+  "newly_outside_mm2": 0.0137434744,
+  "normal": {
+    "contacts": 866599,
+    "electrical_signoff": false,
+    "foreign_objects_by_net": 0,
+    "foreign_overlaps": {},
+    "joined": 5182,
+    "layers": 44,
+    "named": 5182,
+    "objects": {
+      "A": 8131,
+      "P": 34292,
+      "V": 55673,
+      "W": 12116
+    },
+    "release": "BLOCKED",
+    "single_contact_unnamed": 655,
+    "split": 0,
+    "tsc_foreign": 0,
+    "tsc_joined": 2048,
+    "uncontacted_groups": 845
+  },
+  "pairs_within_082": 1038,
+  "previous": "69cf2003339de5d41b16e4b4d095651b9664fffea959061dc9d25373b27f9389",
+  "release": "BLOCKED",
+  "sensitivity": {
+    "affected_named": 46,
+    "affected_tsc": 0,
+    "covering_objects": {
+      "A": 80,
+      "AP": 1515
+    },
+    "lost_types": {
+      "AA": 207,
+      "AV": 22,
+      "PV": 159,
+      "VV": 149488,
+      "VW": 3
+    },
+    "markers_covered": 1595,
+    "markers_uncovered": 0,
+    "removed": 149879,
+    "separated_nets": 0,
+    "summary": {
+      "contacts": 716720,
+      "electrical_signoff": false,
+      "foreign_objects_by_net": 0,
+      "foreign_overlaps": {},
+      "joined": 5182,
+      "layers": 44,
+      "named": 5182,
+      "objects": {
+        "A": 9249,
+        "P": 34292,
+        "V": 55673,
+        "W": 12116
+      },
+      "release": "BLOCKED",
+      "single_contact_unnamed": 655,
+      "split": 0,
+      "tsc_foreign": 0,
+      "tsc_joined": 2048,
+      "uncontacted_groups": 2104
+    },
+    "types_split": {
+      "A": 32
+    },
+    "vanished": 0
+  },
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "windows": "7aa46c7e87a546bd070e1428ecd01d7d4b17370b064b53777a98b45e2afd3b1e"
+}

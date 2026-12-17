@@ -1,0 +1,34 @@
+{
+  "any_TSC": {
+    "pair hole": 72
+  },
+  "findings": 6678,
+  "guided_lines": {},
+  "index": "7a6eca3d0d7184976a0c5eb6a88a2d1674fc5711488d24f523756ee77401bf03",
+  "matched_separate_spans": 621,
+  "objects": 7310,
+  "origins": {
+    "broken net": {
+      "area+area": 9,
+      "area+terminal": 2
+    },
+    "pair hole": {
+      "via+via": 621
+    },
+    "thin copper": {
+      "BRD": 6046
+    }
+  },
+  "paired": false,
+  "plain": null,
+  "point_navigation": 9,
+  "release": "BLOCKED",
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "tagged": "59bcde947a7a958f47d3967bd67168731185007c5350f1a77629b609fb0c2656",
+  "width_mm": {
+    "0.0762": 4766,
+    "0.0889": 856,
+    "0.09906": 424
+  },
+  "without_anchor": 0
+}

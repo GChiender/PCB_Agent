@@ -1,0 +1,530 @@
+{
+  "assembly": {
+    "coincident": 56,
+    "machine_file_validated": false,
+    "non_drilled_markers": 16646,
+    "pin_drill_records": 311,
+    "pin_registration": {
+      "bottom": 14880,
+      "max_error_mm": 0.000254,
+      "offset": 139,
+      "top": 19565
+    },
+    "reflection_candidates": 285,
+    "reflections_with_trace": 144,
+    "shared_features": 64,
+    "shared_max_error_mm": 0.000254,
+    "span_correlation": [
+      {
+        "observed_with_trace": 217,
+        "records": 1565,
+        "start": 1,
+        "stop": 2
+      },
+      {
+        "observed_with_trace": 946,
+        "records": 1427,
+        "start": 1,
+        "stop": 3
+      },
+      {
+        "observed_with_trace": 5136,
+        "records": 27567,
+        "start": 1,
+        "stop": 26
+      },
+      {
+        "observed_with_trace": 732,
+        "records": 8488,
+        "start": 1,
+        "stop": 44
+      },
+      {
+        "observed_with_trace": 568,
+        "records": 14354,
+        "start": 27,
+        "stop": 44
+      },
+      {
+        "observed_with_trace": 734,
+        "records": 877,
+        "start": 42,
+        "stop": 44
+      },
+      {
+        "observed_with_trace": 38,
+        "records": 1395,
+        "start": 43,
+        "stop": 44
+      }
+    ],
+    "total_chart_records": 55984,
+    "via_records": 55673
+  },
+  "counts": {
+    "anonymous_with_contacts": 655,
+    "contacts": 34292,
+    "custom_envelopes": 2435,
+    "mechanical": 89,
+    "merged_J_features": 64,
+    "nets_with_contacts": 5837,
+    "obround_proxies": 2,
+    "pin_bearing_parts": 8313,
+    "plated_pin_holes": 158,
+    "retained_raw_segments": 59727,
+    "via_barrels": 55673
+  },
+  "edge_findings": [
+    {
+      "layer": 44,
+      "region": 1328295,
+      "slot_overlap_mm2": 27.356162
+    },
+    {
+      "layer": 44,
+      "overhang_mm": 0.220325,
+      "region": 2382547
+    },
+    {
+      "layer": 1,
+      "overhang_mm": 0.220325,
+      "region": 2382552
+    },
+    {
+      "layer": 44,
+      "overhang_mm": 0.220325,
+      "region": 2382632
+    },
+    {
+      "layer": 1,
+      "overhang_mm": 0.220325,
+      "region": 2382638
+    }
+  ],
+  "electrical_signoff": false,
+  "layers": [
+    {
+      "guided_lines": 0,
+      "id": 1,
+      "name": "Cu01_TOP",
+      "regions": 3997,
+      "retained_lines": 16413,
+      "vertices": 192402,
+      "windows": 2401
+    },
+    {
+      "guided_lines": 0,
+      "id": 2,
+      "name": "Cu02_L02_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 161743,
+      "windows": 2557
+    },
+    {
+      "guided_lines": 0,
+      "id": 3,
+      "name": "Cu03_L03_SIG1",
+      "regions": 950,
+      "retained_lines": 17234,
+      "vertices": 476463,
+      "windows": 4763
+    },
+    {
+      "guided_lines": 0,
+      "id": 4,
+      "name": "Cu04_L04_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 211324,
+      "windows": 2278
+    },
+    {
+      "guided_lines": 70176,
+      "id": 5,
+      "name": "Cu05_L05_SIG2",
+      "regions": 229,
+      "retained_lines": 16375,
+      "vertices": 461373,
+      "windows": 5143
+    },
+    {
+      "guided_lines": 0,
+      "id": 6,
+      "name": "Cu06_L06_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 201878,
+      "windows": 2275
+    },
+    {
+      "guided_lines": 68029,
+      "id": 7,
+      "name": "Cu07_L07_SIG3",
+      "regions": 199,
+      "retained_lines": 18291,
+      "vertices": 465634,
+      "windows": 5715
+    },
+    {
+      "guided_lines": 0,
+      "id": 8,
+      "name": "Cu08_L08_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 185921,
+      "windows": 2275
+    },
+    {
+      "guided_lines": 71639,
+      "id": 9,
+      "name": "Cu09_L09_SIG4",
+      "regions": 183,
+      "retained_lines": 6626,
+      "vertices": 370741,
+      "windows": 4514
+    },
+    {
+      "guided_lines": 0,
+      "id": 10,
+      "name": "Cu10_L10_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 179505,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 78164,
+      "id": 11,
+      "name": "Cu11_L11_SIG5",
+      "regions": 194,
+      "retained_lines": 12105,
+      "vertices": 370671,
+      "windows": 4423
+    },
+    {
+      "guided_lines": 0,
+      "id": 12,
+      "name": "Cu12_L12_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 172529,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 0,
+      "id": 13,
+      "name": "Cu13_L13_VCC_GND",
+      "regions": 4,
+      "retained_lines": 0,
+      "vertices": 194154,
+      "windows": 2248
+    },
+    {
+      "guided_lines": 0,
+      "id": 14,
+      "name": "Cu14_L14_VCC_GND",
+      "regions": 3,
+      "retained_lines": 0,
+      "vertices": 185686,
+      "windows": 2252
+    },
+    {
+      "guided_lines": 0,
+      "id": 15,
+      "name": "Cu15_L15_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 177201,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 83893,
+      "id": 16,
+      "name": "Cu16_L16_SIG6",
+      "regions": 275,
+      "retained_lines": 8652,
+      "vertices": 334819,
+      "windows": 4274
+    },
+    {
+      "guided_lines": 0,
+      "id": 17,
+      "name": "Cu17_L17_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 193670,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 97392,
+      "id": 18,
+      "name": "Cu18_L18_SIG7",
+      "regions": 215,
+      "retained_lines": 5595,
+      "vertices": 300372,
+      "windows": 4134
+    },
+    {
+      "guided_lines": 0,
+      "id": 19,
+      "name": "Cu19_L19_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 196998,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 91488,
+      "id": 20,
+      "name": "Cu20_L20_SIG8",
+      "regions": 184,
+      "retained_lines": 7129,
+      "vertices": 282032,
+      "windows": 3877
+    },
+    {
+      "guided_lines": 0,
+      "id": 21,
+      "name": "Cu21_L21_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 182173,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 99203,
+      "id": 22,
+      "name": "Cu22_L22_SIG9",
+      "regions": 106,
+      "retained_lines": 2387,
+      "vertices": 312766,
+      "windows": 4364
+    },
+    {
+      "guided_lines": 0,
+      "id": 23,
+      "name": "Cu23_L23_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 197277,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 0,
+      "id": 24,
+      "name": "Cu24_L24_SIG10",
+      "regions": 135,
+      "retained_lines": 45197,
+      "vertices": 253526,
+      "windows": 2203
+    },
+    {
+      "guided_lines": 0,
+      "id": 25,
+      "name": "Cu25_L25_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 212381,
+      "windows": 2274
+    },
+    {
+      "guided_lines": 0,
+      "id": 26,
+      "name": "Cu26_L26_BOTTOM_N1",
+      "regions": 5,
+      "retained_lines": 0,
+      "vertices": 928136,
+      "windows": 6535
+    },
+    {
+      "guided_lines": 0,
+      "id": 27,
+      "name": "Cu27_L27_TOP_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 17872,
+      "windows": 145
+    },
+    {
+      "guided_lines": 0,
+      "id": 28,
+      "name": "Cu28_L28_SIG11",
+      "regions": 71,
+      "retained_lines": 6688,
+      "vertices": 246845,
+      "windows": 2627
+    },
+    {
+      "guided_lines": 0,
+      "id": 29,
+      "name": "Cu29_L29_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 17872,
+      "windows": 145
+    },
+    {
+      "guided_lines": 0,
+      "id": 30,
+      "name": "Cu30_L30_VCC_SIG",
+      "regions": 14,
+      "retained_lines": 207,
+      "vertices": 37911,
+      "windows": 177
+    },
+    {
+      "guided_lines": 0,
+      "id": 31,
+      "name": "Cu31_L31_VCC_GND",
+      "regions": 14,
+      "retained_lines": 161,
+      "vertices": 76846,
+      "windows": 145
+    },
+    {
+      "guided_lines": 0,
+      "id": 32,
+      "name": "Cu32_L32_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 17872,
+      "windows": 145
+    },
+    {
+      "guided_lines": 0,
+      "id": 33,
+      "name": "Cu33_L33_VCC_GND",
+      "regions": 18,
+      "retained_lines": 135,
+      "vertices": 63348,
+      "windows": 110
+    },
+    {
+      "guided_lines": 0,
+      "id": 34,
+      "name": "Cu34_L34_VCC_SIG",
+      "regions": 11,
+      "retained_lines": 0,
+      "vertices": 36177,
+      "windows": 118
+    },
+    {
+      "guided_lines": 0,
+      "id": 35,
+      "name": "Cu35_L35_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 17872,
+      "windows": 145
+    },
+    {
+      "guided_lines": 0,
+      "id": 36,
+      "name": "Cu36_L36_VCC_SIG",
+      "regions": 22,
+      "retained_lines": 298,
+      "vertices": 57695,
+      "windows": 333
+    },
+    {
+      "guided_lines": 0,
+      "id": 37,
+      "name": "Cu37_L37_VCC_GND",
+      "regions": 21,
+      "retained_lines": 0,
+      "vertices": 56442,
+      "windows": 326
+    },
+    {
+      "guided_lines": 0,
+      "id": 38,
+      "name": "Cu38_L38_VCC_SIG",
+      "regions": 4,
+      "retained_lines": 298,
+      "vertices": 21937,
+      "windows": 188
+    },
+    {
+      "guided_lines": 0,
+      "id": 39,
+      "name": "Cu39_L39_GND",
+      "regions": 2,
+      "retained_lines": 0,
+      "vertices": 18513,
+      "windows": 146
+    },
+    {
+      "guided_lines": 0,
+      "id": 40,
+      "name": "Cu40_L40_VCC_SIG",
+      "regions": 15,
+      "retained_lines": 829,
+      "vertices": 28720,
+      "windows": 183
+    },
+    {
+      "guided_lines": 0,
+      "id": 41,
+      "name": "Cu41_L41_GND",
+      "regions": 2,
+      "retained_lines": 0,
+      "vertices": 19121,
+      "windows": 181
+    },
+    {
+      "guided_lines": 0,
+      "id": 42,
+      "name": "Cu42_L42_SIG12",
+      "regions": 39,
+      "retained_lines": 2817,
+      "vertices": 319641,
+      "windows": 4260
+    },
+    {
+      "guided_lines": 0,
+      "id": 43,
+      "name": "Cu43_L43_GND",
+      "regions": 1,
+      "retained_lines": 0,
+      "vertices": 17872,
+      "windows": 145
+    },
+    {
+      "guided_lines": 0,
+      "id": 44,
+      "name": "Cu44_BOTTOM",
+      "regions": 1061,
+      "retained_lines": 8538,
+      "vertices": 63756,
+      "windows": 272
+    }
+  ],
+  "refined_sagitta_mm": [
+    [
+      31,
+      2611715,
+      0.0001
+    ]
+  ],
+  "release": "BLOCKED",
+  "roundtrip": {
+    "active_copper": 44,
+    "connections": 34292,
+    "counts": {
+      "line": 836253,
+      "padstack_ref": 90054,
+      "polygon": 7990,
+      "vertices": 8537687,
+      "windows": 94214
+    },
+    "evidence": {
+      "editor.stat": "93a28f13b0e6ce3f6fc1032a3a59a7367040284cb679c8690aa30a249d5edc88",
+      "nets.tdx": "79e50cf7b18b23db449c1cbe4789adc02414a561ee243a6ea522744db72b6763",
+      "roundtrip.lht": "addec1d414300552efa837badd66bb42869a08ceef4e93a691893af23b1b1a95",
+      "stackup.tdx": "c4519a888cff3b5f29eb85e979eb4fb652b2211e4d1163eff3208c8f609d1e28"
+    },
+    "sha256": "ba2d7fce47249fa95ded6f690583c52c9c31fb09214f76c60fabd2850dbe5411"
+  },
+  "source": "334038ffc544138021a70e5c047f0271510c410472668d071aa9b0fdd28e3939"
+}

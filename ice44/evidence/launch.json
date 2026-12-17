@@ -1,0 +1,64 @@
+{
+  "compared": 48,
+  "electrical_signoff": false,
+  "local_area_increased": 12,
+  "locked_below_rule": 3,
+  "locked_control": [
+    {
+      "candidate_mm": 0.080640691,
+      "locked_gap_mm": 0.076544567,
+      "wires": [
+        "C_TH6_PCIE_TXP_0",
+        "C_TH6_PCIE_TXN_0"
+      ]
+    },
+    {
+      "candidate_mm": 0.080439541,
+      "locked_gap_mm": 0.076108618,
+      "wires": [
+        "C_TH6_PCIE_TXN_1",
+        "C_TH6_PCIE_TXP_1"
+      ]
+    },
+    {
+      "candidate_mm": 0.080860511,
+      "locked_gap_mm": 0.080860511,
+      "wires": [
+        "SCM_PCIE_TH6_TX2_N",
+        "SCM_PCIE_TH6_TX2_P"
+      ]
+    },
+    {
+      "candidate_mm": 0.080893547,
+      "locked_gap_mm": 0.076185806,
+      "wires": [
+        "SCM_PCIE_TH6_TX3_N",
+        "SCM_PCIE_TH6_TX3_P"
+      ]
+    },
+    {
+      "candidate_mm": 0.080883946,
+      "locked_gap_mm": 0.075925367,
+      "wires": [
+        "SCM_PCIE_TH6_TX1_N",
+        "SCM_PCIE_TH6_TX1_P"
+      ]
+    },
+    {
+      "candidate_mm": 0.080711971,
+      "locked_gap_mm": 0.076281285,
+      "wires": [
+        "SCM_PCIE_TH6_TX0_N",
+        "SCM_PCIE_TH6_TX0_P"
+      ]
+    }
+  ],
+  "max_increase_mm2": 5.50725e-05,
+  "new_window_count": 0,
+  "release": "BLOCKED",
+  "revision": "S44-R8",
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "total_delta_mm2": -0.0054716986,
+  "unchanged_identities": 48,
+  "witness": "d6839795ca7cdd58f282f85adb49b43a23d665abd5cd01b144a2b10d831155cc"
+}

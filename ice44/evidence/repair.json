@@ -1,0 +1,80 @@
+{
+  "after": {
+    "conductor": "TSC05_TD5N",
+    "mm": 0.10208338,
+    "pin": "P1418288"
+  },
+  "before": {
+    "conductor": "TSC05_TD1N",
+    "mm": 0.012565434,
+    "pin": "P1418288"
+  },
+  "evidence": {
+    "geometry.json": "8e11b90a16481ec97214c52f92d2e41c120b52d638c6d3f3931d788577145698",
+    "rejects.json": "ecb123c70248dad4c15bca69297f54ff4d2b6efc24c98a15471eb59e68c77872",
+    "runs.json": "83308be20f1a468435bc8e2ac93fedb8ac532368ab15de8eac0352304c467f5d",
+    "trunks.json": "f3eb927aef242ba2bb2e3c4e9add7d59bfe6bc90fb8160422eb3b4fb0c213f18"
+  },
+  "geometry": {
+    "conductors": 2048,
+    "gaps": {
+      "candidate_vias": 36055,
+      "minimum_mm": {
+        "between_pairs": 0.15128,
+        "foreign_via_pad": 0.10114,
+        "non_TSC_cline": 0.38087,
+        "within_pair": 0.08072
+      },
+      "other_layer_segments_checked": 18245,
+      "self_crossings": 0
+    },
+    "max_absolute_change_mm": 0.798429,
+    "max_final_pair_delta_mm": 0.228965,
+    "max_signed_skew_change_mm": 0.003056,
+    "new_fraction": 0.596056,
+    "new_run_mm": 104730.828021,
+    "pairs": 1024,
+    "per_layer": {
+      "11": 256,
+      "16": 256,
+      "18": 256,
+      "20": 256,
+      "22": 256,
+      "5": 256,
+      "7": 256,
+      "9": 256
+    },
+    "projections": {
+      "added": 0,
+      "after_intersections": 8192,
+      "field_margin_mm": 0.05,
+      "new_section_intersections": 0,
+      "overlay_radius_mm": 0.0755,
+      "removed": 0,
+      "source_launch_intersections": 8192
+    },
+    "rejected_options": {
+      "length": 247,
+      "obstacles": 75
+    },
+    "retained_and_tessellated_mm": 70975.390949,
+    "same_layer": {
+      "below_rule": [],
+      "min_gap_lower_bound_mm": 0.111167,
+      "region_count": 1585
+    },
+    "total_xy_mm": 175706.218971,
+    "xy_range_mm": [
+      38.566124,
+      127.604888
+    ]
+  },
+  "lines": 660076,
+  "pair": "TSC05_TD1",
+  "plated_terminals": 158,
+  "prior": "d73b9353844537b6be9d8837aefa5466b659e7b318ec7391ae47333a2ada495a",
+  "release": "BLOCKED",
+  "revision": "R6",
+  "target_mm": 0.582701969,
+  "unchanged_pairs": 1023
+}

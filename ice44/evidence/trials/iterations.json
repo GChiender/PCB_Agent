@@ -1,0 +1,68 @@
+{
+  "r3c": {
+    "evidence": {
+      "S44-R3.lht": "3fe478165034931c629fa684af056510352698207bb27222be9a411ef53edbe8",
+      "native/editor.stat": "e75eff14b0025863357241d4036e51d8feb7752bc1a60fe48572a89c736f250a",
+      "native/nets.tdx": "c1b5c6a66417a402ff19ec8253f6bf50f3b682fd50914cad8ca7c40aa9b6e2d9",
+      "native/post.lht": "86e2c7cbe15cb701e3efffcba0be3bf90396e0fe6a2615e3ee6ba9b1aeb39f9c",
+      "native/roundtrip.lht": "dec9dc8b8b964c65ac144b258704acd59828cf9c2935d601ad75c126201aa7d3",
+      "native/stackup.tdx": "4add530c3716285e29a3538a34152b15d9f230a22ec92032f5caa5b82eb0f236",
+      "native/verify.log": "a0248e92ce4a5bcc4239c2c6c6631f181736e417d350f39d073024cecdb7a199",
+      "rejects.json": "38918eedd3a1f64f1025043145379ddb0f825f417c39e4cb67f49ff701818c77",
+      "runs.json": "c225dc0aabc229c63501f69395f8ecac0cd95971148e0fb8f7274ef0c2e7f8e0",
+      "trunks.json": "f967daf31b8d85e48d25ea6f9a93b3669e231be9eb75a3d9f624f523c5e88ca3"
+    },
+    "screen": {
+      "added": 12,
+      "decision": "REROUTE",
+      "mid": 12,
+      "removed": 0,
+      "same_layer": 21,
+      "same_layer_overlap": 19
+    }
+  },
+  "r3e": {
+    "evidence": {
+      "S44-R3.lht": "a54a53683f5a60de14c6a1bb30f3132d220e32d53ecf4f13b14300f5b0396ea2",
+      "native/editor.stat": "3faf709fc8d37083b82331641c4e0a7ecacd980754bb31acd45e22fa145db69c",
+      "native/nets.tdx": "c1b5c6a66417a402ff19ec8253f6bf50f3b682fd50914cad8ca7c40aa9b6e2d9",
+      "native/post.lht": "20fd15196bd833b872dd465cfbfc24083ba7b6efed29979816f14c672fc97d0a",
+      "native/roundtrip.lht": "894995d09c4bb82be5ec3f42235efe8a1e9a9fb00b34d02a068da01491a6341c",
+      "native/stackup.tdx": "4add530c3716285e29a3538a34152b15d9f230a22ec92032f5caa5b82eb0f236",
+      "native/verify.log": "504729d25f62ee907ef25f28277a8fb3425d11e8fa2b9e66b8ad5c559eb8005f",
+      "rejects.json": "9f8f117972543430561b6c318af6a817c91588b81a8dc938505ad00b76f5f4dc",
+      "runs.json": "5059e1e8dd7c7459374d0e58189ab041466d22ef627ced8dce9f0501f0173781",
+      "trunks.json": "0a6ba6101cd1c5cd2b2dc9e1ec6a28cd1f1ccde8e12d652f938063b1b4bcecfa"
+    },
+    "screen": {
+      "added": 0,
+      "decision": "REROUTE",
+      "mid": 0,
+      "removed": 0,
+      "same_layer": 21,
+      "same_layer_overlap": 19
+    }
+  },
+  "r3f": {
+    "evidence": {
+      "S44-R3.lht": "2ec455b5f355faa13a22aef9c24dbfb66b676bf36b603fb1ff14cec512b69728",
+      "native/editor.stat": "2c691369ce1db5c1b53f2c5478a58ddec1f42eaba107d89a4b40edaa0100bda4",
+      "native/nets.tdx": "c1b5c6a66417a402ff19ec8253f6bf50f3b682fd50914cad8ca7c40aa9b6e2d9",
+      "native/post.lht": "97f362d481df46c7fd3a72f4c75fc6638e5a1645f14c8d9bbb8d1e8f28bf7434",
+      "native/roundtrip.lht": "2fa171238ddbe48c39000ab9d9e0db58fceb67ebb821a762d859f53cfb51aebf",
+      "native/stackup.tdx": "4add530c3716285e29a3538a34152b15d9f230a22ec92032f5caa5b82eb0f236",
+      "native/verify.log": "a24e3255253706880d28181c17a87918791a55f29a87e896220f323f6fdaef0c",
+      "rejects.json": "833b07d6ff2cf007eb9b2e35d82edf2b02311945d34b08dc5b84390fb0f6222c",
+      "runs.json": "9f2ff1420a6c355df706dc15845b9b9127032461b05550599829e76858fa367f",
+      "trunks.json": "649b8514acf3398159a2c941f8c4e7f267a6222e5ddc366593cd3d988d66649f"
+    },
+    "screen": {
+      "added": 0,
+      "decision": "GEOMETRY_ONLY",
+      "mid": 0,
+      "removed": 0,
+      "same_layer": 0,
+      "same_layer_overlap": 0
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "closed": true,
+  "euler": -17470,
+  "max_sagitta_mm": 0.002,
+  "model": "S44-R8",
+  "release": "BLOCKED",
+  "scipy": "1.18.1",
+  "sha256": "fc27c6eb84c36b3430da65fdc64e0d720f8bad312affe08cd1c92495eb36cbfb",
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "through_voids": 8736,
+  "triangles": 678436,
+  "unit": "m",
+  "vertices": 321748,
+  "volume_mm3": 540726.852673
+}

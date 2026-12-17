@@ -1,0 +1,268 @@
+{
+  "R10": {
+    "clear": false,
+    "editor_input": "b298b0b1dc9f8625e8fa968a71fdd6f71130570016c242bb2ccc2599b5cfaf41",
+    "log_sha256": "d2fabcb76708dc2c22f4f37d68a6b8fecdfb0d41bf7230eb555c84610ab6460a",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "f6973d0db7dce4a0e3fdfb6a0318ab047c9dbb40ca93ac8f1cc50127db2bcbb0",
+    "release": "BLOCKED",
+    "revision": "S44-R10",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "0c62508a17e82541ba067158d73969fe251a5b71aed2895027a94a27995b5ffc",
+    "total": 632,
+    "violations": {
+      "broken net": 11,
+      "pair hole": 621
+    },
+    "warnings": 0
+  },
+  "R11": {
+    "clear": false,
+    "editor_input": "9486aa1249f398cc87efe1b8c6efebf1a57460a2a0961a971c2ac19cb6bc4b27",
+    "log_sha256": "1c3ba9c9236e1bccf2667c18bc82e3b41d631577a204b555f9fd1fa5c0cc8d1f",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "e4e75d9802a1875e0293467698bdae8ed809d0096a3fdb4129c91c2bcb7c7538",
+    "release": "BLOCKED",
+    "revision": "S44-R11",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b",
+    "total": 621,
+    "violations": {
+      "pair hole": 621
+    },
+    "warnings": 0
+  },
+  "R12": {
+    "clear": false,
+    "editor_input": "60dffe3986656644c4ecbfc6a51e607f345e94339dc307ed5364da67c78c5c7a",
+    "log_sha256": "c2b07a946725e3da6d0ee639ccb401898069a5f909480c94e64b1fe2f21e9fb3",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "ba0beca1c912a5cca185be94b2529563a10c10fb69df86c7058c594b704d64e3",
+    "release": "BLOCKED",
+    "revision": "S44-R12",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+    "total": 621,
+    "violations": {
+      "pair hole": 621
+    },
+    "warnings": 0
+  },
+  "R4": {
+    "clear": false,
+    "editor_input": "42f7d4faf70ceb2154411a45d6d4189cabab2a3a7185824d657389523222b553",
+    "log_sha256": "91824001230f4390112fe2d9de90a993593e036bcbbd3dad50bd538c7672d4f1",
+    "native_connected": false,
+    "progress_nets": 5837,
+    "rats": 0,
+    "rats_sha256": "a68dfd930c7b70274e49c177b58f5cf98903dea03182eff1ed6fd8c5136f0f36",
+    "release": "BLOCKED",
+    "revision": "S44-R4",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [
+      [
+        "SG",
+        "XP0R8V_PT_VDDC_2"
+      ],
+      [
+        "SG",
+        "XP2R2V_SMB"
+      ],
+      [
+        "SG",
+        "XP3R3V_SMB"
+      ],
+      [
+        "XP0R8V_PT_VDDC_2",
+        "XP2R2V_SMB"
+      ],
+      [
+        "XP0R8V_PT_VDDC_2",
+        "XP3R3V_SMB"
+      ],
+      [
+        "XP2R2V_SMB",
+        "XP3R3V_SMB"
+      ]
+    ],
+    "source": "a47aca97a3adf8e0470abb1513c69bb0d58a772884c1c882b1245b68e09d90cc",
+    "total": 6700,
+    "violations": {
+      "broken net": 13,
+      "pair hole": 621,
+      "shorted nets": 20,
+      "thin copper": 6046
+    },
+    "warnings": 6
+  },
+  "R5": {
+    "clear": false,
+    "editor_input": "0efa1e0179135b010205b1268e22137ffb93e36a61f3618678d1c0f66f7b5b45",
+    "log_sha256": "c3ed66b57ec1ad7ac7ed1d0f6fe90c26775a6c5a43c8a8fa0f306cb1491c744c",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "265bda336f5baee68d8dde72a3bd8309fd9a6bb85ddeb2155bbf562ba9271d89",
+    "release": "BLOCKED",
+    "revision": "S44-R5",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "ffc79bec3f505263faba155e6aa9ca9dcf55923381bc2cbaec9c2a1c5fb94b26",
+    "total": 6692,
+    "violations": {
+      "broken net": 11,
+      "pair hole": 621,
+      "shorted nets": 14,
+      "thin copper": 6046
+    },
+    "warnings": 0
+  },
+  "R6": {
+    "clear": false,
+    "editor_input": "98b99e4cafbfec71f11012a248337f1cbc0b6892de72b7e0da5e89c94a975452",
+    "log_sha256": "bdb02f6bf9b33314c8a30cb21f7db2d6e115982a9b515b16b1d7180b08cb3c02",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "e8cdc2b6237fe0c076e6eb617bfeff153f300d4ba345211541009f20cd7b5a9e",
+    "release": "BLOCKED",
+    "revision": "S44-R6",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "d5120d4185fef1b809ada6c52dbbfadbf3508962c59f8a49c96e1cc36168244e",
+    "total": 6690,
+    "violations": {
+      "broken net": 11,
+      "pair hole": 621,
+      "shorted nets": 12,
+      "thin copper": 6046
+    },
+    "warnings": 0
+  },
+  "R7": {
+    "clear": false,
+    "editor_input": "5803397ca82b66e437df4a7ce4047a102ee02dfe09c5a49b6e3f05806821229c",
+    "log_sha256": "9550821f3dc8e1284f2939600b47e0c3c6ca2b5ecbfa9d4a77c00d44fe82d2c9",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "e4c0e033ecef0180bbc20f937e2212bd48ffddaee18ab8f593baf980f75b3e99",
+    "release": "BLOCKED",
+    "revision": "S44-R7",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c",
+    "total": 6690,
+    "violations": {
+      "broken net": 11,
+      "pair hole": 621,
+      "shorted nets": 12,
+      "thin copper": 6046
+    },
+    "warnings": 0
+  },
+  "R8": {
+    "clear": false,
+    "editor_input": "289f50e259532784e9385736c6501a4884ba3010c92494cb5f33a5237682d7c5",
+    "log_sha256": "59bcde947a7a958f47d3967bd67168731185007c5350f1a77629b609fb0c2656",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "5fd4b96b0087bc62d6170fc69d978e86f1a44967db6e576da00f275e380ff247",
+    "release": "BLOCKED",
+    "revision": "S44-R8",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+    "total": 6678,
+    "violations": {
+      "broken net": 11,
+      "pair hole": 621,
+      "thin copper": 6046
+    },
+    "warnings": 0
+  },
+  "R9": {
+    "clear": false,
+    "editor_input": "bb94358127257bb56a2bbc1402e211c12568e5cb903eadc8d4f455b9d60ba334",
+    "log_sha256": "4a1a64642e2c1d3c24f0b7bb95389250e21573b0f06079199ed22dbb2ee5ce33",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "499571555c9610d52c38cb9c7349001ceec2a75c3dff9be1bce639dfda0d544d",
+    "release": "BLOCKED",
+    "revision": "S44-R9",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca",
+    "total": 632,
+    "violations": {
+      "broken net": 11,
+      "pair hole": 621
+    },
+    "warnings": 0
+  }
+}

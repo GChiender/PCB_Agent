@@ -1,0 +1,640 @@
+{
+  "BRD": {
+    "U1_pin_records": 11253,
+    "all_trace_chains": 12115,
+    "all_trace_segments": 156557,
+    "named_nets": 5182,
+    "net_records": 5851,
+    "placed_pin_records": 34445,
+    "placements": 8339,
+    "x33_records_including_test_objects": 72319,
+    "xy_radius_mm": [
+      370.0,
+      265.0,
+      2.0
+    ]
+  },
+  "TSC": {
+    "arcs": 41803,
+    "calculated_electrical_delay": false,
+    "compared_nets": 2048,
+    "intrapair_xy_range_mm": [
+      0.048516,
+      0.230798
+    ],
+    "lane_index_changes_pairs": 922,
+    "launches": 4096,
+    "one_chain_per_net": true,
+    "pin_matches": 4096,
+    "polarity_permutations_pairs": 512,
+    "segments": 96830,
+    "signals_per_connector": {
+      "J17": 128,
+      "J18": 128,
+      "J19": 128,
+      "J20": 128,
+      "J21": 128,
+      "J22": 128,
+      "J23": 128,
+      "J24": 128,
+      "J25": 128,
+      "J26": 128,
+      "J27": 128,
+      "J28": 128,
+      "J29": 128,
+      "J30": 128,
+      "J31": 128,
+      "J32": 128
+    },
+    "tsc_number_changes_pairs": 768,
+    "via_drawing_span": [
+      1,
+      26
+    ],
+    "via_template": "V006C016P_ANTI24_1-26NSM",
+    "width_raw_counts": {
+      "470": 55557,
+      "590": 41273
+    },
+    "xy_length_range_mm": [
+      38.597095,
+      127.719259
+    ]
+  },
+  "backdrill_charts": [
+    {
+      "max_depth_mil": 103.1,
+      "must_not_cut": "L05_SIG2",
+      "quantity": 558,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L06_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 38.9,
+      "must_not_cut": "L18_SIG7",
+      "quantity": 524,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L19_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 93.5,
+      "must_not_cut": "L07_SIG3",
+      "quantity": 554,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L08_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 83.9,
+      "must_not_cut": "L09_SIG4",
+      "quantity": 530,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L10_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 74.3,
+      "must_not_cut": "L11_SIG5",
+      "quantity": 528,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L12_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 48.5,
+      "must_not_cut": "L16_SIG6",
+      "quantity": 522,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L17_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 29.3,
+      "must_not_cut": "L20_SIG8",
+      "quantity": 522,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L21_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 19.7,
+      "must_not_cut": "L22_SIG9",
+      "quantity": 516,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L23_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 9.5,
+      "must_not_cut": "L24_SIG10",
+      "quantity": 4,
+      "size_mil": 12.0,
+      "start": "L26_BOTTOM_N1",
+      "stop": "L25_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 190.4,
+      "must_not_cut": "L07_SIG3",
+      "quantity": 16,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L08_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 171.2,
+      "must_not_cut": "L11_SIG5",
+      "quantity": 8,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L12_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 126.2,
+      "must_not_cut": "L20_SIG8",
+      "quantity": 2,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L21_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 106.4,
+      "must_not_cut": "L24_SIG10",
+      "quantity": 4,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L25_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 200.0,
+      "must_not_cut": "L05_SIG2",
+      "quantity": 12,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L06_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 180.8,
+      "must_not_cut": "L09_SIG4",
+      "quantity": 2,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L10_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 135.8,
+      "must_not_cut": "L18_SIG7",
+      "quantity": 4,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L19_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 145.4,
+      "must_not_cut": "L16_SIG6",
+      "quantity": 6,
+      "size_mil": 13.0,
+      "start": "BOTTOM",
+      "stop": "L17_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 49.2,
+      "must_not_cut": "L11_SIG5",
+      "quantity": 4,
+      "size_mil": 13.0,
+      "start": "TOP",
+      "stop": "L10_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 39.6,
+      "must_not_cut": "L09_SIG4",
+      "quantity": 4,
+      "size_mil": 13.0,
+      "start": "TOP",
+      "stop": "L08_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 94.2,
+      "must_not_cut": "L20_SIG8",
+      "quantity": 8,
+      "size_mil": 13.0,
+      "start": "TOP",
+      "stop": "L19_GND",
+      "stub": "-"
+    },
+    {
+      "max_depth_mil": 20.4,
+      "must_not_cut": "L05_SIG2",
+      "quantity": 2,
+      "size_mil": 13.0,
+      "start": "TOP",
+      "stop": "L04_GND",
+      "stub": "-"
+    }
+  ],
+  "board": "IceCube SMB",
+  "bom": {
+    "07_refs": 7239,
+    "07_to_08": {
+      "changed": 2,
+      "first_only": 2,
+      "second_only": 2
+    },
+    "08_only_vs_BRD": 150,
+    "08_refs": 7239,
+    "08_refs_found_in_BRD": 7089,
+    "BRD_named": 8304,
+    "BRD_only_vs_08": 1215,
+    "J17_J32_in_SMB_BOMs": [
+      0,
+      0
+    ],
+    "PCB": "R4118-B0001-05",
+    "TLA_only": [
+      "R4118-F0801-03",
+      "R4118-F0808-03"
+    ],
+    "U1_07_08": [
+      "BCM78914B1KFRBG",
+      "BCM78914B0KFRBG"
+    ],
+    "asm_number_07_08": [
+      "G227-00165-01",
+      "G227-00156-01"
+    ],
+    "cable_assemblies": 8,
+    "harness_exact_match": 6,
+    "schematic_only": [
+      "R4118-F0801-02",
+      "R4118-F0808-02"
+    ]
+  },
+  "drill_charts": [
+    {
+      "quantity": 8799,
+      "span": "TOP to BOTTOM"
+    },
+    {
+      "quantity": 1427,
+      "span": "TOP to L03_SIG1"
+    },
+    {
+      "quantity": 1565,
+      "span": "TOP to L02_GND"
+    },
+    {
+      "quantity": 27567,
+      "span": "TOP to L26_BOTTOM_N1"
+    },
+    {
+      "quantity": 14354,
+      "span": "L27_TOP_GND to BOTTOM"
+    },
+    {
+      "quantity": 1395,
+      "span": "L43_GND to BOTTOM"
+    },
+    {
+      "quantity": 877,
+      "span": "L42_SIG12 to BOTTOM"
+    }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "layer": "TOP",
+      "segments": 9813,
+      "tsc_nets": 0
+    },
+    {
+      "id": 2,
+      "layer": "L02_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 3,
+      "layer": "L03_SIG1",
+      "segments": 6723,
+      "tsc_nets": 0
+    },
+    {
+      "id": 4,
+      "layer": "L04_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 558,
+      "direction": "TD",
+      "id": 5,
+      "layer": "L05_SIG2",
+      "segments": 10934,
+      "tsc_nets": 256
+    },
+    {
+      "id": 6,
+      "layer": "L06_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 554,
+      "direction": "TD",
+      "id": 7,
+      "layer": "L07_SIG3",
+      "segments": 12846,
+      "tsc_nets": 256
+    },
+    {
+      "id": 8,
+      "layer": "L08_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 530,
+      "direction": "TD",
+      "id": 9,
+      "layer": "L09_SIG4",
+      "segments": 11539,
+      "tsc_nets": 256
+    },
+    {
+      "id": 10,
+      "layer": "L10_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 528,
+      "direction": "TD",
+      "id": 11,
+      "layer": "L11_SIG5",
+      "segments": 13088,
+      "tsc_nets": 256
+    },
+    {
+      "id": 12,
+      "layer": "L12_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 13,
+      "layer": "L13_VCC/GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 14,
+      "layer": "L14_VCC/GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 15,
+      "layer": "L15_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 522,
+      "direction": "RD",
+      "id": 16,
+      "layer": "L16_SIG6",
+      "segments": 15396,
+      "tsc_nets": 256
+    },
+    {
+      "id": 17,
+      "layer": "L17_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 524,
+      "direction": "RD",
+      "id": 18,
+      "layer": "L18_SIG7",
+      "segments": 16389,
+      "tsc_nets": 256
+    },
+    {
+      "id": 19,
+      "layer": "L19_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 522,
+      "direction": "RD",
+      "id": 20,
+      "layer": "L20_SIG8",
+      "segments": 17721,
+      "tsc_nets": 256
+    },
+    {
+      "id": 21,
+      "layer": "L21_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "chart_qty": 516,
+      "direction": "RD",
+      "id": 22,
+      "layer": "L22_SIG9",
+      "segments": 17162,
+      "tsc_nets": 256
+    },
+    {
+      "id": 23,
+      "layer": "L23_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 24,
+      "layer": "L24_SIG10",
+      "segments": 8421,
+      "tsc_nets": 0
+    },
+    {
+      "id": 25,
+      "layer": "L25_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 26,
+      "layer": "L26_BOTTOM_N1",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 27,
+      "layer": "L27_TOP_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 28,
+      "layer": "L28_SIG11",
+      "segments": 3321,
+      "tsc_nets": 0
+    },
+    {
+      "id": 29,
+      "layer": "L29_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 30,
+      "layer": "L30_VCC/SIG",
+      "segments": 207,
+      "tsc_nets": 0
+    },
+    {
+      "id": 31,
+      "layer": "L31_VCC/GND",
+      "segments": 161,
+      "tsc_nets": 0
+    },
+    {
+      "id": 32,
+      "layer": "L32_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 33,
+      "layer": "L33_VCC/GND",
+      "segments": 135,
+      "tsc_nets": 0
+    },
+    {
+      "id": 34,
+      "layer": "L34_VCC/SIG",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 35,
+      "layer": "L35_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 36,
+      "layer": "L36_VCC/SIG",
+      "segments": 298,
+      "tsc_nets": 0
+    },
+    {
+      "id": 37,
+      "layer": "L37_VCC/GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 38,
+      "layer": "L38_VCC/SIG",
+      "segments": 298,
+      "tsc_nets": 0
+    },
+    {
+      "id": 39,
+      "layer": "L39_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 40,
+      "layer": "L40_VCC/SIG",
+      "segments": 829,
+      "tsc_nets": 0
+    },
+    {
+      "id": 41,
+      "layer": "L41_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 42,
+      "layer": "L42_SIG12",
+      "segments": 2817,
+      "tsc_nets": 0
+    },
+    {
+      "id": 43,
+      "layer": "L43_GND",
+      "segments": 0,
+      "tsc_nets": 0
+    },
+    {
+      "id": 44,
+      "layer": "BOTTOM",
+      "segments": 8459,
+      "tsc_nets": 0
+    }
+  ],
+  "linked_snapshot": "eb815f1a01f53c130e19e19ef9e2051da5002703da2dd296b3e0eab07dcec3d8",
+  "mechanical": {
+    "STEP": "R4118-B0001-04",
+    "STEP_cylinder_locations": 103,
+    "assembly": "R4118-F1002-04",
+    "centre_counts_by_STEP_diameter_mm": {
+      "3.4": 14,
+      "3.73": 64,
+      "4.22": 8,
+      "7.3": 4
+    },
+    "hardware_fit_signed": false,
+    "matched": 90,
+    "max_xy_error_mm": 0.0001782,
+    "same_revision": false,
+    "slot_envelope_mm": [
+      6.3,
+      5.3
+    ],
+    "x_y_thickness_mm": [
+      370.0,
+      265.0,
+      5.62
+    ]
+  },
+  "reader": "f38fb8f48031eb78d654a78a79453e580b634f93",
+  "release": "BLOCKED",
+  "sources": {
+    "assembly.pdf": "7c0697c190340cd0d21cdaba411ca54f9a1d4f0d1a2fb83e0ab5224931b25bc7",
+    "assembly.stp": "ff4bd13885718f2ebc519e042b96dfa25d2d92b2dc910b8b7a7cbaa150e96001",
+    "ice-tla.xls": "47b37d39d6689eb4226b53f2f6bb89ab51a488ecac9fe74a5ca28b4ce0cc026d",
+    "ice.pdf": "53729ba91dbaee29d698835e8fec04c286213ad9ff67289118ce089f26f2d5a2",
+    "icesmb.brd": "cfcd265881eef64772251e2d67f44f81c9eea7b9242ccb12b347ae78748b0c6d",
+    "icesmb.pdf": "fbaa563636fc12615af34b50a86778a640c3a0032ce1d79a6336a452398bb116",
+    "icesmb.xlsx": "84503fd65bc503cf5c497dfc35ff0e2a926faf577aebef98006a2ae6a45d65f3"
+  }
+}

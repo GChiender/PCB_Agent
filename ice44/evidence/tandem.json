@@ -1,0 +1,303 @@
+{
+  "by_layer": {
+    "5": {
+      "count": 128,
+      "end": {
+        "pair": "TSC24_TD0",
+        "value_mm": 0.22637315
+      },
+      "interior_peaks": 78,
+      "max_cut_change": {
+        "pair": "TSC17_TD1",
+        "value_mm": 0.003007891
+      },
+      "max_end_change": {
+        "pair": "TSC17_TD1",
+        "value_mm": 0.003026559
+      },
+      "min_edge_mm": 0.25355325,
+      "peak": {
+        "pair": "TSC37_TD1",
+        "value_mm": 0.701402985
+      },
+      "peak_median_mm": 0.289083371,
+      "peak_minus_final": {
+        "pair": "TSC06_TD6",
+        "value_mm": 0.528564845
+      },
+      "pitch_mm": [
+        0.403422044,
+        0.404161337
+      ],
+      "stations": 16225
+    },
+    "7": {
+      "count": 128,
+      "end": {
+        "pair": "TSC06_TD5",
+        "value_mm": 0.228817317
+      },
+      "interior_peaks": 78,
+      "max_cut_change": {
+        "pair": "TSC58_TD5",
+        "value_mm": 0.002301839
+      },
+      "max_end_change": {
+        "pair": "TSC58_TD5",
+        "value_mm": 0.00232502
+      },
+      "min_edge_mm": 0.253867406,
+      "peak": {
+        "pair": "TSC07_TD4",
+        "value_mm": 0.761708
+      },
+      "peak_median_mm": 0.267927943,
+      "peak_minus_final": {
+        "pair": "TSC07_TD4",
+        "value_mm": 0.534192799
+      },
+      "pitch_mm": [
+        0.40372982,
+        0.404328129
+      ],
+      "stations": 16714
+    },
+    "9": {
+      "count": 128,
+      "end": {
+        "pair": "TSC36_TD5",
+        "value_mm": 0.228964671
+      },
+      "interior_peaks": 75,
+      "max_cut_change": {
+        "pair": "TSC37_TD4",
+        "value_mm": 0.002544574
+      },
+      "max_end_change": {
+        "pair": "TSC37_TD4",
+        "value_mm": 0.002565188
+      },
+      "min_edge_mm": 0.253771011,
+      "peak": {
+        "pair": "TSC36_TD5",
+        "value_mm": 0.688487575
+      },
+      "peak_median_mm": 0.306038835,
+      "peak_minus_final": {
+        "pair": "TSC57_TD5",
+        "value_mm": 0.634388903
+      },
+      "pitch_mm": [
+        0.403631221,
+        0.404193607
+      ],
+      "stations": 17234
+    },
+    "11": {
+      "count": 128,
+      "end": {
+        "pair": "TSC07_TD1",
+        "value_mm": 0.228834563
+      },
+      "interior_peaks": 72,
+      "max_cut_change": {
+        "pair": "TSC59_TD0",
+        "value_mm": 0.002117741
+      },
+      "max_end_change": {
+        "pair": "TSC59_TD1",
+        "value_mm": 0.002086998
+      },
+      "min_edge_mm": 0.253825021,
+      "peak": {
+        "pair": "TSC06_TD1",
+        "value_mm": 0.718914974
+      },
+      "peak_median_mm": 0.321087911,
+      "peak_minus_final": {
+        "pair": "TSC06_TD1",
+        "value_mm": 0.493371024
+      },
+      "pitch_mm": [
+        0.403691536,
+        0.404256483
+      ],
+      "stations": 17561
+    },
+    "16": {
+      "count": 128,
+      "end": {
+        "pair": "TSC05_RD7",
+        "value_mm": 0.202457692
+      },
+      "interior_peaks": 67,
+      "max_cut_change": {
+        "pair": "TSC58_RD1",
+        "value_mm": 0.002509299
+      },
+      "max_end_change": {
+        "pair": "TSC58_RD1",
+        "value_mm": 0.002491394
+      },
+      "min_edge_mm": 0.253908724,
+      "peak": {
+        "pair": "TSC06_RD1",
+        "value_mm": 0.730199042
+      },
+      "peak_median_mm": 0.277063907,
+      "peak_minus_final": {
+        "pair": "TSC06_RD0",
+        "value_mm": 0.528752118
+      },
+      "pitch_mm": [
+        0.403769876,
+        0.404221767
+      ],
+      "stations": 16681
+    },
+    "18": {
+      "count": 128,
+      "end": {
+        "pair": "TSC38_RD2",
+        "value_mm": 0.226537732
+      },
+      "interior_peaks": 73,
+      "max_cut_change": {
+        "pair": "TSC39_RD2",
+        "value_mm": 0.002574255
+      },
+      "max_end_change": {
+        "pair": "TSC39_RD2",
+        "value_mm": 0.002627274
+      },
+      "min_edge_mm": 0.253696172,
+      "peak": {
+        "pair": "TSC57_RD4",
+        "value_mm": 0.685440897
+      },
+      "peak_median_mm": 0.270779345,
+      "peak_minus_final": {
+        "pair": "TSC57_RD4",
+        "value_mm": 0.634387615
+      },
+      "pitch_mm": [
+        0.403556912,
+        0.404341674
+      ],
+      "stations": 16477
+    },
+    "20": {
+      "count": 128,
+      "end": {
+        "pair": "TSC06_RD4",
+        "value_mm": 0.201909616
+      },
+      "interior_peaks": 65,
+      "max_cut_change": {
+        "pair": "TSC07_RD4",
+        "value_mm": 0.002696539
+      },
+      "max_end_change": {
+        "pair": "TSC07_RD4",
+        "value_mm": 0.002701958
+      },
+      "min_edge_mm": 0.253419585,
+      "peak": {
+        "pair": "TSC07_RD4",
+        "value_mm": 0.835516235
+      },
+      "peak_median_mm": 0.357246145,
+      "peak_minus_final": {
+        "pair": "TSC35_RD4",
+        "value_mm": 0.634387261
+      },
+      "pitch_mm": [
+        0.403280057,
+        0.404368
+      ],
+      "stations": 17653
+    },
+    "22": {
+      "count": 128,
+      "end": {
+        "pair": "TSC37_RD1",
+        "value_mm": 0.227208378
+      },
+      "interior_peaks": 67,
+      "max_cut_change": {
+        "pair": "TSC27_RD7",
+        "value_mm": 0.003037634
+      },
+      "max_end_change": {
+        "pair": "TSC27_RD7",
+        "value_mm": 0.003056201
+      },
+      "min_edge_mm": 0.253895676,
+      "peak": {
+        "pair": "TSC37_RD1",
+        "value_mm": 0.623780577
+      },
+      "peak_median_mm": 0.292606616,
+      "peak_minus_final": {
+        "pair": "TSC08_RD1",
+        "value_mm": 0.430377859
+      },
+      "pitch_mm": [
+        0.403758078,
+        0.404373419
+      ],
+      "stations": 16832
+    }
+  },
+  "checked_lines": 660076,
+  "count": 1024,
+  "details": "50642b78cba4541ef73a58d4d365e42793035d17776de4d30bc98d2cb17a1a10",
+  "end": {
+    "pair": "TSC36_TD5",
+    "value_mm": 0.228964671
+  },
+  "example": {
+    "before_cuts_mm": [
+      -0.69695127,
+      -0.838212774
+    ],
+    "before_end_mm": -0.2039359,
+    "end_mm": -0.201233942,
+    "pair": "TSC07_RD4",
+    "peak_index": 231,
+    "splice_values_mm": [
+      -0.694898199,
+      -0.835516235
+    ],
+    "z": 20
+  },
+  "guide": "83308be20f1a468435bc8e2ac93fedb8ac532368ab15de8eac0352304c467f5d",
+  "interior_peaks": 575,
+  "max_cut_change": {
+    "pair": "TSC27_RD7",
+    "value_mm": 0.003037634
+  },
+  "max_end_change": {
+    "pair": "TSC27_RD7",
+    "value_mm": 0.003056201
+  },
+  "min_edge_mm": 0.253419585,
+  "model": "S44-R12",
+  "peak": {
+    "pair": "TSC07_RD4",
+    "value_mm": 0.835516235
+  },
+  "peak_median_mm": 0.295669697,
+  "peak_minus_final": {
+    "pair": "TSC57_TD5",
+    "value_mm": 0.634388903
+  },
+  "pitch_mm": [
+    0.403280057,
+    0.404373419
+  ],
+  "release": "BLOCKED",
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "stations": 135377,
+  "timing_verified": false
+}

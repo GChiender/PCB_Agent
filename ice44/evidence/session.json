@@ -1,0 +1,17 @@
+{
+  "title": "Meta 102.4T Ethernet Switch",
+  "session": "OCP Global Summit 2026",
+  "speakers": ["Rongchun Zhou", "Reza Niazmand"],
+  "lecture": "https://www.youtube.com/watch?v=39tvEfs9LuA",
+  "length_seconds": 1167,
+  "screen_check": "公开视频播放器人工定位核对四处画面。时间按播放器显示记录。未逐帧复核全片。",
+  "transcript": {"language":"zh-CN","sha256":"47ab2eb10bbab39e9474aca01eb284fc5179ac4d5d3e1c1b781c341e8fcce7e8","authority":"仅用于定位，不按中文字幕提取技术名词或数量"},
+  "slides_sha256": "864932c076c4c3bbc9298b9c64e504c3315106baa752782a50f6e5e859e56a8d",
+  "frames": [
+    {"second":316,"page":4,"topic":"机箱俯视图中两块 OSFP 载卡与 SMB 分开，16 个 UPXR 接口经机内线缆相连。"},
+    {"second":438,"page":5,"topic":"彩色线束图中 340 m 标在铜缆差分对上。不能用作主板走线指标。"},
+    {"second":528,"page":6,"topic":"实机照片分组展示机内线束进入前端载卡的路径。照片不能给出可用的弯曲半径。"},
+    {"second":595,"page":7,"topic":"画面列 26+18 层、370×265 mm、名义板厚 5.62 mm ±7% 及 ENEPIG。该处字幕把表面处理误写为 NPI，以画面和讲义为准。"}
+  ],
+  "scope": "reference-study"
+}

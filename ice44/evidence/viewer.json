@@ -1,0 +1,474 @@
+{
+  "engine": "159.0.8154.6",
+  "runs": [
+    {
+      "mode": "R2",
+      "vias": 0,
+      "map": null,
+      "review_positions": 0,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R3F",
+      "vias": 0,
+      "map": null,
+      "review_positions": 0,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R5",
+      "vias": 0,
+      "map": null,
+      "review_positions": 45,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R6",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 8131,
+        "nets": 5837,
+        "clock_segments": 96,
+        "alerts": 6690
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R7",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 8131,
+        "nets": 5837,
+        "clock_segments": 96,
+        "patch": "U1.E99",
+        "alerts": 6690
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R8",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 8131,
+        "nets": 5837,
+        "clock_segments": 96,
+        "patch": "U1.E99",
+        "pci_comparisons": 6,
+        "alerts": 6678
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R9",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 8131,
+        "nets": 5837,
+        "clock_segments": 96,
+        "patch": "U1.E99",
+        "pci_comparisons": 6,
+        "width": 0.1143,
+        "alerts": 632
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R10",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 8131,
+        "nets": 5837,
+        "clock_segments": 96,
+        "patch": "U1.E99",
+        "pci_comparisons": 6,
+        "width": 0.1143,
+        "alerts": 632
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R11",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 7990,
+        "nets": 5837,
+        "clock_segments": 96,
+        "patch": "U1.E99",
+        "pci_comparisons": 6,
+        "width": 0.1143,
+        "points": [
+          207,
+          141,
+          7990
+        ],
+        "recess": [
+          4330,
+          95
+        ],
+        "alerts": 621
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    },
+    {
+      "mode": "R12",
+      "vias": 55673,
+      "map": {
+        "pages": 43,
+        "terms": 34292,
+        "planes": 7990,
+        "nets": 5837,
+        "clock_segments": 96,
+        "patch": "U1.E99",
+        "pci_comparisons": 6,
+        "width": 0.1143,
+        "mask": {
+          "omitted": 94360,
+          "excluded": 36506,
+          "contacts": 829893
+        },
+        "points": [
+          207,
+          141,
+          7990
+        ],
+        "recess": [
+          4330,
+          95
+        ],
+        "sections": 135377,
+        "cells": 43956,
+        "webs": [
+          44,
+          44,
+          44
+        ],
+        "power": [
+          32,
+          561,
+          560
+        ],
+        "alerts": 621
+      },
+      "review_positions": 52,
+      "covered_pairs": 1024,
+      "layers": 44,
+      "modes": 3,
+      "errors": [],
+      "external": [],
+      "sizes": [
+        [
+          1440,
+          900
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          820,
+          1180
+        ],
+        [
+          768,
+          1024
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          740
+        ]
+      ]
+    }
+  ]
+}

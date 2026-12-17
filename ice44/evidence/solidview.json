@@ -1,0 +1,29 @@
+{
+  "opaque": 0.45542338974773183,
+  "ids": 90,
+  "csv": 90,
+  "matched": true,
+  "model": "fc27c6eb84c36b3430da65fdc64e0d720f8bad312affe08cd1c92495eb36cbfb",
+  "source": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+  "triangles": 678436,
+  "file": "85491edecd3ddf4b1e829023761ee9ad74e50963b2d8c2bb9b1a92b254afd50d",
+  "counts": [
+    8,
+    82,
+    4,
+    8,
+    14,
+    64
+  ],
+  "shots": {
+    "start": "4de92800dffe4af1ad5ba23e4ab945e6e290467ac60b749d123a0caa4b1b9224",
+    "front": "2907f44471de1c6bca742eb0a7ec2680ce7da870cd6ce1f339dbb6662a6623e7",
+    "bare": "e1d14140172033a7595da5e24c294f6a00d72cf1e226620c030d091e5e52caeb",
+    "reverse": "3fd7cf719a9d29b6501d07033172fde258b81ff9803f5dd09217a6671255ff19",
+    "closeup": "2994e0e0392f77413ca01be8e38cdf2f6cad678298af332f4f0455bfa612a7bd",
+    "mount": "3cd91a3847c09e27375d9c22fc695b7200f42ea6fcf0d1f7234c1692de80fe36",
+    "phone": "bcd01d76cf38b600d4098a45969f40dca8fe86762c6fbf2a12f04f0f6ae22547"
+  },
+  "external": 0,
+  "release": "BLOCKED"
+}

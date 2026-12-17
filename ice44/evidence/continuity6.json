@@ -1,0 +1,24 @@
+{
+  "contacts": 866607,
+  "electrical_signoff": false,
+  "foreign_objects_by_net": 0,
+  "foreign_overlaps": {},
+  "graph": "573ac20f0db3fca31727db54b2abddedc95484c3d294b2c45371443aab746e49",
+  "joined": 5182,
+  "layers": 44,
+  "model": "S44-R6",
+  "named": 5182,
+  "objects": {
+    "A": 8131,
+    "P": 34292,
+    "V": 55673,
+    "W": 12115
+  },
+  "release": "BLOCKED",
+  "single_contact_unnamed": 655,
+  "split": 0,
+  "surfaces": "1ec6d3eef0ce201e0369dea8af9f6860e9c90cc7f0c629b3532373c427036313",
+  "tsc_foreign": 0,
+  "tsc_joined": 2048,
+  "uncontacted_groups": 845
+}

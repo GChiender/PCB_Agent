@@ -1,0 +1,479 @@
+{
+  "evidence": "自拟检索回归，仅验证卡片召回。旧资料测试只检查串题，未增加其他板练习。",
+  "notes": "9e42ab13649b9f19e667b14274a1e94a1c7ad0133d18ddc4a3f2d7f0239ed1cb",
+  "questions": "38056e3c0f8d1728bba4b7ad6918249ebdf36f8afa6518b38ea28192b3d7dd7d",
+  "public_fts": {
+    "top1": 89,
+    "top3": 89,
+    "cases": {
+      "ICE01": [
+        "ICE01",
+        "ICE88",
+        "ICE89"
+      ],
+      "ICE02": [
+        "ICE02",
+        "ICE06",
+        "ICE22"
+      ],
+      "ICE03": [
+        "ICE03",
+        "ICE65",
+        "ICE17"
+      ],
+      "ICE04": [
+        "ICE04",
+        "ICE89",
+        "ICE39"
+      ],
+      "ICE05": [
+        "ICE05",
+        "ICE38",
+        "ICE03"
+      ],
+      "ICE06": [
+        "ICE06",
+        "ICE87",
+        "ICE40"
+      ],
+      "ICE07": [
+        "ICE07",
+        "ICE43",
+        "ICE75"
+      ],
+      "ICE08": [
+        "ICE08",
+        "ICE43",
+        "ICE75"
+      ],
+      "ICE09": [
+        "ICE09",
+        "ICE40",
+        "ICE33"
+      ],
+      "ICE10": [
+        "ICE10",
+        "ICE09",
+        "ICE80"
+      ],
+      "ICE11": [
+        "ICE11",
+        "ICE10",
+        "ICE86"
+      ],
+      "ICE12": [
+        "ICE12",
+        "ICE68",
+        "ICE58"
+      ],
+      "ICE13": [
+        "ICE13",
+        "ICE42",
+        "ICE63"
+      ],
+      "ICE14": [
+        "ICE14",
+        "ICE42",
+        "ICE32"
+      ],
+      "ICE15": [
+        "ICE15",
+        "ICE05",
+        "ICE86"
+      ],
+      "ICE16": [
+        "ICE16",
+        "ICE15",
+        "ICE50"
+      ],
+      "ICE17": [
+        "ICE17",
+        "ICE65",
+        "ICE03"
+      ],
+      "ICE18": [
+        "ICE18",
+        "ICE17",
+        "ICE36"
+      ],
+      "ICE19": [
+        "ICE19",
+        "ICE55",
+        "ICE76"
+      ],
+      "ICE20": [
+        "ICE20",
+        "ICE01",
+        "ICE21"
+      ],
+      "ICE21": [
+        "ICE21",
+        "ICE28",
+        "ICE89"
+      ],
+      "ICE22": [
+        "ICE22",
+        "ICE39",
+        "ICE20"
+      ],
+      "ICE23": [
+        "ICE23",
+        "ICE25",
+        "ICE24"
+      ],
+      "ICE24": [
+        "ICE24",
+        "ICE43",
+        "ICE23"
+      ],
+      "ICE25": [
+        "ICE25",
+        "ICE24",
+        "ICE03"
+      ],
+      "ICE26": [
+        "ICE26",
+        "ICE25",
+        "ICE53"
+      ],
+      "ICE27": [
+        "ICE27",
+        "ICE04",
+        "ICE81"
+      ],
+      "ICE28": [
+        "ICE28",
+        "ICE22",
+        "ICE89"
+      ],
+      "ICE29": [
+        "ICE29",
+        "ICE36",
+        "ICE30"
+      ],
+      "ICE30": [
+        "ICE30",
+        "ICE04",
+        "ICE19"
+      ],
+      "ICE31": [
+        "ICE31",
+        "ICE53"
+      ],
+      "ICE32": [
+        "ICE32",
+        "ICE05",
+        "ICE30"
+      ],
+      "ICE33": [
+        "ICE33",
+        "ICE06",
+        "ICE39"
+      ],
+      "ICE34": [
+        "ICE34",
+        "ICE38",
+        "ICE22"
+      ],
+      "ICE35": [
+        "ICE35",
+        "ICE65",
+        "ICE57"
+      ],
+      "ICE36": [
+        "ICE36",
+        "ICE83",
+        "ICE60"
+      ],
+      "ICE37": [
+        "ICE37",
+        "ICE48",
+        "ICE51"
+      ],
+      "ICE38": [
+        "ICE38",
+        "ICE40",
+        "ICE58"
+      ],
+      "ICE39": [
+        "ICE39",
+        "ICE66",
+        "ICE06"
+      ],
+      "ICE40": [
+        "ICE40",
+        "ICE77",
+        "ICE07"
+      ],
+      "ICE41": [
+        "ICE41",
+        "ICE62",
+        "ICE58"
+      ],
+      "ICE42": [
+        "ICE42",
+        "ICE63",
+        "ICE13"
+      ],
+      "ICE43": [
+        "ICE43",
+        "ICE77",
+        "ICE08"
+      ],
+      "ICE44": [
+        "ICE44",
+        "ICE43",
+        "ICE31"
+      ],
+      "ICE45": [
+        "ICE45",
+        "ICE64",
+        "ICE87"
+      ],
+      "ICE46": [
+        "ICE46",
+        "ICE89",
+        "ICE58"
+      ],
+      "ICE47": [
+        "ICE47",
+        "ICE41",
+        "ICE54"
+      ],
+      "ICE48": [
+        "ICE48",
+        "ICE18",
+        "ICE37"
+      ],
+      "ICE49": [
+        "ICE49",
+        "ICE55",
+        "ICE14"
+      ],
+      "ICE50": [
+        "ICE50",
+        "ICE88",
+        "ICE16"
+      ],
+      "ICE51": [
+        "ICE51",
+        "ICE70",
+        "ICE68"
+      ],
+      "ICE52": [
+        "ICE52",
+        "ICE32",
+        "ICE09"
+      ],
+      "ICE53": [
+        "ICE53",
+        "ICE31",
+        "ICE46"
+      ],
+      "ICE54": [
+        "ICE54",
+        "ICE47",
+        "ICE89"
+      ],
+      "ICE55": [
+        "ICE55",
+        "ICE69",
+        "ICE82"
+      ],
+      "ICE56": [
+        "ICE56",
+        "ICE57",
+        "ICE89"
+      ],
+      "ICE57": [
+        "ICE57",
+        "ICE24",
+        "ICE79"
+      ],
+      "ICE58": [
+        "ICE58",
+        "ICE61",
+        "ICE19"
+      ],
+      "ICE59": [
+        "ICE59",
+        "ICE12",
+        "ICE83"
+      ],
+      "ICE60": [
+        "ICE60",
+        "ICE61",
+        "ICE64"
+      ],
+      "ICE61": [
+        "ICE61",
+        "ICE09",
+        "ICE72"
+      ],
+      "ICE62": [
+        "ICE62",
+        "ICE41",
+        "ICE85"
+      ],
+      "ICE63": [
+        "ICE63",
+        "ICE41",
+        "ICE62"
+      ],
+      "ICE64": [
+        "ICE64",
+        "ICE61",
+        "ICE72"
+      ],
+      "ICE65": [
+        "ICE65",
+        "ICE59",
+        "ICE55"
+      ],
+      "ICE66": [
+        "ICE66",
+        "ICE83",
+        "ICE65"
+      ],
+      "ICE67": [
+        "ICE67",
+        "ICE65",
+        "ICE66"
+      ],
+      "ICE68": [
+        "ICE68",
+        "ICE12",
+        "ICE70"
+      ],
+      "ICE69": [
+        "ICE69",
+        "ICE83",
+        "ICE71"
+      ],
+      "ICE70": [
+        "ICE70",
+        "ICE61",
+        "ICE41"
+      ],
+      "ICE71": [
+        "ICE71",
+        "ICE02",
+        "ICE69"
+      ],
+      "ICE72": [
+        "ICE72",
+        "ICE12",
+        "ICE09"
+      ],
+      "ICE73": [
+        "ICE73",
+        "ICE12",
+        "ICE67"
+      ],
+      "ICE74": [
+        "ICE74",
+        "ICE18",
+        "ICE76"
+      ],
+      "ICE75": [
+        "ICE75",
+        "ICE76",
+        "ICE87"
+      ],
+      "ICE76": [
+        "ICE76",
+        "ICE05",
+        "ICE30"
+      ],
+      "ICE77": [
+        "ICE77",
+        "ICE75",
+        "ICE43"
+      ],
+      "ICE78": [
+        "ICE78",
+        "ICE74",
+        "ICE77"
+      ],
+      "ICE79": [
+        "ICE79",
+        "ICE47",
+        "ICE62"
+      ],
+      "ICE80": [
+        "ICE80",
+        "ICE86",
+        "ICE83"
+      ],
+      "ICE81": [
+        "ICE81",
+        "ICE40",
+        "ICE88"
+      ],
+      "ICE82": [
+        "ICE82",
+        "ICE89",
+        "ICE35"
+      ],
+      "ICE83": [
+        "ICE83",
+        "ICE60",
+        "ICE29"
+      ],
+      "ICE84": [
+        "ICE84",
+        "ICE37",
+        "ICE28"
+      ],
+      "ICE85": [
+        "ICE85",
+        "ICE89",
+        "ICE58"
+      ],
+      "ICE86": [
+        "ICE86",
+        "ICE83",
+        "ICE50"
+      ],
+      "ICE87": [
+        "ICE87",
+        "ICE36",
+        "ICE77"
+      ],
+      "ICE88": [
+        "ICE88",
+        "ICE86",
+        "ICE41"
+      ],
+      "ICE89": [
+        "ICE89",
+        "ICE85",
+        "ICE53"
+      ]
+    }
+  },
+  "legacy": {
+    "lookup": {
+      "total": 50,
+      "top1": 50,
+      "top3": 50,
+      "digest": "bf2ba47cebfe3785ea8be51f5fa083c1878fe4667552420ed6ce6ffe4b14811f"
+    },
+    "negative": {
+      "total": 6,
+      "empty": 6,
+      "digest": "47e3f7a71df1ab065b2bee2f152daf2efe00ca3c44b8798303610027a409b3c6"
+    },
+    "extra": {
+      "total": 12,
+      "top1": 12,
+      "top3": 12,
+      "digest": "47199d2f867f56c68a004eaeab36e855102c204742c66ff46fe2d31a535fe4c5"
+    }
+  },
+  "transfer": {
+    "total": 20,
+    "top1": 12,
+    "top3": 18
+  }
+}

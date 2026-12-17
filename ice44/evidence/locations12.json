@@ -1,0 +1,22 @@
+{
+  "any_TSC": {
+    "pair hole": 72
+  },
+  "findings": 621,
+  "guided_lines": {},
+  "index": "3333cfbd739b7c0d3ef75e9d511e9853576062e6e1dd32497021f7bcb3b56a29",
+  "matched_separate_spans": 621,
+  "objects": 1242,
+  "origins": {
+    "pair hole": {
+      "via+via": 621
+    }
+  },
+  "paired": true,
+  "plain": "32d6574cbb4b9cdd1709a9a77ee3d6786a2836387721d35dd0f34a256980500e",
+  "release": "BLOCKED",
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "tagged": "c2b07a946725e3da6d0ee639ccb401898069a5f909480c94e64b1fe2f21e9fb3",
+  "width_mm": {},
+  "without_anchor": 0
+}

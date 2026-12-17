@@ -1,0 +1,102 @@
+{
+  "balls": 561,
+  "both_direct": 557,
+  "branches": 32,
+  "cap_codes": {
+    "G102-10152-01": 8,
+    "G105-0B104-CK": 32,
+    "G105-0F476-0M": 560,
+    "G107-0F226-CM": 64,
+    "G107-0F476-AM": 64,
+    "G109-00108-01": 32
+  },
+  "capacitors": 760,
+  "checkpoints": [
+    "15A–2A",
+    "16A–1B",
+    "15B–2B"
+  ],
+  "chokes": 32,
+  "control_outputs": 16,
+  "controller": "PU2978",
+  "details": "c7cf7400e2e1647d0729e995166a0f9692fa7e3f9be47f1921cba98e29b47d71",
+  "direct": {
+    "ground": 557,
+    "supply": 559
+  },
+  "drawing_pages": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    146,
+    151,
+    152
+  ],
+  "electrical_signoff": false,
+  "excluded_snubber_parts": 64,
+  "graph": "ea53cc8a1b0d905ae6da1c3996c63b9d83f8691a05f962934b7db4e16edd8571",
+  "indirect": {
+    "C1762": {
+      "ground": [
+        "P160267",
+        "W1588720",
+        "A3632820",
+        "V256841",
+        "P226926"
+      ]
+    },
+    "C1799": {
+      "ground": [
+        "P160190",
+        "A3632350",
+        "V256420",
+        "P227002"
+      ],
+      "supply": [
+        "P160189",
+        "A3632632",
+        "V256424",
+        "P229281"
+      ]
+    },
+    "C1896": {
+      "ground": [
+        "P154069",
+        "A3632820",
+        "V256727",
+        "P226906"
+      ]
+    }
+  },
+  "ledger": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+  "links": 33,
+  "model": "S44-R12",
+  "native": "79e50cf7b18b23db449c1cbe4789adc02414a561ee243a6ea522744db72b6763",
+  "output_pins": 1356,
+  "population_verified": false,
+  "projection_nets": 150,
+  "projection_pins": 1144,
+  "rail": "XP0R8V_TH6_VDDC",
+  "release": "BLOCKED",
+  "schematic": "fbaa563636fc12615af34b50a86778a640c3a0032ce1d79a6336a452398bb116",
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "under_bga": 560,
+  "without_direct_cap": [
+    "U1.AY102",
+    "U1.CJ103"
+  ]
+}

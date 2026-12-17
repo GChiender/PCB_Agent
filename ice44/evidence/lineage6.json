@@ -1,0 +1,33 @@
+{
+  "below_chains": 224,
+  "below_editor": {
+    "0.0762": 4766,
+    "0.0889": 856,
+    "0.09906": 424
+  },
+  "below_layers": {
+    "24": 424,
+    "28": 4766,
+    "42": 856
+  },
+  "below_lines": 6046,
+  "below_nets": 178,
+  "below_raw": {
+    "0.0762": 1399,
+    "0.0889": 856,
+    "0.09906": 146
+  },
+  "editor": {
+    "arc": 128124,
+    "line": 47851
+  },
+  "mapping": "e5d20b47907cbc7064a3b12ee56cf9263254858c078705ab6f39e6222d8401b7",
+  "raw": {
+    "arc": 11876,
+    "line": 47851
+  },
+  "release": "BLOCKED",
+  "revision": "S44-R6",
+  "source": "d5120d4185fef1b809ada6c52dbbfadbf3508962c59f8a49c96e1cc36168244e",
+  "threshold_mm": 0.11
+}

@@ -1,0 +1,298 @@
+{
+  "band_mm": 0.25,
+  "below_or_touching": 0,
+  "closest_kinds_by_layer": {
+    "A": 29518,
+    "V": 19158,
+    "W": 6153
+  },
+  "copper": "966e5057dd888f8abe3ebc1aed2f64e2833e47cbcc59425174f19dd822ba857d",
+  "expanded": "a085462c77b6b1b35b900f555ad756bf2ee0c3aa0f01996b2b152378e1e73eb6",
+  "in_band": 54829,
+  "input_marks": "09107e9d58d84d72664d814c4d14025b71d84287bfa3e9e289b14bbaae5e49e3",
+  "layers": [
+    {
+      "layer": 1,
+      "marks": 18,
+      "min_mm": null,
+      "within_band": 0
+    },
+    {
+      "layer": 2,
+      "marks": 18,
+      "min_mm": 0.215917907,
+      "within_band": 16
+    },
+    {
+      "layer": 3,
+      "marks": 18,
+      "min_mm": null,
+      "within_band": 0
+    },
+    {
+      "layer": 4,
+      "marks": 18,
+      "min_mm": 0.215917907,
+      "within_band": 16
+    },
+    {
+      "layer": 5,
+      "marks": 16,
+      "min_mm": null,
+      "within_band": 0
+    },
+    {
+      "layer": 6,
+      "marks": 586,
+      "min_mm": 0.152427149,
+      "within_band": 586
+    },
+    {
+      "layer": 7,
+      "marks": 586,
+      "min_mm": 0.164677607,
+      "within_band": 526
+    },
+    {
+      "layer": 8,
+      "marks": 1156,
+      "min_mm": 0.152427149,
+      "within_band": 1156
+    },
+    {
+      "layer": 9,
+      "marks": 1152,
+      "min_mm": 0.177553229,
+      "within_band": 1059
+    },
+    {
+      "layer": 10,
+      "marks": 1684,
+      "min_mm": 0.152427149,
+      "within_band": 1684
+    },
+    {
+      "layer": 11,
+      "marks": 1680,
+      "min_mm": 0.177674657,
+      "within_band": 1579
+    },
+    {
+      "layer": 12,
+      "marks": 2216,
+      "min_mm": 0.151914549,
+      "within_band": 2216
+    },
+    {
+      "layer": 13,
+      "marks": 2216,
+      "min_mm": 0.152427149,
+      "within_band": 2216
+    },
+    {
+      "layer": 14,
+      "marks": 2216,
+      "min_mm": 0.152427149,
+      "within_band": 2216
+    },
+    {
+      "layer": 15,
+      "marks": 2216,
+      "min_mm": 0.151914549,
+      "within_band": 2216
+    },
+    {
+      "layer": 16,
+      "marks": 2216,
+      "min_mm": 0.152427149,
+      "within_band": 2115
+    },
+    {
+      "layer": 17,
+      "marks": 2744,
+      "min_mm": 0.151914549,
+      "within_band": 2744
+    },
+    {
+      "layer": 18,
+      "marks": 2744,
+      "min_mm": 0.152427149,
+      "within_band": 2615
+    },
+    {
+      "layer": 19,
+      "marks": 3272,
+      "min_mm": 0.151914549,
+      "within_band": 3272
+    },
+    {
+      "layer": 20,
+      "marks": 3264,
+      "min_mm": 0.164787414,
+      "within_band": 3139
+    },
+    {
+      "layer": 21,
+      "marks": 3788,
+      "min_mm": 0.151914549,
+      "within_band": 3788
+    },
+    {
+      "layer": 22,
+      "marks": 3788,
+      "min_mm": 0.164787414,
+      "within_band": 3660
+    },
+    {
+      "layer": 23,
+      "marks": 4304,
+      "min_mm": 0.151914549,
+      "within_band": 4304
+    },
+    {
+      "layer": 24,
+      "marks": 4304,
+      "min_mm": 0.15207596,
+      "within_band": 4167
+    },
+    {
+      "layer": 25,
+      "marks": 4312,
+      "min_mm": 0.151914549,
+      "within_band": 4312
+    },
+    {
+      "layer": 26,
+      "marks": 4312,
+      "min_mm": 0.152086517,
+      "within_band": 4312
+    },
+    {
+      "layer": 27,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 28,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 53
+    },
+    {
+      "layer": 29,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 30,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 31,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 32,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 33,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 53
+    },
+    {
+      "layer": 34,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 53
+    },
+    {
+      "layer": 35,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 36,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 37,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 38,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 39,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 40,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 41,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 42,
+      "marks": 54,
+      "min_mm": 0.177553229,
+      "within_band": 54
+    },
+    {
+      "layer": 43,
+      "marks": 54,
+      "min_mm": 0.177578872,
+      "within_band": 54
+    },
+    {
+      "layer": 44,
+      "marks": 54,
+      "min_mm": null,
+      "within_band": 0
+    }
+  ],
+  "machining_approved": false,
+  "min_mm": 0.151914549,
+  "mode": "uniform",
+  "model": "S44-R11",
+  "no_nearby": 2,
+  "projections": {
+    "additional": 95,
+    "expanded": 716,
+    "new_at_interface": 78,
+    "new_different_net": 95,
+    "new_tsc": 95,
+    "original": 621,
+    "shared_layer": 0
+  },
+  "rays": "61586e9733e5c1c81777474b0fba878a70581de36a28db1379577c7d0bbac198",
+  "release": "BLOCKED",
+  "source": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b",
+  "within_005": 0,
+  "within_010": 0
+}

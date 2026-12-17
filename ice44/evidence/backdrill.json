@@ -1,0 +1,228 @@
+{
+  "charts": [
+    {
+      "layers": [
+        1,
+        4,
+        5
+      ],
+      "quantity": 2,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        1,
+        8,
+        9
+      ],
+      "quantity": 4,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        1,
+        10,
+        11
+      ],
+      "quantity": 4,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        1,
+        19,
+        20
+      ],
+      "quantity": 8,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        26,
+        6,
+        5
+      ],
+      "quantity": 558,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        8,
+        7
+      ],
+      "quantity": 554,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        10,
+        9
+      ],
+      "quantity": 530,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        12,
+        11
+      ],
+      "quantity": 528,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        17,
+        16
+      ],
+      "quantity": 522,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        19,
+        18
+      ],
+      "quantity": 524,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        21,
+        20
+      ],
+      "quantity": 522,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        23,
+        22
+      ],
+      "quantity": 516,
+      "tsc": 512
+    },
+    {
+      "layers": [
+        26,
+        25,
+        24
+      ],
+      "quantity": 4,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        6,
+        5
+      ],
+      "quantity": 12,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        8,
+        7
+      ],
+      "quantity": 16,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        10,
+        9
+      ],
+      "quantity": 2,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        12,
+        11
+      ],
+      "quantity": 8,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        17,
+        16
+      ],
+      "quantity": 6,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        19,
+        18
+      ],
+      "quantity": 4,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        21,
+        20
+      ],
+      "quantity": 2,
+      "tsc": 0
+    },
+    {
+      "layers": [
+        44,
+        25,
+        24
+      ],
+      "quantity": 4,
+      "tsc": 0
+    }
+  ],
+  "compared_layers": 55816,
+  "difference_mil": {
+    "5": 96.9,
+    "7": 96.9,
+    "9": 96.9,
+    "11": 96.9,
+    "16": 96.9,
+    "18": 96.9,
+    "20": 96.9,
+    "24": 96.9
+  },
+  "inferred": true,
+  "machining_approved": false,
+  "marks": "09107e9d58d84d72664d814c4d14025b71d84287bfa3e9e289b14bbaae5e49e3",
+  "model": "S44-R11",
+  "profile_and_uniform": true,
+  "projections": {
+    "different_net": 324,
+    "interface": 473,
+    "marked": 73,
+    "marked_at_interface": 70,
+    "marked_same_net": 0,
+    "tsc": 72
+  },
+  "raw_routes_matched": 4330,
+  "release": "BLOCKED",
+  "residual_stub_mm": null,
+  "source": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b",
+  "starts": {
+    "1": 18,
+    "26": 4258,
+    "44": 54
+  },
+  "tagged": 4330,
+  "tsc": 4096
+}

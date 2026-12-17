@@ -1,0 +1,49 @@
+{
+  "by_layer": {
+    "5": 8238,
+    "7": 7134,
+    "9": 5982,
+    "11": 4925,
+    "16": 3427,
+    "18": 2346,
+    "20": 1165,
+    "22": 109,
+    "24": 3180
+  },
+  "coverage": 94360,
+  "direct_taps": 12288,
+  "electrical_signoff": false,
+  "excluded": 36506,
+  "graph": "ea53cc8a1b0d905ae6da1c3996c63b9d83f8691a05f962934b7db4e16edd8571",
+  "mode": "omit contact on absent rings",
+  "model": "S44-R12",
+  "normal": {
+    "contacts": 829893,
+    "electrical_signoff": false,
+    "foreign_objects_by_net": 0,
+    "foreign_overlaps": {},
+    "joined": 5182,
+    "layers": 44,
+    "named": 5182,
+    "objects": {
+      "A": 7990,
+      "P": 34292,
+      "V": 55673,
+      "W": 12118
+    },
+    "release": "BLOCKED",
+    "single_contact_unnamed": 655,
+    "split": 0,
+    "tsc_foreign": 0,
+    "tsc_joined": 2048,
+    "uncontacted_groups": 845
+  },
+  "paths": 2048,
+  "pins": 4096,
+  "previous": "4dc9aa3390beda185dcd6b66979b9bcd184004a6b8a557611ed0ea994a18ad67",
+  "release": "BLOCKED",
+  "removed": "c05972f297c8a8cc7c023caa7b5b9c2952550b14cffb75ccb8627d26a6ae3f98",
+  "returns": "d08d879d7e41ecf0f53af9a8eaaa0e03fddd0948807df67353df6b8c6dca3126",
+  "sg_vias": 4096,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4"
+}

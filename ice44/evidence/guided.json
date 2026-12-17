@@ -1,0 +1,118 @@
+{
+  "art": {
+    "SG_distance_mm": [
+      0.572417,
+      0.610617
+    ],
+    "hole_records": 8282,
+    "return_candidates": 4096,
+    "sha256": "2ec455b5f355faa13a22aef9c24dbfb66b676bf36b603fb1ff14cec512b69728",
+    "shared_fasteners": 64,
+    "signal_pad_templates": {
+      "S020C_SM016_SP016": 902,
+      "S020C_SM016_SP020": 786,
+      "S020C_SM016_SP022": 360,
+      "SH016SQ-NSP": 2048
+    },
+    "traces": 659984
+  },
+  "evidence": {
+    "S44-R3.lht": "2ec455b5f355faa13a22aef9c24dbfb66b676bf36b603fb1ff14cec512b69728",
+    "native/editor.stat": "2c691369ce1db5c1b53f2c5478a58ddec1f42eaba107d89a4b40edaa0100bda4",
+    "native/nets.tdx": "c1b5c6a66417a402ff19ec8253f6bf50f3b682fd50914cad8ca7c40aa9b6e2d9",
+    "native/post.lht": "97f362d481df46c7fd3a72f4c75fc6638e5a1645f14c8d9bbb8d1e8f28bf7434",
+    "native/roundtrip.lht": "2fa171238ddbe48c39000ab9d9e0db58fceb67ebb821a762d859f53cfb51aebf",
+    "native/stackup.tdx": "4add530c3716285e29a3538a34152b15d9f230a22ec92032f5caa5b82eb0f236",
+    "native/verify.log": "a24e3255253706880d28181c17a87918791a55f29a87e896220f323f6fdaef0c",
+    "rejects.json": "833b07d6ff2cf007eb9b2e35d82edf2b02311945d34b08dc5b84390fb0f6222c",
+    "runs.json": "9f2ff1420a6c355df706dc15845b9b9127032461b05550599829e76858fa367f",
+    "trunks.json": "649b8514acf3398159a2c941f8c4e7f267a6222e5ddc366593cd3d988d66649f"
+  },
+  "geometry": {
+    "conductors": 2048,
+    "gaps": {
+      "candidate_vias": 36055,
+      "minimum_mm": {
+        "between_pairs": 0.15128,
+        "foreign_via_pad": 0.10114,
+        "non_TSC_cline": 0.38087,
+        "within_pair": 0.08072
+      },
+      "other_layer_segments_checked": 18245,
+      "self_crossings": 0
+    },
+    "max_absolute_change_mm": 0.798429,
+    "max_final_pair_delta_mm": 0.228965,
+    "max_signed_skew_change_mm": 0.003056,
+    "new_fraction": 0.596056,
+    "new_run_mm": 104730.663591,
+    "pairs": 1024,
+    "per_layer": {
+      "11": 256,
+      "16": 256,
+      "18": 256,
+      "20": 256,
+      "22": 256,
+      "5": 256,
+      "7": 256,
+      "9": 256
+    },
+    "projections": {
+      "added": 0,
+      "after_intersections": 8192,
+      "field_margin_mm": 0.05,
+      "new_section_intersections": 0,
+      "overlay_radius_mm": 0.0755,
+      "removed": 0,
+      "source_launch_intersections": 8192
+    },
+    "rejected_options": {
+      "coincident": 15,
+      "length": 92836,
+      "obstacles": 22390
+    },
+    "retained_and_tessellated_mm": 70975.390949,
+    "same_layer": {
+      "below_rule": [],
+      "min_gap_lower_bound_mm": 0.111167,
+      "region_count": 1585
+    },
+    "total_xy_mm": 175706.05454,
+    "xy_range_mm": [
+      38.566124,
+      127.604888
+    ]
+  },
+  "native_result": "GEOMETRY_ONLY",
+  "native_rules_mm": {
+    "bloat": 0.0762,
+    "min_drill": 0.12,
+    "min_ring": 0.115,
+    "min_wid": 0.11,
+    "shrink": 0.0254
+  },
+  "readback": {
+    "copper": 44,
+    "drills": 8282,
+    "nets": 2048,
+    "nonempty_copper": 26,
+    "ordered_contours": 22756,
+    "profile_edges": 294,
+    "reopened_lines": 659984,
+    "saved": "2fa171238ddbe48c39000ab9d9e0db58fceb67ebb821a762d859f53cfb51aebf",
+    "shared_fasteners": 64,
+    "signal_pad_templates": {
+      "S020C_SM016_SP016": 902,
+      "S020C_SM016_SP020": 786,
+      "S020C_SM016_SP022": 360,
+      "SH016SQ-NSP": 2048
+    },
+    "source": "2ec455b5f355faa13a22aef9c24dbfb66b676bf36b603fb1ff14cec512b69728",
+    "terminals": 4096,
+    "vertices": 1898476
+  },
+  "release": "BLOCKED",
+  "revision": "S44-R3F",
+  "source_tables": "ec45ede8bf2e36c6f3cb14d253377d5b9bea01831d8175b0ea3392254045afca",
+  "unrouted": 0
+}

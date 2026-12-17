@@ -1,0 +1,9 @@
+{
+  "spec": "https://www.opencompute.org/wp-content/uploads/2026/11/Meta-IceCube-OCP-Design-Specification-v1.0.0-final.pdf",
+  "package": "https://www.opencompute.org/wp-content/uploads/2026/12/Meta_IceCube_design_package_1.0-20260918.zip",
+  "recorded_content": "https://www.opencompute.org/events/ocp-summit/2026-ocp-global-summit/recorded-content/",
+  "talk": "https://drive.google.com/file/d/1HBSpWnbuKEbmtQxH52qOFHcO7dnaxYLY/view",
+  "talk_sha256": "864932c076c4c3bbc9298b9c64e504c3315106baa752782a50f6e5e859e56a8d",
+  "video_listing": "https://www.youtube.com/watch?v=39tvEfs9LuA",
+  "platform_variants": "https://engineering.fb.com/2026/10/12/open-source/ocp-summit-2026-powering-ai-with-open-innovations-in-scale-up-scale-out-and-scale-across-networks/"
+}

@@ -1,0 +1,50 @@
+{
+  "components": 17,
+  "controls": {
+    "open": {
+      "erc": {
+        "label_dangling": 1,
+        "pin_not_connected": 2
+      },
+      "reason": "extra nodes or repeated export",
+      "rejected": true
+    },
+    "swap": {
+      "erc": {},
+      "reason": "pinout mismatch /J17/TSC00_TD0N",
+      "rejected": true
+    }
+  },
+  "erc_findings": 0,
+  "kicad": "9.0.9",
+  "ledger": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+  "native": "79e50cf7b18b23db449c1cbe4789adc02414a561ee243a6ea522744db72b6763",
+  "pages": 17,
+  "pins": 4096,
+  "project": {
+    "J17.kicad_sch": "a8708e31dfe457671f5d4365ab493e177e1539ab2f2b8877049ad9b1638d3436",
+    "J18.kicad_sch": "f3b22b24f686c17cc2a03eff21f49d455c5bc3d696f0a5e015a915b4df64b182",
+    "J19.kicad_sch": "24f00294b619027d242f2836227ad6ca36b309189fc2394c70d5bdb090a496fa",
+    "J20.kicad_sch": "5542170db2a9cb3064c81da0bc3af38f47d59ebb1601142d4253233f885f3e76",
+    "J21.kicad_sch": "33a0e8544f2a22d16bc1f3aa9f8544e0cad46f6cc17310e09a50699b865732c1",
+    "J22.kicad_sch": "943036ea12925cd8e9f34e8ede6f4f10a47732039d6fe60b0d0f5f83150734ef",
+    "J23.kicad_sch": "d9a7a60a3f109917a02cc84fce673249fbcbbb413a619b96f746e3b97184bc82",
+    "J24.kicad_sch": "9847dde529dfc3272b5f53aa26e995b9efde15726c97c0fb769d9a817d00f623",
+    "J25.kicad_sch": "6b448497de20a70de1b2ee095b12bf518987396c7e9e2c9814c1f89ec561e03b",
+    "J26.kicad_sch": "bf88c8d1d4e113aa40546b59e79d564692e0827dddc44487e03978884ca17454",
+    "J27.kicad_sch": "13aa3274cb10f882432550b8ac07f080f5d1614316577b2683e9345ca939fc8c",
+    "J28.kicad_sch": "6bdf91e2db9296dfd41c860e44e24c232cb8d09dc3d1ce8f10b37df4aaf69931",
+    "J29.kicad_sch": "6410cf730063b21090eea4fe427c075ee056983e1a8c68666285210acf663463",
+    "J30.kicad_sch": "8b8d5c1c67c3a282b0886180facd269447b77b6d52ab6db23249658db073fb41",
+    "J31.kicad_sch": "5ef12701a1285c97e6b45e2798e9bb5b932b2ecaada2e49893a87326dca8866f",
+    "J32.kicad_sch": "38d729153733bab994c5507d8bc47dd4c5c62d578a61dce71a41b5d769286617",
+    "S44.kicad_pro": "4a97473733aa1ed510b1c969be868938d6082de95c813bf93c829b80d4749663",
+    "S44.kicad_sch": "1750cccdb3b40f317508172cde4aba9fa4e678dd835fdf8db234cf53df37be7d",
+    "S44.kicad_sym": "89707322755eb7318f286c4038709871ad0a0c20e9af0d7648c7971a0790f373",
+    "sym-lib-table": "2b776de2d3f54d8a9a8530d11af8be661e1358768ed9e1d2a687be9f2f45f2bf"
+  },
+  "release": "BLOCKED",
+  "scope": "TSC only",
+  "signals": 2048,
+  "verified_pdf_rows": 2048
+}

@@ -1,0 +1,24 @@
+{
+  "groups": {
+    "cells": 43956,
+    "core": 592,
+    "extra": 95,
+    "hole_web": 88,
+    "layers": 44,
+    "native": 177220,
+    "network": 5850,
+    "pairs": 1024,
+    "physical": 110073,
+    "reports": 621,
+    "retired": 207,
+    "segments": 59727,
+    "terminal": 34292
+  },
+  "index": "c39eaccf58cc03a0c08e5feee7f7805ac98af5f64def7d61e826034191b8f7e1",
+  "largest": 64,
+  "longer_than_50": 9,
+  "past_preview": 37,
+  "release": "BLOCKED",
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "total": 433789
+}

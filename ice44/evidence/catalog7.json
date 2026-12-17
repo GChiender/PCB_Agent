@@ -1,0 +1,29 @@
+{
+  "additions": 1,
+  "bodies": 110212,
+  "circuits": 5837,
+  "findings": 6690,
+  "lines": 175975,
+  "networks": 5850,
+  "objects": 7328,
+  "pages": 43,
+  "pins": 34292,
+  "release": "BLOCKED",
+  "revision": "S44-R7",
+  "segments": 59727,
+  "sha256": "5ce9cd9ce56380b3f6e94059eb98a8d8ae27799f76349671afd64466e80106e9",
+  "signals": 2144,
+  "sources": {
+    "R7": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c",
+    "clock": "63e08e15ed37e91343a6476afb1b8ae158a3a6926776ed4e81d73f4e47e1e0f0",
+    "contacts": "2ca9be77fe55e4561845998e8286724937af2c852c1a765418036977a3f808bc",
+    "index": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+    "locations": "4b09ef144520592a03220a4c3405e3456604a442f16f9daf8070339e226a2129",
+    "parents": "e5d20b47907cbc7064a3b12ee56cf9263254858c078705ab6f39e6222d8401b7",
+    "whole": "9550821f3dc8e1284f2939600b47e0c3c6ca2b5ecbfa9d4a77c00d44fe82d2c9"
+  },
+  "thin_lines": 6046,
+  "thin_origins": {
+    "BRD": 6046
+  }
+}

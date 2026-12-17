@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "layer": 5,
+      "pair": [
+        "C_TH6_PCIE_TXP_0",
+        "C_TH6_PCIE_TXN_0"
+      ],
+      "sample_mm": [
+        0.075828463,
+        0.076167738,
+        0.07619599,
+        0.076199395
+      ],
+      "screen_mm": 0.0758909178
+    },
+    {
+      "layer": 5,
+      "pair": [
+        "C_TH6_PCIE_TXN_1",
+        "C_TH6_PCIE_TXP_1"
+      ],
+      "sample_mm": [
+        0.075785473,
+        0.076161416,
+        0.07619719,
+        0.07619972
+      ],
+      "screen_mm": 0.0758723709
+    },
+    {
+      "layer": 9,
+      "pair": [
+        "SCM_PCIE_TH6_TX2_N",
+        "SCM_PCIE_TH6_TX2_P"
+      ],
+      "sample_mm": [
+        0.07578329,
+        0.07615182,
+        0.076195089,
+        0.076199504
+      ],
+      "screen_mm": 0.0758598384
+    },
+    {
+      "layer": 9,
+      "pair": [
+        "SCM_PCIE_TH6_TX3_N",
+        "SCM_PCIE_TH6_TX3_P"
+      ],
+      "sample_mm": [
+        0.075819227,
+        0.076172068,
+        0.076198257,
+        0.076199922
+      ],
+      "screen_mm": 0.0758987411
+    },
+    {
+      "layer": 11,
+      "pair": [
+        "SCM_PCIE_TH6_TX1_N",
+        "SCM_PCIE_TH6_TX1_P"
+      ],
+      "sample_mm": [
+        0.075809184,
+        0.076166193,
+        0.076198222,
+        0.076199999
+      ],
+      "screen_mm": 0.0758958978
+    },
+    {
+      "layer": 11,
+      "pair": [
+        "SCM_PCIE_TH6_TX0_N",
+        "SCM_PCIE_TH6_TX0_P"
+      ],
+      "sample_mm": [
+        0.075636611,
+        0.07598431,
+        0.076004277,
+        0.076005725
+      ],
+      "screen_mm": 0.0757260151
+    }
+  ],
+  "positions": "e50abfd0ebeaced53065f17fd93725cb2711eac10ecaacf1719b9403256c2577",
+  "release": "BLOCKED",
+  "sagitta_limits_mm": [
+    0.0005,
+    5e-05,
+    5e-06,
+    5e-07
+  ],
+  "waivers": 0
+}
