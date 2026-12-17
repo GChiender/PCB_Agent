@@ -1,0 +1,253 @@
+{
+  "verdict": "PASS_EXERCISE_GEOMETRY_ONLY",
+  "disposition": "HOLD_DO_NOT_FABRICATE_OR_POWER",
+  "source_sha256": {
+    "PROMPT.md": "803e489e8bb9504784c350223f54f94b9d55d2180248cbd4d81661d8f8fa6e4a",
+    "answer.json": "83ecf4cb4d4247d821f802f1ef6b0f13575b95ca1b2c24eadc617841193f18e6",
+    "routes.csv": "79f45ed88fbfd17756ee36fb37ff152399cb725301b29e59565c45104ccc40e4",
+    "design.py": "00e10a1ea93e066124851b843438fef957bd7c38ee15b21a3726c64db291fc99",
+    "check.py": "3bc6c50caa877c690227e2d7299c2f251e782c0f4515ef96b84c5c662d36055a"
+  },
+  "runtime": "3.14.7 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 10:21:40) [GCC 14.3.0]",
+  "geometry_control_cases": 7,
+  "assembly": {
+    "placement_proxies": 39,
+    "keepouts": 33,
+    "same_face_box_overlaps": 0,
+    "hardware_conflicts": 0,
+    "unknown": "Actual parts, Z envelopes, tolerances, cold plate, backing plate and cable sweep."
+  },
+  "mapping": {
+    "ports": 64,
+    "groups_800": 128,
+    "lanes_full_duplex": 512,
+    "tx_pairs": 512,
+    "rx_pairs": 512,
+    "conductors": 2048,
+    "terminals": 4096,
+    "positive_length_segments": 10240,
+    "csv_rows_compared": 2048,
+    "pairs_by_inner_layer": {
+      "3": 64,
+      "5": 64,
+      "7": 64,
+      "9": 64,
+      "14": 64,
+      "16": 64,
+      "18": 64,
+      "20": 64,
+      "25": 64,
+      "27": 64,
+      "29": 64,
+      "31": 64,
+      "36": 64,
+      "38": 64,
+      "40": 64,
+      "42": 64
+    },
+    "xy_range": [
+      41.324873734,
+      41.324873734
+    ],
+    "xyz_range": [
+      41.847664432,
+      52.042083036
+    ],
+    "max_pn_difference": 0.0,
+    "unused_tail_range_each": [
+      0.261395349,
+      5.358604651
+    ]
+  },
+  "geometry": {
+    "minimum_mm": {
+      "annulus_to_annulus_all": 0.5,
+      "different_net_copper": 0.15,
+      "drilled_hole_to_hole": 0.8,
+      "ground_aperture_to_border": 4.3,
+      "pad_projected_to_reference_opening": 0.09,
+      "pad_to_pad": 1.18,
+      "pad_to_trace": 0.54,
+      "pad_to_via": 0.24,
+      "plane_web": 0.5,
+      "routed_copper_to_board": 20.49,
+      "routed_copper_to_npth_edge": 12.701307134,
+      "signal_ring_to_ground_plane": 0.15,
+      "trace_projected_to_reference_opening": 0.25,
+      "trace_to_trace": 0.15,
+      "trace_to_via": 0.4
+    },
+    "witnesses": {
+      "signal_ring_to_ground_plane": [
+        "P01_L0_TX_P_A",
+        "GND"
+      ],
+      "ground_aperture_to_border": [
+        "MH1",
+        "outer ground border"
+      ],
+      "plane_web": [
+        "G_P01_L0_TX_P_A",
+        "P01_L0_TX_P_A"
+      ],
+      "drilled_hole_to_hole": [
+        "G_P01_L0_TX_P_A",
+        "P01_L0_TX_P_A"
+      ],
+      "annulus_to_annulus_all": [
+        "G_P01_L0_TX_P_A",
+        "P01_L0_TX_P_A"
+      ],
+      "different_net_copper": [
+        "P01_L0_TX_N.1.0",
+        "P01_L0_TX_P.1.1"
+      ],
+      "pad_to_via": [
+        "P01_L0_TX_P_CABLE",
+        "P01_L0_RX_P_B"
+      ],
+      "pad_projected_to_reference_opening": [
+        "P01_L0_TX_P_ASIC",
+        "P01_L0_TX_P_A"
+      ],
+      "trace_to_via": [
+        "P01_L0_TX_P.2.0",
+        "P01_L0_RX_P_B"
+      ],
+      "trace_projected_to_reference_opening": [
+        "P01_L0_TX_P.2.0",
+        "P01_L0_RX_P_B"
+      ],
+      "pad_to_pad": [
+        "P01_L0_RX_P_ASIC",
+        "P01_L0_TX_P_ASIC"
+      ],
+      "pad_to_trace": [
+        "P01_L0_RX_P_ASIC",
+        "P01_L0_TX_P.0.0"
+      ],
+      "trace_to_trace": [
+        "P01_L0_TX_N.1.0",
+        "P01_L0_TX_P.1.1"
+      ],
+      "routed_copper_to_board": [
+        "P17_L7_RX_P_CABLE",
+        "board"
+      ],
+      "routed_copper_to_npth_edge": [
+        "G_P01_L4_TX_P_A",
+        "CP1"
+      ]
+    },
+    "measured_candidate_counts": {
+      "signal_ring_to_ground_plane": 4096,
+      "ground_aperture_to_border": 8204,
+      "plane_web": 160999,
+      "drilled_hole_to_hole": 62629,
+      "annulus_to_annulus_all": 62629,
+      "different_net_copper": 516128,
+      "pad_to_via": 66089,
+      "pad_projected_to_reference_opening": 70185,
+      "trace_to_via": 324145,
+      "trace_projected_to_reference_opening": 328241,
+      "pad_to_pad": 15115,
+      "pad_to_trace": 34227,
+      "trace_to_trace": 26760,
+      "routed_copper_to_board": 22528,
+      "routed_copper_to_npth_edge": 270336
+    },
+    "primitives": {
+      "plated_holes": 8192,
+      "signal_vias": 4096,
+      "return_vias": 4096,
+      "npth": 12,
+      "distinct_copper_items": 22528
+    },
+    "ground_model": {
+      "continuous_by_disjoint_apertures": true,
+      "layers": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        13,
+        15,
+        17,
+        19,
+        21,
+        24,
+        26,
+        28,
+        30,
+        32,
+        35,
+        37,
+        39,
+        41,
+        43
+      ],
+      "projected_area_per_layer_mm2": 93368.340609,
+      "signal_annular_clearance": 0.15,
+      "ground_via_connection": "solid",
+      "partially_or_fully_unsupported_legs": 8192,
+      "transition_length_each": 0.55,
+      "transition_total_per_conductor": 2.2,
+      "other_aperture_crossings": 0,
+      "caveat": "Analytic nominal model only. Via transitions interrupt reference coverage. Field return, plane meshing, fabrication and SI remain unverified."
+    }
+  },
+  "connectivity": {
+    "nodes": 368660,
+    "signal_components": 2048,
+    "ground_components": 1,
+    "orphan_components": 0,
+    "method": "Layer + XY nodes, coincident centers, continuous barrels, solid connected GND sheets. Other contacts excluded by shape distances."
+  },
+  "negative_controls_rejected": {
+    "lost_pair": "pair or return count",
+    "lost_ground_plane": "layer 2",
+    "component_overlap": "projection overlap: U_ASIC/ASIC_N",
+    "swapped_polarity": "net or polarity",
+    "broken_launch": "via center discontinuity",
+    "false_length": "length",
+    "wrong_layer_jump": "via usage",
+    "wrong_return": "return ID",
+    "mount_over_signal": "plane_web: gap -3.75 < 0.2 between CP1 and P01_L0_TX_P_A",
+    "coincident_foreign_trunk": "different_net_copper: gap -0.1 < 0.15 between P01_L0_TX_N.1.1 and P01_L0_TX_P.1.1"
+  },
+  "failures_detected": {
+    "copper_clearance": 0,
+    "logical_opens": 0,
+    "wrong_polarity": 0,
+    "missing_or_duplicate_lane": 0,
+    "reference_unrelated_hole": 0
+  },
+  "unresolved": {
+    "interface": [
+      "真实封装和球图、线缆端子定义、引脚交换与极性规则",
+      "两卡拓扑、协议编码、连接器模型、外部板卡及线缆预算",
+      "管理、时钟、复位及载板针表与电平标准"
+    ],
+    "mechanical": [
+      "机械外形和公差、孔型位置、机箱导轨及限高",
+      "冷板接触区、预紧力、背板、冷却管路和可维修性",
+      "线缆弯曲半径与接插件插装净空、母排绝缘和承载"
+    ],
+    "power": [
+      "输入范围及回流、母排接触、各轨功率与瞬态",
+      "供电路径、保护、时序、压降、阻抗及热验证",
+      "监测与散热控制、异常处理"
+    ],
+    "fabrication": [
+      "真实叠层、各铜厚与介质、孔和对位公差、成品纵横比能力",
+      "控阻线距、反焊盘、背钻入刀面与停层、残桩上限、钻径及误差",
+      "板翘、可装配性、测试点、阻焊与生产 DFM"
+    ],
+    "signal_integrity": [
+      "损耗、阻抗、反射、回流、串扰、玻纤及过孔建模",
+      "链路时延和偏斜限值、均衡、眼图、协议及误码目标",
+      "联合仿真与实测，包含封装、接插件、线缆和对端"
+    ]
+  }
+}

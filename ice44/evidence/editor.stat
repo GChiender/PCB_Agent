@@ -1,0 +1,858 @@
+ha:pcb-rnd-board-stats-v2 {
+	ha:meta {
+		date={2026-12-17 16:44:26 UTC}
+		built=0
+		lht_built=no
+		orig_rnd=no
+		first_ver=(null)
+		curr_ver=3.0.3
+		curr_rev=non-svn
+	}
+	li:logical_layers {
+		ha:layer_0 {
+			name={Cu01_BOUNDARY}
+			empty=no
+			flags=101
+			grp=0
+			lines=4096
+			arcs=0
+			polys=0
+			trace_len=-1018.1673 mm
+			copper_area={456.359635 mm^2}
+		}
+		ha:layer_1 {
+			name={Cu02_GND}
+			empty=no
+			flags=104
+			grp=2
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_2 {
+			name={Cu03_HS01}
+			empty=no
+			flags=104
+			grp=4
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_3 {
+			name={Cu04_GND}
+			empty=no
+			flags=104
+			grp=6
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_4 {
+			name={Cu05_HS02}
+			empty=no
+			flags=104
+			grp=8
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_5 {
+			name={Cu06_GND}
+			empty=no
+			flags=104
+			grp=10
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_6 {
+			name={Cu07_HS03}
+			empty=no
+			flags=104
+			grp=12
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_7 {
+			name={Cu08_GND}
+			empty=no
+			flags=104
+			grp=14
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_8 {
+			name={Cu09_HS04}
+			empty=no
+			flags=104
+			grp=16
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_9 {
+			name={Cu10_GND}
+			empty=no
+			flags=104
+			grp=18
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_10 {
+			name={Cu11_PWR_RESERVED}
+			empty=no
+			flags=104
+			grp=20
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_11 {
+			name={Cu12_PWR_RESERVED}
+			empty=no
+			flags=104
+			grp=22
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_12 {
+			name={Cu13_GND}
+			empty=no
+			flags=104
+			grp=24
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_13 {
+			name={Cu14_HS05}
+			empty=no
+			flags=104
+			grp=26
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_14 {
+			name={Cu15_GND}
+			empty=no
+			flags=104
+			grp=28
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_15 {
+			name={Cu16_HS06}
+			empty=no
+			flags=104
+			grp=30
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_16 {
+			name={Cu17_GND}
+			empty=no
+			flags=104
+			grp=32
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_17 {
+			name={Cu18_HS07}
+			empty=no
+			flags=104
+			grp=34
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_18 {
+			name={Cu19_GND}
+			empty=no
+			flags=104
+			grp=36
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_19 {
+			name={Cu20_HS08}
+			empty=no
+			flags=104
+			grp=38
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_20 {
+			name={Cu21_GND}
+			empty=no
+			flags=104
+			grp=40
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_21 {
+			name={Cu22_PWR_RESERVED}
+			empty=no
+			flags=104
+			grp=42
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_22 {
+			name={Cu23_PWR_RESERVED}
+			empty=no
+			flags=104
+			grp=44
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_23 {
+			name={Cu24_GND}
+			empty=no
+			flags=104
+			grp=46
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_24 {
+			name={Cu25_HS09}
+			empty=no
+			flags=104
+			grp=48
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_25 {
+			name={Cu26_GND}
+			empty=no
+			flags=104
+			grp=50
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_26 {
+			name={Cu27_HS10}
+			empty=no
+			flags=104
+			grp=52
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_27 {
+			name={Cu28_GND}
+			empty=no
+			flags=104
+			grp=54
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_28 {
+			name={Cu29_HS11}
+			empty=no
+			flags=104
+			grp=56
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_29 {
+			name={Cu30_GND}
+			empty=no
+			flags=104
+			grp=58
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_30 {
+			name={Cu31_HS12}
+			empty=no
+			flags=104
+			grp=60
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_31 {
+			name={Cu32_GND}
+			empty=no
+			flags=104
+			grp=62
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_32 {
+			name={Cu33_PWR_RESERVED}
+			empty=no
+			flags=104
+			grp=64
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_33 {
+			name={Cu34_PWR_RESERVED}
+			empty=no
+			flags=104
+			grp=66
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_34 {
+			name={Cu35_GND}
+			empty=no
+			flags=104
+			grp=68
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_35 {
+			name={Cu36_HS13}
+			empty=no
+			flags=104
+			grp=70
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_36 {
+			name={Cu37_GND}
+			empty=no
+			flags=104
+			grp=72
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_37 {
+			name={Cu38_HS14}
+			empty=no
+			flags=104
+			grp=74
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_38 {
+			name={Cu39_GND}
+			empty=no
+			flags=104
+			grp=76
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_39 {
+			name={Cu40_HS15}
+			empty=no
+			flags=104
+			grp=78
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_40 {
+			name={Cu41_GND}
+			empty=no
+			flags=104
+			grp=80
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_41 {
+			name={Cu42_HS16}
+			empty=no
+			flags=104
+			grp=82
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layer_42 {
+			name={Cu43_GND}
+			empty=no
+			flags=104
+			grp=84
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layer_43 {
+			name={Cu44_RESERVED}
+			empty=no
+			flags=102
+			grp=86
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layer_44 {
+			name={Outline}
+			empty=no
+			flags=8000
+			grp=87
+		}
+		ha:layer_45 {
+			name={placements}
+			empty=no
+			flags=1000001
+			grp=88
+		}
+		ha:layer_46 {
+			name={keepouts}
+			empty=no
+			flags=1000001
+			grp=89
+		}
+	}
+	li:physical_layers {
+		ha:layergroup_0 {
+			lines=4096
+			arcs=0
+			polys=0
+			trace_len=-1018.1673 mm
+			copper_area={456.359635 mm^2}
+		}
+		ha:layergroup_2 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_4 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_6 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_8 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_10 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_12 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_14 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_16 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_18 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_20 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layergroup_22 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layergroup_24 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_26 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_28 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_30 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_32 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_34 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_36 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_38 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_40 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_42 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layergroup_44 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layergroup_46 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_48 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_50 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_52 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_54 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_56 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_58 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_60 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_62 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_64 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layergroup_66 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+		ha:layergroup_68 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_70 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_72 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_74 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_76 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_78 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_80 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_82 {
+			lines=384
+			arcs=0
+			polys=0
+			trace_len=784.5146 mm
+			copper_area={520.011901 mm^2}
+		}
+		ha:layergroup_84 {
+			lines=0
+			arcs=0
+			polys=1
+			trace_len=0.0000
+			copper_area={97099.030630 mm^2}
+		}
+		ha:layergroup_86 {
+			lines=0
+			arcs=0
+			polys=0
+			trace_len=0.0000
+			copper_area={0.000000 mm^2}
+		}
+	}
+	li:netlist {
+		ha:input {
+			nets=2048
+			terminals=4096
+			max_term_per_net=2
+		}
+		ha:edited {
+			nets=2048
+			terminals=4096
+			max_term_per_net=2
+		}
+	}
+	ha:board {
+		id={}
+		license={(null)}
+		format={lihata board v8}
+		width=265.1003 mm
+		height=370.1003 mm
+		gross_area={98113.7063 mm^2}
+		holes_plated=8192
+		holes_unplated=12
+		physical_copper_layers=44
+		ha:subcircuits {
+			total=20
+			top_side=20
+			bottom_side=0
+			smd=20
+			pads=0
+			pins=0
+			terms=4096
+			slots=0
+		}
+	}
+}

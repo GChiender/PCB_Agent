@@ -1,0 +1,32 @@
+{
+  "copper": 44,
+  "lines": 10240,
+  "copper_terminals": 4096,
+  "holes": 8204,
+  "nets": 2048,
+  "profile_centerline_mm": [
+    265,
+    370
+  ],
+  "reference_polygons": 20,
+  "revision": "S44-R2",
+  "board_sha256": "6088358b2383b82f904680446f39567554a06a76e75d7a42f590af8695698ee1",
+  "rules_mm": {
+    "bloat": 0.15,
+    "min_wid": 0.1,
+    "min_ring": 0.15,
+    "min_drill": 0.4,
+    "shrink": 0.05
+  },
+  "eda": "pcb-rnd 3.0.3 + PCB_MAX_LAYER=96",
+  "drc": "clear under practice rules only",
+  "release": "BLOCKED",
+  "evidence": {
+    "roundtrip.lht": "c1e00ee11cc01baa46220b5734c294713eb15aa676a0909b6eda222b531b266c",
+    "editor.stat": "893debc78a8b76dcb5cabe82392c7416f35180508c9b8cb760f077bcfc027da9",
+    "stackup.tdx": "8fb289d0c9df6666d6af5d9f9c6b43f9e3c4326d63d1be823d353d48f79bb337",
+    "nets.tdx": "01aaf69bccc372d9a8070d1d28b85fe61167f2fafd4e64205f6dd145854df990",
+    "post.lht": "c52f6b64115f63909974c2041e6eff13d640776ccfa86ee349e7e7b4109155b8",
+    "verify.log": "bc3a0157d49bd6915b082fee3f474669a112f343076e7b4c44abbd92c9bd790b"
+  }
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "case": "baseline",
+    "center_pitch_mm": 0.25,
+    "antipad_mm": 1.0,
+    "rules": "exercise",
+    "log_sha256": "3f185eaeb70ac4f309d68ff0d752674538730472ea80db0e5b46f88cfa8b070d",
+    "violations": {
+      "shorted nets": 2048
+    },
+    "total": 2048
+  },
+  {
+    "case": "hole",
+    "center_pitch_mm": 0.25,
+    "antipad_mm": 1.1,
+    "rules": "exercise",
+    "log_sha256": "64166bd92818c23b4a3f32e9b21c8126823bb34f9d44ef33327d3d5f6e24f603",
+    "violations": {
+      "shorted nets": 2048
+    },
+    "total": 2048
+  },
+  {
+    "case": "pitch",
+    "center_pitch_mm": 0.35,
+    "antipad_mm": 1.0,
+    "rules": "exercise",
+    "log_sha256": "47469e370f4c0f354adc17fbe7b231769b571f912f58f985bf769da0b513ae48",
+    "violations": {},
+    "total": 0
+  },
+  {
+    "case": "pitch-hole",
+    "center_pitch_mm": 0.35,
+    "antipad_mm": 1.1,
+    "rules": "exercise",
+    "log_sha256": "8d7c9adacbab70127b917342e1465d510a4db615d5fc753fc74825c269783258",
+    "violations": {},
+    "total": 0
+  },
+  {
+    "case": "stock",
+    "center_pitch_mm": 0.25,
+    "antipad_mm": 1.0,
+    "rules": "defaults",
+    "log_sha256": "5ee237cf4188bc85e6a5ece992b3b03068ce3fd88ee501fe9382a725c99969a2",
+    "violations": {
+      "shorted nets": 2048,
+      "thin copper": 10240,
+      "padstack ring too thin": 8192
+    },
+    "total": 20480
+  }
+]
