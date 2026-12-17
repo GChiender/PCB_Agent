@@ -1,0 +1,157 @@
+USB5806 bench | passive and imposed behavioral scenarios only
+* No manufacturer macro-models. All times, slopes and test loads below are fixtures.
+* Open the host connection after 2 ms. Nominal C20, ignore internal host discharge.
+VSource feed 0 5
+Venable control 0 DC 1 PWL(0 1 2m 1 2.00001m 0)
+.model OPENING SW(Ron=0.1 Roff=1e12 Vt=0.5 Vh=0.1)
+SHost feed host_vbus control 0 OPENING
+R11 host_vbus host_sense 12k
+R12 host_sense 0 22k
+C20 host_vbus 0 100n
+Cin host_sense 0 4.5p
+* R13 and worst positive Ioff test current at VCC=0. Not the power transition.
+R13 vbus_det 0 10k
+Ioff 0 vbus_det 10u
+* Open drain release after 1 ms. A 50 pF lump, two 300 nA monitor leakages.
+Vio vdd33 0 3.3
+R10 vdd33 reset_n 12k
+Cfixture reset_n 0 50p
+Vrelease hold 0 DC 1 PWL(0 1 1m 1 1.00001m 0)
+SReset reset_n 0 hold 0 OPENING
+Ireset reset_n 0 0.6u
+* Divider corners with imposed signed leakage at the U10 input.
+V0 h0 0 4.5
+Rup0 h0 x0 11880.0
+Rlo0 x0 0 21780.0
+I0 x0 0 -5u
+V1 h1 0 4.5
+Rup1 h1 x1 11880.0
+Rlo1 x1 0 21780.0
+I1 x1 0 5u
+V2 h2 0 4.5
+Rup2 h2 x2 11880.0
+Rlo2 x2 0 22220.0
+I2 x2 0 -5u
+V3 h3 0 4.5
+Rup3 h3 x3 11880.0
+Rlo3 x3 0 22220.0
+I3 x3 0 5u
+V4 h4 0 4.5
+Rup4 h4 x4 12120.0
+Rlo4 x4 0 21780.0
+I4 x4 0 -5u
+V5 h5 0 4.5
+Rup5 h5 x5 12120.0
+Rlo5 x5 0 21780.0
+I5 x5 0 5u
+V6 h6 0 4.5
+Rup6 h6 x6 12120.0
+Rlo6 x6 0 22220.0
+I6 x6 0 -5u
+V7 h7 0 4.5
+Rup7 h7 x7 12120.0
+Rlo7 x7 0 22220.0
+I7 x7 0 5u
+V8 h8 0 5.5
+Rup8 h8 x8 11880.0
+Rlo8 x8 0 21780.0
+I8 x8 0 -5u
+V9 h9 0 5.5
+Rup9 h9 x9 11880.0
+Rlo9 x9 0 21780.0
+I9 x9 0 5u
+V10 h10 0 5.5
+Rup10 h10 x10 11880.0
+Rlo10 x10 0 22220.0
+I10 x10 0 -5u
+V11 h11 0 5.5
+Rup11 h11 x11 11880.0
+Rlo11 x11 0 22220.0
+I11 x11 0 5u
+V12 h12 0 5.5
+Rup12 h12 x12 12120.0
+Rlo12 x12 0 21780.0
+I12 x12 0 -5u
+V13 h13 0 5.5
+Rup13 h13 x13 12120.0
+Rlo13 x13 0 21780.0
+I13 x13 0 5u
+V14 h14 0 5.5
+Rup14 h14 x14 12120.0
+Rlo14 x14 0 22220.0
+I14 x14 0 -5u
+V15 h15 0 5.5
+Rup15 h15 x15 12120.0
+Rlo15 x15 0 22220.0
+I15 x15 0 5u
+* One port per case, imposed driver rise. I=min(max((Vcommand-Vout)/0.135,0),1.2).
+* A 5.667 ohm load at startup is an artificial stress, not a USB power entitlement.
+Vcmd0 cmd0 0 DC 0 PWL(0 0 0.1m 0 0.750m 5.1)
+Bpass0 0 tap0 I=min(max((V(cmd0)-V(out0))/0.135,0),1.2)
+Vmet0 tap0 out0 0
+Cload0 out0 0 120u
+Rtest0 out0 0 100MEG
+Vcmd1 cmd1 0 DC 0 PWL(0 0 0.1m 0 0.750m 5.1)
+Bpass1 0 tap1 I=min(max((V(cmd1)-V(out1))/0.135,0),1.2)
+Vmet1 tap1 out1 0
+Cload1 out1 0 120u
+Rtest1 out1 0 5.666667
+Vcmd2 cmd2 0 DC 0 PWL(0 0 0.1m 0 1.100m 5.1)
+Bpass2 0 tap2 I=min(max((V(cmd2)-V(out2))/0.135,0),1.2)
+Vmet2 tap2 out2 0
+Cload2 out2 0 120u
+Rtest2 out2 0 100MEG
+Vcmd3 cmd3 0 DC 0 PWL(0 0 0.1m 0 1.100m 5.1)
+Bpass3 0 tap3 I=min(max((V(cmd3)-V(out3))/0.135,0),1.2)
+Vmet3 tap3 out3 0
+Cload3 out3 0 120u
+Rtest3 out3 0 5.666667
+Vcmd4 cmd4 0 DC 0 PWL(0 0 0.1m 0 1.700m 5.1)
+Bpass4 0 tap4 I=min(max((V(cmd4)-V(out4))/0.135,0),1.2)
+Vmet4 tap4 out4 0
+Cload4 out4 0 120u
+Rtest4 out4 0 100MEG
+Vcmd5 cmd5 0 DC 0 PWL(0 0 0.1m 0 1.700m 5.1)
+Bpass5 0 tap5 I=min(max((V(cmd5)-V(out5))/0.135,0),1.2)
+Vmet5 tap5 out5 0
+Cload5 out5 0 120u
+Rtest5 out5 0 5.666667
+Vcmd6 cmd6 0 DC 0 PWL(0 0 0.1m 0 0.750m 5.1)
+Bpass6 0 tap6 I=min(max((V(cmd6)-V(out6))/0.135,0),1.2)
+Vmet6 tap6 out6 0
+Cload6 out6 0 150u
+Rtest6 out6 0 100MEG
+Vcmd7 cmd7 0 DC 0 PWL(0 0 0.1m 0 0.750m 5.1)
+Bpass7 0 tap7 I=min(max((V(cmd7)-V(out7))/0.135,0),1.2)
+Vmet7 tap7 out7 0
+Cload7 out7 0 150u
+Rtest7 out7 0 5.666667
+Vcmd8 cmd8 0 DC 0 PWL(0 0 0.1m 0 1.100m 5.1)
+Bpass8 0 tap8 I=min(max((V(cmd8)-V(out8))/0.135,0),1.2)
+Vmet8 tap8 out8 0
+Cload8 out8 0 150u
+Rtest8 out8 0 100MEG
+Vcmd9 cmd9 0 DC 0 PWL(0 0 0.1m 0 1.100m 5.1)
+Bpass9 0 tap9 I=min(max((V(cmd9)-V(out9))/0.135,0),1.2)
+Vmet9 tap9 out9 0
+Cload9 out9 0 150u
+Rtest9 out9 0 5.666667
+Vcmd10 cmd10 0 DC 0 PWL(0 0 0.1m 0 1.700m 5.1)
+Bpass10 0 tap10 I=min(max((V(cmd10)-V(out10))/0.135,0),1.2)
+Vmet10 tap10 out10 0
+Cload10 out10 0 150u
+Rtest10 out10 0 100MEG
+Vcmd11 cmd11 0 DC 0 PWL(0 0 0.1m 0 1.700m 5.1)
+Bpass11 0 tap11 I=min(max((V(cmd11)-V(out11))/0.135,0),1.2)
+Vmet11 tap11 out11 0
+Cload11 out11 0 150u
+Rtest11 out11 0 5.666667
+.options reltol=1e-6 abstol=1e-11 method=gear
+.control
+set wr_singlescale
+set numdgt=10
+tran 2u 10m 0 2u
+wrdata transient.dat v(host_vbus) v(host_sense) v(vbus_det) v(reset_n) v(x0) v(x1) v(x2) v(x3) v(x4) v(x5) v(x6) v(x7) v(x8) v(x9) v(x10) v(x11) v(x12) v(x13) v(x14) v(x15) v(out0) i(Vmet0) v(out1) i(Vmet1) v(out2) i(Vmet2) v(out3) i(Vmet3) v(out4) i(Vmet4) v(out5) i(Vmet5) v(out6) i(Vmet6) v(out7) i(Vmet7) v(out8) i(Vmet8) v(out9) i(Vmet9) v(out10) i(Vmet10) v(out11) i(Vmet11)
+quit
+.endc
+.end

@@ -8,6 +8,16 @@
 
 解压示例后用浏览器打开 `output/press/index.html`，点选 `SW_OUT` 检查按键与 R2 的连接。预览可以离线使用。用 KiCad 打开同一目录的 `press.kicad_pro` 可编辑原理图和双层板。
 
+## USB5806 六层集线器设计练习
+
+[下载离线审图与 EDA 包](https://github.com/GChiender/PCB_Agent/raw/refs/heads/main/usb5806/USB5806-EDA.zip) · [只取 KiCad 工程](https://github.com/GChiender/PCB_Agent/raw/refs/heads/main/usb5806/output/USB5806-KiCad.zip) · [20 页研读手册](usb5806/USB5806-研读手册.pdf) · [50 条学习笔记](usb5806/USB5806设计与研读.md) · [工作流和验证](usb5806/README.md)
+
+本例采用 USB5806/KD、一个 Type-B 上行、六个 Type-A 下行和外部三路供电。解压后打开 `usb5806/index.html`，可以追踪 21 对差分线、检查六层铜面、定位 74 组间距并复算复位裕量。运行 `./pcb-hub check` 核对文件，`./pcb-hub find USB35` 定位证据。
+
+![USB5806 六层板的自建三维包络模型](usb5806/output/assembly.jpg)
+
+这是已读参考资料的固定拓扑练习。该工程的 KiCad 原生规则、未连接和图板差异均为零。实际板厚与插座配合、部分间距、供电、热和高速链路仍待复核。仅有 Linux 回放记录，未获生产签核。通用中文快捷绘图仍适用于下方的小型双层板。
+
 ## 快速开始
 
 Linux 需要 Python 3.10 以上、KiCad 9 和官方封装库。三维预览另需对应的 3D 模型，见[安装说明](tools/KICAD.md)。单独运行 `plan` 只需 Python。

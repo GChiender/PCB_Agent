@@ -1,0 +1,9 @@
+{
+  "seed": 5806,
+  "n": 2500,
+  "quad_segs": 512,
+  "geos": "3.13.1",
+  "shapely": "2.1.2",
+  "max_absolute_delta_mm": 6.715881077590247e-06,
+  "geometric_check_only": true
+}

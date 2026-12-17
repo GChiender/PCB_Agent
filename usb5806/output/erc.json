@@ -1,0 +1,19 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-17T03:56:03-0800",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/ae32a4cc-78c9-571f-8bd8-a455f5bff6de",
+            "violations": []
+        }
+    ],
+    "source": "USB5806_Lab.kicad_sch"
+}

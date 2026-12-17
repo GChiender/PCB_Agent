@@ -1,0 +1,2099 @@
+[
+  {
+    "id": "USB01",
+    "chapter": "USB5806 · 选型、版本与证据",
+    "title": "USB5806/KD 还能用于新项目吗",
+    "tags": "老料号 采购 NRND USB5806C 在产 替代",
+    "evidence": "2026 年 12 月 17 日查询时，Microchip 把 USB5806 列为不推荐用于新设计，USB5806C 仍在产。老手册 C 版列 USB5806/KD，E 版末尾订货码改带 C。文档版号与型号后缀含义不同。",
+    "action": "这块练习板保留指定的非 C 型。新产品另做选型评审，核对完整订货号、温度档、芯片步进和合规目标。不能直接把图纸的 U1 改名。",
+    "refs": [
+      {
+        "source": "usb-status",
+        "kind": "doc",
+        "label": "Microchip USB5806 状态页",
+        "short": "Microchip USB5806 状态页",
+        "url": "https://www.microchip.com/en-us/product/usb5806"
+      },
+      {
+        "source": "usb-statusc",
+        "kind": "doc",
+        "label": "Microchip USB5806C 状态页",
+        "short": "Microchip USB5806C 状态页",
+        "url": "https://www.microchip.com/en-us/product/usb5806c"
+      },
+      {
+        "source": "usb-ds",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236C · 第 57 页",
+        "short": "Microchip USB5806 · DS00002236C · 第 57 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00002236C.pdf#page=57"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 57 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 57 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=57"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 60 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 60 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=60"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB02",
+    "chapter": "USB5806 · 选型、版本与证据",
+    "title": "两版百脚表读数相同，能直接换芯片吗",
+    "tags": "USB5806C 兼容 pin to pin 21 22 24 GPIO10 GPIO72 GPIO16",
+    "evidence": "DS00002236E 与 DS00003173D 第 9 页的 100 个引脚符号和复位列一致。再回看旧版 DS00002236C，主功能与复位列相同，但 21、22、24 脚后来删去了三个 GPIO 别名。",
+    "action": "留存差异表。逐项重查启动复用、寄存器、合规和硅勘误，本设计不调用这些旧别名。封装裸露焊盘另查，表中没有物理 101 脚。",
+    "refs": [
+      {
+        "source": "usb-ds",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236C · 第 9 页",
+        "short": "Microchip USB5806 · DS00002236C · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00002236C.pdf#page=9"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=9"
+      },
+      {
+        "source": "usb-dsc",
+        "kind": "doc",
+        "label": "Microchip USB5806C · DS00003173D · 第 9 页",
+        "short": "Microchip USB5806C · DS00003173D · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB5806C-Data-Sheet-DS00003173.pdf#page=9"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 57 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 57 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=57"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 旧版别名差分",
+        "short": "旧版别名差分",
+        "url": "data/variants.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB03",
+    "chapter": "USB5806 · 选型、版本与证据",
+    "title": "A0 复位和挂起功耗为什么比手册高",
+    "tags": "USB58xx 勘误 顶标 C0 待机 无 VBUS 休眠",
+    "evidence": "DS80000720B 表 3 给 A0 的复位、无 VBUS、挂起典型值分别为 82、80.8、82 mW，文中注明修正于 C0。E 版常规表对应为 16、23、23 mW。",
+    "action": "先拍顶标并记录步进、温度及总线状态。适用时用勘误对应行代替常规值，别把整项功耗相加。",
+    "refs": [
+      {
+        "source": "usb-err",
+        "kind": "doc",
+        "label": "USB58xx / USB59xx 勘误 · DS80000720B · 第 1 页",
+        "short": "USB58xx / USB59xx 勘误 · DS80000720B · 第 1 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB58xx-USB59xx-Errata-DS80000720B.pdf#page=1"
+      },
+      {
+        "source": "usb-err",
+        "kind": "doc",
+        "label": "USB58xx / USB59xx 勘误 · DS80000720B · 第 2 页",
+        "short": "USB58xx / USB59xx 勘误 · DS80000720B · 第 2 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB58xx-USB59xx-Errata-DS80000720B.pdf#page=2"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 47 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 47 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=47"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB04",
+    "chapter": "USB5806 · 选型、版本与证据",
+    "title": "如何判断第二口反插枚举失败勘误是否适用",
+    "tags": "USB5826C USB5926C USB5806C Port 2 Type-C 翻转 ECN",
+    "evidence": "DS80001003A 的家族封面覆盖多型号，具体故障表指向 USB5826C 与 USB5926C。USB5806 的合规更新也限定硅版本 C 或更新。",
+    "action": "查受影响型号表、顶标和故障触发条件。此板是 A/B 口，不把 Type-C 翻转问题当作 P2 失联的诊断结论。",
+    "refs": [
+      {
+        "source": "usb-errc",
+        "kind": "doc",
+        "label": "USB58xxC / USB59xxC 勘误 · DS80001003A · 第 1 页",
+        "short": "USB58xxC / USB59xxC 勘误 · DS80001003A · 第 1 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/Errata/800001003A.pdf#page=1"
+      },
+      {
+        "source": "usb-errc",
+        "kind": "doc",
+        "label": "USB58xxC / USB59xxC 勘误 · DS80001003A · 第 2 页",
+        "short": "USB58xxC / USB59xxC 勘误 · DS80001003A · 第 2 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/Errata/800001003A.pdf#page=2"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 44 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 44 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=44"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB05",
+    "chapter": "USB5806 · 选型、版本与证据",
+    "title": "评估板资料里为何出现第七个下行口",
+    "tags": "EVB-USB5806 EVB-USB5807 J18 共版 BOM 参考设计",
+    "evidence": "EVB-USB5807/6 共用指南和物料表。端口 7 的供电和状态指示专属七口型号。USB5806 的 79 至 82、84、85 脚标 NC，中间的 83 脚给核心供电。",
+    "action": "先以六口芯片引脚表定功能，再按评估板版本筛选可复用电路。外部六口加上行一口，不能把第七组下行信号抄进来。",
+    "refs": [
+      {
+        "source": "usb-board",
+        "kind": "doc",
+        "label": "Microchip EVB-USB5806",
+        "short": "Microchip EVB-USB5806",
+        "url": "https://www.microchip.com/en-us/development-tool/EVB-USB5806"
+      },
+      {
+        "source": "usb-guide",
+        "kind": "doc",
+        "label": "EVB-USB5807/6 用户指南 · DS50002543A · 第 16 页",
+        "short": "EVB-USB5807/6 用户指南 · DS50002543A · 第 16 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/50002543A.pdf#page=16"
+      },
+      {
+        "source": "usb-guide",
+        "kind": "doc",
+        "label": "EVB-USB5807/6 用户指南 · DS50002543A · 第 17 页",
+        "short": "EVB-USB5807/6 用户指南 · DS50002543A · 第 17 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/50002543A.pdf#page=17"
+      },
+      {
+        "source": "usb-guide",
+        "kind": "doc",
+        "label": "EVB-USB5807/6 用户指南 · DS50002543A · 第 28 页",
+        "short": "EVB-USB5807/6 用户指南 · DS50002543A · 第 28 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/50002543A.pdf#page=28"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=9"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB06",
+    "chapter": "USB5806 · 选型、版本与证据",
+    "title": "为什么不能把开发板的 124 Ω 原样移到限流脚",
+    "tags": "MIC2039 MIC2009 A1 TPS2553 ILIM 20k 版本差异",
+    "evidence": "较早的 EVB 端口开关标 MIC2039，A1 修订记录改用 MIC2009，配套电阻改成 124 Ω。本例换用 TPS2553DBVR，限流设定表也随之变化。",
+    "action": "先认准 U2 至 U7 的具体子型号及封装，再查 ILIM 对地电阻曲线。练习采用 20 kΩ、1%，保留错填 124 Ω 的拒绝用例。",
+    "refs": [
+      {
+        "source": "usb-evb",
+        "kind": "doc",
+        "label": "Microchip EVB-USB5806 原理图 · 2016 · 第 3 页",
+        "short": "Microchip EVB-USB5806 原理图 · 2016 · 第 3 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5806-sch.PDF#page=3"
+      },
+      {
+        "source": "usb-evba",
+        "kind": "doc",
+        "label": "Microchip EVB-USB5806 A1 原理图 · 2018 · 第 1 页",
+        "short": "Microchip EVB-USB5806 A1 原理图 · 2018 · 第 1 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5806_A1-sch.pdf#page=1"
+      },
+      {
+        "source": "usb-evba",
+        "kind": "doc",
+        "label": "Microchip EVB-USB5806 A1 原理图 · 2018 · 第 3 页",
+        "short": "Microchip EVB-USB5806 A1 原理图 · 2018 · 第 3 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5806_A1-sch.pdf#page=3"
+      },
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 7 页",
+        "short": "TI TPS2553 · SLVS841G · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=7"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 反例",
+        "short": "反例",
+        "url": "output/negative.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB07",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "79 至 85 脚能全部标 NC 吗",
+    "tags": "悬空 no connect 83 脚 VDD12 VDD33 pin83 旁路 去耦 19颗 低电感",
+    "evidence": "83 脚必须接 1.2 V。芯片有 11 个 VDD12 和 8 个 VDD33 供电脚。本例每脚分配一个背面 100 nF，脚中心经同名电源过孔到对应电容的最短投影折线最大 2.0541 mm。",
+    "action": "按编号对照脚表，检查两端回流、过孔、平面和总回路电感。该平面距离只适合初筛，不能当成实测电源阻抗。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=9"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 2 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 2 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=2"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB08",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "RBIAS 和 TESTEN 如何收尾",
+    "tags": "1 脚 基准 偏置 12k 独立地 23 脚 工厂测试",
+    "evidence": "RBIAS 通过 12.0 kΩ、1% 电阻设定收发器偏置，需要短而低阻的专用接地路径。TESTEN 是测试输入。",
+    "action": "核查 U1.1 到 R1 的局部路径和返回地过孔，U1.23 直接接地。即使阻值相同，也别与复位上拉或主机分压共用电阻。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 16 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 16 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=16"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 14 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 14 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=14"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB09",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "不用 SPI，为什么还要拉高四个 C_ATTACH",
+    "tags": "SPI_CLK SPI_DO 传统 A B 座 PHY 76 73 66 65 悬空",
+    "evidence": "传统接口应保持相关 SuperSpeed PHY 开启。主手册表 3-5 和 3-6 明确无外部 ROM 时要处理复用功能，尤其要区分 SPI 端口示意与实际模式。",
+    "action": "将 76、73、66、65 脚按 C_ATTACH0 至 3 分别经 10 kΩ 拉到 3.3 V。67、68 另查配置编码。不可把四只 SPI 脚全悬空。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 14 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 14 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=14"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=9"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 17 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 17 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=17"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB10",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "三只 200 kΩ 下拉各自选择什么",
+    "tags": "CFG_STRAP CFG_BC_EN CFG_NON_REM CONFIG1 禁止充电 可拔插 20 67 68",
+    "evidence": "20 脚下拉到 CONFIG1，速度指示及 I²C 主机桥模式。67 脚禁用电池充电。68 脚将外部口设为可拔插。电阻档位参与编码，10 kΩ 下拉的语义会变。",
+    "action": "查 R2、R3、R4 的实值和方向，确认 21 脚 FLEX_CMD 低，保持正常主机角色。另看内部 HFC 的不可移除属性。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 19 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 19 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=19"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 21 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 21 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=21"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 13 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 13 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=13"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=148"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB11",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "供电正常却卡在 SOC_CFG 怎么排查",
+    "tags": "CONFIG2 SMBus 主控 上拉 SMBDATA SMBCLK Attach OTP SPI ROM 不枚举",
+    "evidence": "主手册的 CFG_RD 流程在 CONFIG2 下检查两根总线的上拉。进入 SOC_CFG 后可无限等待主控完成配置。SPI 镜像、内部 OTP 和运行期修改有不同的优先关系。",
+    "action": "核实配置电阻、74 和 75 脚外设、镜像来源和主控日志。练习用 CONFIG1，无总线设备、无外部镜像或自定义 OTP。不要为排障烧写 OTP。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 23 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 23 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=23"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 24 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 24 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=24"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 2 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 2 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=2"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 离线故障场景",
+        "short": "离线故障场景",
+        "url": "output/bench.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB12",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "1.2 V 和 3.3 V 谁先上电",
+    "tags": "VDD12 VDD33 电源排序 上升时间 400us 100ms RESET_N VBUS_DET",
+    "evidence": "核心电源应先于或同时跟随 3.3 V，上电信号不得抢先。一般按 10% 至 90% 不超过 400 µs 检查。3.3 V 的 100 ms 特例要求主动拉低复位至全部电源合格后至少 1 µs。",
+    "action": "本板两路均按 400 µs 筛选，外部台架负责排序。不要把监控器的复位延迟当成电源排序器。在芯片附近同时测轨压、复位和检测信号。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 45 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 45 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=45"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 46 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 46 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=46"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 48 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 48 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=48"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 首板记录表",
+        "short": "首板记录表",
+        "url": "output/bench-template.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB13",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "双路复位监控器什么时候释放 RESET_N",
+    "tags": "参考时钟稳定 释放时序 TPS3808G12 TPS3808G33 CT MR RESET_N 开漏 复位延时 1毫秒",
+    "evidence": "G12 与 G33 标称下降阈值为 1.12 V 与 3.07 V。两颗均由 3.3 V 供电，MR_N 接高，CT 悬空时延迟 12 至 28 ms。两个开漏输出共用 R10 的 12 kΩ 上拉。",
+    "action": "外加低复位脉宽至少 5 µs。时钟还没稳定就拉高复位可能导致启动失败。先确认 25 MHz 稳定，释放后配置至少保持 1 ms。验证低压启动、监控器供电未建立和棕断时的复位波形。",
+    "refs": [
+      {
+        "source": "usb-reset",
+        "kind": "doc",
+        "label": "TI TPS3808 电源监控器 · 第 3 页",
+        "short": "TI TPS3808 电源监控器 · 第 3 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf#page=3"
+      },
+      {
+        "source": "usb-reset",
+        "kind": "doc",
+        "label": "TI TPS3808 电源监控器 · 第 4 页",
+        "short": "TI TPS3808 电源监控器 · 第 4 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf#page=4"
+      },
+      {
+        "source": "usb-reset",
+        "kind": "doc",
+        "label": "TI TPS3808 电源监控器 · 第 6 页",
+        "short": "TI TPS3808 电源监控器 · 第 6 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf#page=6"
+      },
+      {
+        "source": "usb-reset",
+        "kind": "doc",
+        "label": "TI TPS3808 电源监控器 · 第 7 页",
+        "short": "TI TPS3808 电源监控器 · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf#page=7"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 49 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 49 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=49"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB14",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "1.2 V 电源误差多大时复位监控器可能无法释放",
+    "tags": "阈值 电源精度 容差 1.2V 迟滞 负载端 裕量 3% 1% 远端采样",
+    "evidence": "把 TPS3808G12 的阈值上偏和迟滞上界相乘，再计入本例平面压降。J9 端 1.20 V 允许负偏 3% 时释放裕量约负 5.7 mV，负偏 1% 时约正 18.3 mV。",
+    "action": "要求的是板端稳态精度，外部电源面板读数不能代替它。考虑线损、温漂和瞬态后重新测门限。3.3 V 还要满足振荡器供电下限。",
+    "refs": [
+      {
+        "source": "usb-reset",
+        "kind": "doc",
+        "label": "TI TPS3808 电源监控器 · 第 6 页",
+        "short": "TI TPS3808 电源监控器 · 第 6 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf#page=6"
+      },
+      {
+        "source": "usb-xo",
+        "kind": "doc",
+        "label": "Abracon ASE 振荡器规格与选项 · 第 1 页",
+        "short": "Abracon ASE 振荡器规格与选项 · 第 1 页",
+        "url": "https://abracon.com/Oscillators/ASEseries.pdf#page=1"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电源面近似",
+        "short": "电源面近似",
+        "url": "output/plane-dc.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB15",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "有源 25 MHz 参考与无源晶体如何区分",
+    "tags": "XTALI CLKIN XTALO ASE OE 振荡器 占空比 抖动 ppm",
+    "evidence": "手册 10.7 描述 ±50 ppm 单端时钟，10.7.2 又列 ±100 ppm 建议。本例取更严的 ±50 ppm，目标占空比 40% 至 60%，抖动小于 100 ps RMS。",
+    "action": "ASE 的 3 脚驱动 U1.3，U1.4 悬空，OE 拉高。复核具体频稳后缀、启动、幅度、老化、负载和抖动，不沿用无源晶体的负载电容接法。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 51 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 51 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=51"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 52 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 52 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=52"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 48 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 48 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=48"
+      },
+      {
+        "source": "usb-xo",
+        "kind": "doc",
+        "label": "Abracon ASE 振荡器规格与选项 · 第 1 页",
+        "short": "Abracon ASE 振荡器规格与选项 · 第 1 页",
+        "url": "https://abracon.com/Oscillators/ASEseries.pdf#page=1"
+      },
+      {
+        "source": "usb-xo",
+        "kind": "doc",
+        "label": "Abracon ASE 振荡器规格与选项 · 第 2 页",
+        "short": "Abracon ASE 振荡器规格与选项 · 第 2 页",
+        "url": "https://abracon.com/Oscillators/ASEseries.pdf#page=2"
+      },
+      {
+        "source": "usb-xo",
+        "kind": "doc",
+        "label": "Abracon ASE 振荡器规格与选项 · 第 3 页",
+        "short": "Abracon ASE 振荡器规格与选项 · 第 3 页",
+        "url": "https://abracon.com/Oscillators/ASEseries.pdf#page=3"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB16",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "上行 VBUS 能直接给 24 脚供电吗",
+    "tags": "VBUS_DET HOST_SENSE 分压 5.5V 50k 100k 主机先接 倒灌",
+    "evidence": "按上臂 50 kΩ、下臂 100 kΩ 计算，5.5 V 输入时为 3.667 V，超过普通输入 3.6 V 工作上限。C 版检查表另有 43 kΩ 与 49.9 kΩ 直分方案。",
+    "action": "J1.1 仅作检测。本例用 12 kΩ 与 22 kΩ 驱动 5.5 V 容许输入的 U10，再由 3.3 V 逻辑送 U1.24。R13 在输出侧。须实测主机先接、掉电和慢斜坡。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 11 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 11 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=11"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 45 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 45 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=45"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 9 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 9 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=9"
+      },
+      {
+        "source": "usb-trigger",
+        "kind": "doc",
+        "label": "TI SN74LVC1G17 · SCES351Y · 第 3 页",
+        "short": "TI SN74LVC1G17 · SCES351Y · 第 3 页",
+        "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf#page=3"
+      },
+      {
+        "source": "usb-trigger",
+        "kind": "doc",
+        "label": "TI SN74LVC1G17 · SCES351Y · 第 5 页",
+        "short": "TI SN74LVC1G17 · SCES351Y · 第 5 页",
+        "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf#page=5"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB17",
+    "chapter": "USB5806 · 上电、时钟与配置",
+    "title": "拔掉上行线后主机检测为何不会立刻归零",
+    "tags": "SN74LVC1G17 输入漏电 Ioff C20 RC 施密特 ngspice",
+    "evidence": "16 组分压极值约 2.852 至 3.623 V，位置在缓冲器输入。5 V 断开时，C20 为 100 nF，放电通路约 34 kΩ。模型约 4.39 ms 才降至 0.89 V。",
+    "action": "0.89 V 是供电 3 V 表格的一处参考阈值。实际 3.3 V 工作点、主机放电、线缆和未上电路径要另测。不要据此承诺重新枚举时延。",
+    "refs": [
+      {
+        "source": "usb-trigger",
+        "kind": "doc",
+        "label": "TI SN74LVC1G17 · SCES351Y · 第 6 页",
+        "short": "TI SN74LVC1G17 · SCES351Y · 第 6 页",
+        "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf#page=6"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · ngspice 情景",
+        "short": "ngspice 情景",
+        "url": "output/spice.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 仿真输入",
+        "short": "仿真输入",
+        "url": "output/supply.cir"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB18",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "PRT_CTL 为什么同时接开关使能和故障输出",
+    "tags": "TPS2553 FAULT_N EN 过流 内部上拉 开漏 一线双用",
+    "evidence": "逐口控制是默认模式。关口时 Hub 驱低，开口后停止强驱并启用内部上拉，低有效开漏故障能把同一根线拉低。TPS2553 的使能为高有效，TPS2552 极性不同。",
+    "action": "逐口核对 U1 的 70、62、58、57、52、51 脚，只到对应开关 3、4 脚。不要外挂上拉。复核泄漏、逻辑阈值、低电平和过流恢复。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 32 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 32 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=32"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 10 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 10 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=10"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 11 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 11 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=11"
+      },
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 4 页",
+        "short": "TI TPS2553 · SLVS841G · 第 4 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=4"
+      },
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 6 页",
+        "short": "TI TPS2553 · SLVS841G · 第 6 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=6"
+      },
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 7 页",
+        "short": "TI TPS2553 · SLVS841G · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=7"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB19",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "六个 USB3 接口共需多少电流，能用限流点计算吗",
+    "tags": "同时插入 设备 总负载 供电预算 TPS2553DBVR RILIM 1.2A 1.375A 900mA 500mA 过载",
+    "evidence": "20 kΩ 表格条件下开关限流约 1.20 至 1.375 A。未开充电功能时，USB2 与 USB3 正常配置后的高负载预算分别为 0.5 A 和 0.9 A。",
+    "action": "六路 0.9 A 是 5.4 A，在 5 V 下共 27 W。检查启动、枚举前限制、连接器降额、电源保护与电阻容差，不能按限流上限分配持续用电。",
+    "refs": [
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 7 页",
+        "short": "TI TPS2553 · SLVS841G · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=7"
+      },
+      {
+        "source": "usb-current",
+        "kind": "doc",
+        "label": "USB-IF 供电政策",
+        "short": "USB-IF 供电政策",
+        "url": "https://compliance.usb.org/index.asp?Format=Standard&UpdateFile=Policies"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 14 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 14 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=14"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB20",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "短时过流脉冲会不会被 Hub 捕获",
+    "tags": "PRT_CTL 去抖 30E1h 30EAh 30EBh 锁定窗口 双脉冲",
+    "evidence": "TPS2553 过流故障消抖有 3 至 11 ms 范围。Hub 另有默认开口 10 ms 屏蔽、单次低电平 5 ms 判定、两组低脉冲 20 ms 滚动窗口。",
+    "action": "用受控故障模拟器分别记录负载、FAULT_N、PRT_CTL 和主机状态。脚本只重放已经采到的低脉冲，不把各延迟简单相加，也不把定时寄存器随意清零。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 32 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 32 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=32"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 33 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 33 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=33"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 34 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 34 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=34"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 35 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 35 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=35"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 36 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 36 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=36"
+      },
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 7 页",
+        "short": "TI TPS2553 · SLVS841G · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=7"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 离线故障场景",
+        "short": "离线故障场景",
+        "url": "output/bench.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB21",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "标称 150 µF 能保证不超过 150 µF 吗",
+    "tags": "下行口 储能电容 容差 分档 上电浪涌 铝电解 EEEFK1A151AL",
+    "evidence": "C 版检查表示意每口 150 µF 上限。候选 150 µF、±20% 的标称区间可达 120 至 180 µF。实验设定的 120 至 150 µF 是筛选目标。",
+    "action": "先核对端口总电容、温度、ESR 和容差，再选料或分档。不能把筛选下限写成 USB 对每口的普遍要求。该物料未冻结。",
+    "refs": [
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 11 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 11 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=11"
+      },
+      {
+        "source": "usb-can",
+        "kind": "doc",
+        "label": "Panasonic EEEFK1A151AL 候选电容",
+        "short": "Panasonic EEEFK1A151AL 候选电容",
+        "url": "https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/aluminum-electrolytic-capacitors-surface-mount-type/series/133494/model/133739"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 物料表",
+        "short": "物料表",
+        "url": "output/bom.csv"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB22",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "同时带负载开口为什么会进入限流",
+    "tags": "ngspice C乘斜率 软启动 浪涌 压力情景 端口电流",
+    "evidence": "充 150 µF，1 ms 内升到 5.1 V，平均电容电流约 0.765 A。简化模型用两种容值、三档斜率和两档负载，12 组中有 6 组触及施加的 1.20 A 电流上限。",
+    "action": "对比同一斜率下的轻载和人工重载。厂商上升时间有规定的 CL 和 RL。这里没有芯片内部软启动和故障锁存模型，不能据此声称实物会掉电。",
+    "refs": [
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 6 页",
+        "short": "TI TPS2553 · SLVS841G · 第 6 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=6"
+      },
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 7 页",
+        "short": "TI TPS2553 · SLVS841G · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=7"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · ngspice 情景",
+        "short": "ngspice 情景",
+        "url": "output/spice.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 仿真输入",
+        "short": "仿真输入",
+        "url": "output/supply.cir"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB23",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "六口满负荷时最远端口还剩多少电压",
+    "tags": "板端压降 PORT5V 直流平面 5.10V 135mΩ 4.75V",
+    "evidence": "J8 焊盘处 5.10 V 负偏 1%，各路 0.9 A，按 DBV 高温导通电阻 135 mΩ，单开关压降 121.5 mV。叠加本例铜面与短线模型后最低约 4.907 V，出现在 P3。",
+    "action": "检查每个触点与地回流的电流分配，测导线、压接、过孔、插座接触、热漂和动态压降。它们未被平面模型完整覆盖。",
+    "refs": [
+      {
+        "source": "usb-switch",
+        "kind": "doc",
+        "label": "TI TPS2553 · SLVS841G · 第 6 页",
+        "short": "TI TPS2553 · SLVS841G · 第 6 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf#page=6"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电源面近似",
+        "short": "电源面近似",
+        "url": "output/plane-dc.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB24",
+    "chapter": "USB5806 · 端口供电与故障",
+    "title": "如何估算芯片发热和电源容量",
+    "tags": "VDD12 VDD33 6SS 6SS HS 2.15W 结温 2S2P 2S4P",
+    "evidence": "手册 25 ℃ 典型状态下，六路 SS 约 1.333 W，六路 SS 与 HS 并行约 1.545 W。最大功耗列 2.15 W。热阻 19 ℃/W 的条件是 2S2P 参考板。",
+    "action": "分开计算两路芯片电源、振荡器、开关损耗和对外负载。2.15 乘 19 仅是参考温升 40.85 ℃，不代表此六层板的结温。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 46 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 46 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=46"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 47 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 47 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=47"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气筛查",
+        "short": "电气筛查",
+        "url": "output/electrical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB25",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "Type-B 与 Type-A 的 TX、RX、D+ 怎么对针",
+    "tags": "J1 J2 J7 5 6 8 9 标准口 上行 下行 接线",
+    "evidence": "J1 的 5、6 是发射负正，8、9 是接收负正。下行 A 口 5、6 是接收负正，8、9 是发射负正。两类插座的 D− 在 2，D+ 在 3，4 和 7 回地。",
+    "action": "先固定图纸观察面再认针号，按 Hub 视角区分收发。核对来自 AN2316 表 277 的 42 根线和本板逐脚台账，注意接插件视图与焊接面镜像。",
+    "refs": [
+      {
+        "source": "usb-wurev",
+        "kind": "doc",
+        "label": "Würth 692221030100 · 002.002 版 · 第 2 页",
+        "short": "Würth 692221030100 · 002.002 版 · 第 2 页",
+        "url": "https://www.we-online.com/components/products/datasheet/692221030100.pdf#page=2"
+      },
+      {
+        "source": "usb-typea",
+        "kind": "doc",
+        "label": "Molex SD-48393-001 · B 版图纸副本 · 第 1 页",
+        "short": "Molex SD-48393-001 · B 版图纸副本 · 第 1 页",
+        "url": "https://asset.conrad.com/media10/add/160267/c1/-/en/002448942CD00/shema-spajanja-2448942-zenski-konektor-molex-mol-micro-solutions-483930003-300-molex-sadrzaj-300-st.pdf#page=1"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 152 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 152 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=152"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 153 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 153 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=153"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 端口表提取",
+        "short": "端口表提取",
+        "url": "data/portmap.csv"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB26",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "为什么 J1 的 TX_P 接到了 TX−",
+    "tags": "SuperSpeed 极性翻转 D+ D- 对调 PRT_SWAP 30FAh 自动极性纠正",
+    "evidence": "SS 支持各自差分对内的极性翻转。本例只在 J1 反转 TX 与 RX 各自的正负。USB2 在默认 PRT_SWAP 为 00h 时保持 DP 到 D+，DM 到 D−。",
+    "action": "不要交换整组 TX 和 RX。软件可配置的 D 线交换需有独立配置证据，本例未启用。按插座端子名而非走线在画面上的左右顺序核查。",
+    "refs": [
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 16 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 16 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=16"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 3 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 3 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=3"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 36 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 36 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=36"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB27",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "高速收发线在哪里放隔直电容",
+    "tags": "DC block AC coupling TX_IC 100nF RX 嵌入式 USB3",
+    "evidence": "本例 7 个接口各有一对从 Hub 发出的 SS 线，14 根 TX 各串一只 100 nF。RX 直通，远端发送电容由对端承担。嵌入式板内直连必须单独核对两端发送器。",
+    "action": "依次追踪芯片、C100 至 C113、TVS 和插座。不能把串联隔直建模为接地旁路。计算铜长时单列电容两焊盘间距。",
+    "refs": [
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 3 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 3 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=3"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 6 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 6 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=6"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 8 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 8 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=8"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB28",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "ESD 管怎么放才没有支线",
+    "tags": "TPD1E05U06DPYR DPY 低容 TVS 引脚 1 2 stub 回流",
+    "evidence": "TPD1E05U06 的 1 脚是 I/O，2 脚接地。标称线电容约 0.42 pF。每个插座 6 根数据线各穿过一只保护器的信号焊盘。本例插座到保护焊盘最大直线距离约 6.16 mm。",
+    "action": "沿实际铜线检查 TVS 是否在唯一通路上，同时量地脚到地过孔及接地回路。复核电容随频率和偏压变化，不能用典型值代替系统 ESD 测试。",
+    "refs": [
+      {
+        "source": "usb-tvs",
+        "kind": "doc",
+        "label": "TI TPD1E05U06 · SLVSBO7O · 第 3 页",
+        "short": "TI TPD1E05U06 · SLVSBO7O · 第 3 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf#page=3"
+      },
+      {
+        "source": "usb-tvs",
+        "kind": "doc",
+        "label": "TI TPD1E05U06 · SLVSBO7O · 第 7 页",
+        "short": "TI TPD1E05U06 · SLVSBO7O · 第 7 页",
+        "url": "https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf#page=7"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 7 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 7 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=7"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 孔槽与 ESD 尺寸",
+        "short": "孔槽与 ESD 尺寸",
+        "url": "output/screen.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB29",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "插座外壳和信号地为什么分开走",
+    "tags": "SHIELD GND_DRAIN EARTH 330Ω 100nF 电磁兼容",
+    "evidence": "接地针和排流针应低阻回地。本板每个外壳独立，经 330 Ω 并联 100 nF 到 GND。检查表也允许直接接地。",
+    "action": "审查外壳固定脚、机壳地、屏蔽电流与排流针。直连反例是违反当前设计约定，其他产品需按机箱和 EMC 方案决定。",
+    "refs": [
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 11 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 11 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=11"
+      },
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 12 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 12 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=12"
+      },
+      {
+        "source": "usb-wurev",
+        "kind": "doc",
+        "label": "Würth 692221030100 · 002.002 版 · 第 2 页",
+        "short": "Würth 692221030100 · 002.002 版 · 第 2 页",
+        "url": "https://www.we-online.com/components/products/datasheet/692221030100.pdf#page=2"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 原理图",
+        "short": "原理图",
+        "url": "output/USB5806_Lab.pdf"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 反例",
+        "short": "反例",
+        "url": "output/negative.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB30",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "六层板每一层做什么",
+    "tags": "2S4P 1.20mm 层叠 F.Cu In1 In2 In3 In4 B.Cu 供电岛",
+    "evidence": "USB5806 的热章节要求多层 2S4P。此例 L1、L6 放信号，L2 与 L5 做地，L3 为 1.2 V，L4 分成 3.3 V 与端口 5 V。填铜后回读到五个区域。",
+    "action": "核实板厂实际压合厚度、介质参数和铜厚。不能仅按评估板层数或层名字样判断回流，必须检查相邻已填充铜面。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 46 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 46 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=46"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 可编辑 PCB",
+        "short": "可编辑 PCB",
+        "url": "output/USB5806_Lab.kicad_pcb"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 孔槽与 ESD 尺寸",
+        "short": "孔槽与 ESD 尺寸",
+        "url": "output/screen.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB31",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "90 Ω 的线宽线距是怎么算的",
+    "tags": "差分阻抗 奇模 2D 场求解 0.16 0.24 0.10 阻焊",
+    "evidence": "本例外层线宽 0.16、边距 0.24、参考面距离 0.10、铜厚 0.035 mm。准静态二维奇模求解在细网格约 90.25 Ω，去掉模型阻焊后同档比较网格约 97.39 Ω。",
+    "action": "交付给板厂时写明目标并提交实叠层复算。平行且边距在 0.240 ±0.002 mm 的铜长仅占各对的 68.44% 至 92.84%。还缺过渡、蚀刻、粗糙度与损耗。",
+    "refs": [
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 16 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 16 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=16"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 差分截面计算",
+        "short": "差分截面计算",
+        "url": "output/field.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 可编辑 PCB",
+        "short": "可编辑 PCB",
+        "url": "output/USB5806_Lab.kicad_pcb"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 标称线距覆盖比例",
+        "short": "标称线距覆盖比例",
+        "url": "output/pair-coverage.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB32",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "差分对要让 TX 和 RX 一样长吗",
+    "tags": "等长 0.05mm 1.25mm 正负 铜长 21对 45度",
+    "evidence": "AN26.2 要求同一对内 SS 两线差不超过 0.05 mm，HS 不超过 1.25 mm。TX 整对无需和 RX 整对等长。试绘 21 对的铜线中心线长度差均小于 0.001 mm。",
+    "action": "分别记录平面铜长、换层孔、隔直电容和封装内部延时。在出现不等长的地方附近补偿，不能把 CAD 几何等长换算成信号已达标。",
+    "refs": [
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=17"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 差分几何",
+        "short": "差分几何",
+        "url": "pairs.py"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB33",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "为什么不让 SuperSpeed 换层",
+    "tags": "SS 换层过孔 支桩 USB2 返回地孔 等长 走线长度",
+    "evidence": "14 对 SS 全走顶层。7 对 D 每根线各换层一次，旁边最近地过孔中心距最大约 1.47 mm。USB2 通过物理换序保持电气极性。",
+    "action": "能在单层完成的 SS 优先留在单层。需要换层时核查参考面连续性、对称性、回流过孔与残桩。板内路径短不能免除互连损耗评估。",
+    "refs": [
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=17"
+      },
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 18 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 18 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=18"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 可编辑 PCB",
+        "short": "可编辑 PCB",
+        "url": "output/USB5806_Lab.kicad_pcb"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB34",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "只看走线中心线会漏掉哪些跨缝问题",
+    "tags": "反焊盘 参考面 缺口 P3_D U1.27 投影 铜带",
+    "evidence": "早期 P3 的 D 线靠近 27 脚电源孔反焊盘。最终按全线宽投影到相邻实铺地，扣除该导体自身接口和换层孔局部区域，剩余未覆盖面积为零。",
+    "action": "重新填铜后再测，保留排除半径和缺口反例。此检查不计算回流电流密度、参考面阻抗或焊盘寄生。",
+    "refs": [
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=17"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 独立审图逻辑",
+        "short": "独立审图逻辑",
+        "url": "audit.py"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 反例",
+        "short": "反例",
+        "url": "output/negative.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB35",
+    "chapter": "USB5806 · 差分、保护和回流",
+    "title": "DRC 为零为何仍标记了 74 组间距",
+    "tags": "AN26.2 3X 5X 串扰 出线 扇出 0.12mm 粗筛",
+    "evidence": "按线宽和介质高度较大者初筛，HS 取 0.48 mm、SS 取 0.80 mm。按有方向的线对与邻线组合记录最小值，含 GND，顶层 70 条、底层 4 条。",
+    "action": "逐项核对 U1 附近最小 0.12 mm 处。六个下行口 TX 对 D 线的平行投影各达 3.88 mm，两根导体相加。芯片中心 18.8 mm 方区外只有地线命中，方区内仍需逐项复查。",
+    "refs": [
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 16 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 16 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=16"
+      },
+      {
+        "source": "usb-layout",
+        "kind": "doc",
+        "label": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "short": "Microchip AN26.2 · DS00001876D · 第 17 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf#page=17"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 独立审图逻辑",
+        "short": "独立审图逻辑",
+        "url": "audit.py"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 相邻走线的平行长度",
+        "short": "相邻走线的平行长度",
+        "url": "output/spacing-review.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB36",
+    "chapter": "USB5806 · 孔槽、线束和装配",
+    "title": "100 脚 VQFN 的第 101 号焊盘从哪来",
+    "tags": "KD 封装 EP VSS 散热过孔 回流焊 钢网 开窗",
+    "evidence": "原厂 KD 推荐图的中心焊盘为 8.10 mm 方形，外围脚距 0.40 mm，焊盘 0.20 × 1.05 mm。库内 101 表示接地裸露焊盘。",
+    "action": "中心放 6 × 6 个直径 0.33 mm、间距 1.20 mm 的热孔。此次假设填孔盖铜，36 个 1 mm 方形钢网窗约占 54.87%。要求工厂审核吸锡和空洞风险。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 55 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 55 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=55"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 56 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 56 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=56"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 孔槽与 ESD 尺寸",
+        "short": "孔槽与 ESD 尺寸",
+        "url": "output/screen.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB37",
+    "chapter": "USB5806 · 孔槽、线束和装配",
+    "title": "USB5806 板的 358 个孔槽特征怎么分类",
+    "tags": "253 过孔 PTH NPTH 铣槽 M3 3.2 环宽 钻孔表",
+    "evidence": "实际文件有 253 个过孔、77 个电镀圆孔、24 个电镀长槽和 4 个 3.2 mm 非金属化安装孔，共 358 个孔槽特征。36 个热孔是过孔的子集。",
+    "action": "按孔型分别下钻复查，长槽按特征计数。最小名义过孔环宽为 0.10 mm。工厂的钻击数、铣刀轨迹、成品孔和公差还需另核。",
+    "refs": [
+      {
+        "source": "usb-typea",
+        "kind": "doc",
+        "label": "Molex SD-48393-001 · B 版图纸副本 · 第 1 页",
+        "short": "Molex SD-48393-001 · B 版图纸副本 · 第 1 页",
+        "url": "https://asset.conrad.com/media10/add/160267/c1/-/en/002448942CD00/shema-spajanja-2448942-zenski-konektor-molex-mol-micro-solutions-483930003-300-molex-sadrzaj-300-st.pdf#page=1"
+      },
+      {
+        "source": "usb-wurev",
+        "kind": "doc",
+        "label": "Würth 692221030100 · 002.002 版 · 第 1 页",
+        "short": "Würth 692221030100 · 002.002 版 · 第 1 页",
+        "url": "https://www.we-online.com/components/products/datasheet/692221030100.pdf#page=1"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 孔槽与 ESD 尺寸",
+        "short": "孔槽与 ESD 尺寸",
+        "url": "output/screen.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 铜线图复核",
+        "short": "铜线图复核",
+        "url": "output/audit.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB38",
+    "chapter": "USB5806 · 孔槽、线束和装配",
+    "title": "一块 1.2 mm 板能同时装两类 USB 座吗",
+    "tags": "Type-A 48393-0003 Type-B 692221030100 1.6 mm 焊尾 卡脚 JEDEC",
+    "evidence": "六只 A 口依据 1.20 mm 图纸，焊尾 1.10 ±0.15 mm。B 座 002.002 版推荐 1.6 mm，若用其他板厚须调整温度工艺。旧版也提醒确认卡脚压入力。",
+    "action": "保留 1.20 mm 做研究。焊尾相对名义板底约负 0.25 至正 0.05 mm。请工厂复核孔铜、吃锡、插拔力、工艺温度与固定脚，必要时重新选座。",
+    "refs": [
+      {
+        "source": "usb-typea",
+        "kind": "doc",
+        "label": "Molex SD-48393-001 · B 版图纸副本 · 第 1 页",
+        "short": "Molex SD-48393-001 · B 版图纸副本 · 第 1 页",
+        "url": "https://asset.conrad.com/media10/add/160267/c1/-/en/002448942CD00/shema-spajanja-2448942-zenski-konektor-molex-mol-micro-solutions-483930003-300-molex-sadrzaj-300-st.pdf#page=1"
+      },
+      {
+        "source": "usb-aref",
+        "kind": "doc",
+        "label": "Molex 48393-0003 产品页",
+        "short": "Molex 48393-0003 产品页",
+        "url": "https://www.molex.com/en-us/products/part-detail/483930003"
+      },
+      {
+        "source": "usb-wu",
+        "kind": "doc",
+        "label": "Würth 692221030100 · I 版图纸副本 · 第 1 页",
+        "short": "Würth 692221030100 · I 版图纸副本 · 第 1 页",
+        "url": "https://285624.selcdn.ru/syms1/iblock/a86/a86f879e863bd9198f79a11d606a099a/ad6002106124b05a4e716978929e5675.pdf#page=1"
+      },
+      {
+        "source": "usb-wurev",
+        "kind": "doc",
+        "label": "Würth 692221030100 · 002.002 版 · 第 1 页",
+        "short": "Würth 692221030100 · 002.002 版 · 第 1 页",
+        "url": "https://www.we-online.com/components/products/datasheet/692221030100.pdf#page=1"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 装配交集复查",
+        "short": "装配交集复查",
+        "url": "output/mechanical.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB39",
+    "chapter": "USB5806 · 孔槽、线束和装配",
+    "title": "J8 和 J9 两束电源线的针序",
+    "tags": "JST 6P-SCN SCN-001T-1.0K 22 AWG 2.5mm 线束 电源排线 固定焊接",
+    "evidence": "两处均为 6 位板入式线束。J8 前三根为端口供电，后三根地。J9 前两根 1.2 V，第 3 根 3.3 V，后三根地。K 端子可用于 1.2 mm 板。",
+    "action": "核实针一侧、端子材质和供货、绝缘外径、压接工具、拉脱力及均流。颜色和线长仅用于工位规划，逐线导通后再确认极性。",
+    "refs": [
+      {
+        "source": "usb-scn",
+        "kind": "doc",
+        "label": "JST SCN 系列图纸 · 第 1 页",
+        "short": "JST SCN 系列图纸 · 第 1 页",
+        "url": "https://www.jst.com/wp-content/uploads/2021/09/eSCN-new.pdf#page=1"
+      },
+      {
+        "source": "usb-scn",
+        "kind": "doc",
+        "label": "JST SCN 系列图纸 · 第 2 页",
+        "short": "JST SCN 系列图纸 · 第 2 页",
+        "url": "https://www.jst.com/wp-content/uploads/2021/09/eSCN-new.pdf#page=2"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 线束图",
+        "short": "线束图",
+        "url": "output/harness.svg"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 线号清单",
+        "short": "线号清单",
+        "url": "output/leads.csv"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB40",
+    "chapter": "USB5806 · 孔槽、线束和装配",
+    "title": "STEP 无干涉能否确认插头装得上",
+    "tags": "FreeCAD KiCad 3D EDA 代理模型 碰撞 101 焊尾 Solid",
+    "evidence": "14 类自建模型覆盖 152 件元件。FreeCAD 回读 787 个有效实体，101 个焊尾位置通过，模型间无体积干涉，4 处 M3 空间通过。",
+    "action": "这些是近似包络。继续用原厂模型、实体样件和机壳验证弹片、插头退出路径、弯曲半径与公差。基材模型 1.13 mm 再计两面铜各 0.035 mm。",
+    "refs": [
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 装配交集复查",
+        "short": "装配交集复查",
+        "url": "output/mechanical.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · STEP 组合件",
+        "short": "STEP 组合件",
+        "url": "output/USB5806_Lab.step"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 装配模型定义",
+        "short": "装配模型定义",
+        "url": "models.py"
+      },
+      {
+        "source": "usb-wurev",
+        "kind": "doc",
+        "label": "Würth 692221030100 · 002.002 版 · 第 1 页",
+        "short": "Würth 692221030100 · 002.002 版 · 第 1 页",
+        "url": "https://www.we-online.com/components/products/datasheet/692221030100.pdf#page=1"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB41",
+    "chapter": "USB5806 · 设计决策和复验",
+    "title": "Windows 没连上能否算远端画板",
+    "tags": "LangGraph SSH 工作流 重绘 决策树 步骤树",
+    "evidence": "工作流在有认证连接且明确选择远端时才启用 Windows。该分支失败会停止。本次 Linux 生成及隔离进程重绘的 23 份填铜前文件逐一同摘要。",
+    "action": "先查 station.json 和 flow.json 的实际平台。重复生成只能检验一致性，远端 GPT 接手、Windows 原生 KiCad 执行、实物验证分别需要证据。",
+    "refs": [
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 实际流程记录",
+        "short": "实际流程记录",
+        "url": "output/flow.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 隔离重绘",
+        "short": "隔离重绘",
+        "url": "output/station.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 工作流",
+        "short": "工作流",
+        "url": "output/workflow.mmd"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB42",
+    "chapter": "USB5806 · 设计决策和复验",
+    "title": "配置电阻全改错为什么 ERC 和 DRC 仍能过",
+    "tags": "200k 10k 一致性 错误反例 故障注入 原理图 PCB 图板一致",
+    "evidence": "四份隔离工程分别模拟断线、只在原理图调换 D 线、图板同时更改配置阻值、删掉相邻地。第三种连图板差异也为零，却改变了启动设置。",
+    "action": "增加独立器件规则，逐一对照数据手册。再用 35 个回读与几何反例检验错脚、极性、孔槽、支线和参考面。零违规不能替代功能审查。",
+    "refs": [
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 19 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 19 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=19"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 21 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 21 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=21"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · KiCad 临时工程试验",
+        "short": "KiCad 临时工程试验",
+        "url": "output/native-controls.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 反例",
+        "short": "反例",
+        "url": "output/negative.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 电气检查",
+        "short": "电气检查",
+        "url": "output/erc.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 规则检查",
+        "short": "规则检查",
+        "url": "output/drc.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB43",
+    "chapter": "USB5806 · 设计决策和复验",
+    "title": "设备树多出 2840 是第七个外接口吗",
+    "tags": "HFC UDC Hub Feature Controller 2806 5806 2840 USB PID 枚举",
+    "evidence": "AN2316 表 273 列出默认 USB2 Hub PID 2806h、USB3 Hub PID 5806h 与内部功能控制器 PID 2840h。HFC 按默认启用并报告为不可移除。",
+    "action": "分开核对外部六口和内部控制器。设备树还受主机速率、驱动、定制镜像和配置影响。不能用设备数量直接推断连接器数量。",
+    "refs": [
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 66 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 66 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=66"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=148"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 离线故障场景",
+        "short": "离线故障场景",
+        "url": "output/bench.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB44",
+    "chapter": "USB5806 · 设计决策和复验",
+    "title": "主机看到 2805 或 5805，少的那一路怎么找",
+    "tags": "端口禁用 PRT_DIS DP DM PID 自动递减",
+    "evidence": "按端口禁用绑带关闭一口，USB5806 的两个 Hub PID 可变成 2805h 和 5805h。该方式要求对应 D+ 和 D− 同时上拉到 3.3 V。",
+    "action": "先排除描述符定制。查对应端口 D 线、阻值、装配短路和上电采样。只有 USB2 主机时缺少 SS 分支本身不能证明禁口。",
+    "refs": [
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=148"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 21 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 21 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=21"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 离线故障场景",
+        "short": "离线故障场景",
+        "url": "output/bench.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 逐脚台账",
+        "short": "逐脚台账",
+        "url": "output/pin-review.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB45",
+    "chapter": "USB5806 · 设计决策和复验",
+    "title": "只有 USB2 能识别，SuperSpeed 全失效从哪查",
+    "tags": "上行线缆 退回 HS 只识别 2806 缺少 5806 故障树",
+    "evidence": "受控测试应先区分主机和线缆是否具备 SS 能力。公共上行问题可同时影响下游六路。单口失效更应先比对该口和正常口的差异。",
+    "action": "用已验证主机和线缆收集拓扑。依次排查电源、时序、附件使能、J1 收发命名、TX 电容和保护器，再做逐口负载与合规测试。记录表仍是空表。",
+    "refs": [
+      {
+        "source": "usb-checkc",
+        "kind": "doc",
+        "label": "USB5806C 硬件检查表 · DS00004190A · 第 3 页",
+        "short": "USB5806C 硬件检查表 · DS00004190A · 第 3 页",
+        "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf#page=3"
+      },
+      {
+        "source": "usb-hub",
+        "kind": "doc",
+        "label": "Microchip USB5806 · DS00002236E · 第 14 页",
+        "short": "Microchip USB5806 · DS00002236E · 第 14 页",
+        "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf#page=14"
+      },
+      {
+        "source": "usb-options",
+        "kind": "doc",
+        "label": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "short": "Microchip AN2316 · DS00002316B · 第 148 页",
+        "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf#page=148"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 离线故障场景",
+        "short": "离线故障场景",
+        "url": "output/bench.json"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 首板记录表",
+        "short": "首板记录表",
+        "url": "output/bench-template.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB46",
+    "chapter": "USB5806 · 真人讲座与迁移练习",
+    "title": "交互布线如何快速找到可能撞到的障碍",
+    "tags": "Tomasz Włostowski R-tree 分层 空间索引 走线 碰撞",
+    "evidence": "FOSDEM 2015 的 05:00 画面按层讲解空间索引。本例复查用 STRtree 找出靠近当前路径的线段，再扣除两边半线宽计算间隙。",
+    "action": "把包围盒检索当成候选生成。复查真实图形和层归属，穿层孔另算。此代码与讲者当年的实现没有等同性保证。",
+    "refs": [
+      {
+        "source": "usb-router",
+        "kind": "video",
+        "label": "Tomasz Włostowski 05:00",
+        "short": "Tomasz Włostowski 05:00",
+        "url": "https://video.fosdem.org/2015/devroom-electronic_design_automation/pcb_routing.mp4#t=300"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 独立审图逻辑",
+        "short": "独立审图逻辑",
+        "url": "audit.py"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB47",
+    "chapter": "USB5806 · 真人讲座与迁移练习",
+    "title": "两种 45 度候选路径怎么选",
+    "tags": "Tomasz Włostowski 拐角 优化 直线转折 长度 绕障 布线",
+    "evidence": "11:25 至 11:57 的片段展示路径简化。12:13 至 12:29 的画面比较两条先后转折不同的候选走线。",
+    "action": "先剔除撞障或切断邻线出口的候选，再比较转角、长度和换层。本项目固定高速骨架后才搜索控制网，并保留阻断 PRT_CTL3 的反例。",
+    "refs": [
+      {
+        "source": "usb-router",
+        "kind": "video",
+        "label": "Tomasz Włostowski 11:25–11:57",
+        "short": "Tomasz Włostowski 11:25–11:57",
+        "url": "https://video.fosdem.org/2015/devroom-electronic_design_automation/pcb_routing.mp4#t=685,717"
+      },
+      {
+        "source": "usb-router",
+        "kind": "video",
+        "label": "Tomasz Włostowski 12:13–12:29",
+        "short": "Tomasz Włostowski 12:13–12:29",
+        "url": "https://video.fosdem.org/2015/devroom-electronic_design_automation/pcb_routing.mp4#t=733,749"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 控制线搜索",
+        "short": "控制线搜索",
+        "url": "route.py"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 反例",
+        "short": "反例",
+        "url": "output/negative.json"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB48",
+    "chapter": "USB5806 · 真人讲座与迁移练习",
+    "title": "沿障碍绕行与推挤怎样迁移到差分布线",
+    "tags": "Tomasz Włostowski KiCad 八边形 顺逆时针 walkaround 推挤 差分耦合",
+    "evidence": "14:16 至 15:28 可追踪绕障方向，15:46 至 16:04 可见布局中红色线路移动。配套讲义第 29 页另外讲差分出入口配对和耦合目标。",
+    "action": "先比较两条绕行，再重查成对间距、角点与参考面。讲义中的差分目标与画面中的交互演示分开取证，不能推定当前 KiCad 内部算法完全相同。",
+    "refs": [
+      {
+        "source": "usb-router",
+        "kind": "video",
+        "label": "Tomasz Włostowski 14:16–15:28",
+        "short": "Tomasz Włostowski 14:16–15:28",
+        "url": "https://video.fosdem.org/2015/devroom-electronic_design_automation/pcb_routing.mp4#t=856,928"
+      },
+      {
+        "source": "usb-router",
+        "kind": "video",
+        "label": "Tomasz Włostowski 15:46–16:04",
+        "short": "Tomasz Włostowski 15:46–16:04",
+        "url": "https://video.fosdem.org/2015/devroom-electronic_design_automation/pcb_routing.mp4#t=946,964"
+      },
+      {
+        "source": "usb-route2015",
+        "kind": "doc",
+        "label": "Tomasz Włostowski · 交互布线讲义 · 第 29 页",
+        "short": "Tomasz Włostowski · 交互布线讲义 · 第 29 页",
+        "url": "https://archive.fosdem.org/2015/schedule/event/pcb_routing/attachments/slides/796/export/events/attachments/pcb_routing/slides/796/fosdem_router.pdf#page=29"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 差分几何",
+        "short": "差分几何",
+        "url": "pairs.py"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB49",
+    "chapter": "USB5806 · 真人讲座与迁移练习",
+    "title": "WireViz 里线色相同如何发现针序交叉",
+    "tags": "Daniel Rojas X1 X2 RX TX 线束 接线表 YAML connections",
+    "evidence": "FOSDEM 2025 在 05:04 展示结构，05:30 图中 X1 的 2 号脚通往 X2 标为 RX 的 3 号脚。讲义第 57 页展示连接器、线缆和连接关系的组织方式。",
+    "action": "按两端针号和信号名追线，不能按同序或颜色猜测。本例从导出网表校对 J8 和 J9 的 12 条预定映射，再检查生成图上 24 个连接端。",
+    "refs": [
+      {
+        "source": "usb-wire",
+        "kind": "video",
+        "label": "Daniel Rojas 05:04–05:30",
+        "short": "Daniel Rojas 05:04–05:30",
+        "url": "https://video.fosdem.org/2025/h1309/fosdem-2025-4612-wireviz-beautiful-wiring-documentation.av1.webm#t=304,330"
+      },
+      {
+        "source": "usb-wire2025",
+        "kind": "doc",
+        "label": "Daniel Rojas · WireViz 讲义 · 第 57 页",
+        "short": "Daniel Rojas · WireViz 讲义 · 第 57 页",
+        "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4612-wireviz-beautiful-wiring-documentation/slides/238858/WireViz_-_D7i0noH.pdf#page=57"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 线束图",
+        "short": "线束图",
+        "url": "output/harness.svg"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 线号清单",
+        "short": "线号清单",
+        "url": "output/leads.csv"
+      }
+    ],
+    "scope": "reference-study"
+  },
+  {
+    "id": "USB50",
+    "chapter": "USB5806 · 真人讲座与迁移练习",
+    "title": "线束图之外还要补哪些压接资料",
+    "tags": "Daniel Rojas WireViz 模板 端子 BOM 压接 工装",
+    "evidence": "07:00 可见模板与物料信息，07:30 至 08:00 涉及更复杂的端子表达。连接器型号无法单独确定导线和压接工艺。",
+    "action": "记录端子料号、线规、绝缘直径、线号、加工长度、剥线长度和工具。试绘中的裁线长度仍待机壳定尺寸，不可据此直接开工。",
+    "refs": [
+      {
+        "source": "usb-wire",
+        "kind": "video",
+        "label": "Daniel Rojas 07:00–08:00",
+        "short": "Daniel Rojas 07:00–08:00",
+        "url": "https://video.fosdem.org/2025/h1309/fosdem-2025-4612-wireviz-beautiful-wiring-documentation.av1.webm#t=420,480"
+      },
+      {
+        "source": "usb-scn",
+        "kind": "doc",
+        "label": "JST SCN 系列图纸 · 第 2 页",
+        "short": "JST SCN 系列图纸 · 第 2 页",
+        "url": "https://www.jst.com/wp-content/uploads/2021/09/eSCN-new.pdf#page=2"
+      },
+      {
+        "source": "usb-lab",
+        "kind": "lab",
+        "label": "本例 · 线号清单",
+        "short": "线号清单",
+        "url": "output/leads.csv"
+      }
+    ],
+    "scope": "reference-study"
+  }
+]

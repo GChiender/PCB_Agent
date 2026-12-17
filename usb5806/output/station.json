@@ -1,0 +1,60 @@
+{
+  "reference": {
+    "system": "Linux",
+    "python": "3.12.14",
+    "parts": 156,
+    "nets": 99,
+    "pairs": 21,
+    "vias": 253,
+    "segments": 1040
+  },
+  "peer": {
+    "system": "Linux",
+    "python": "3.12.14",
+    "parts": 156,
+    "nets": 99,
+    "pairs": 21,
+    "vias": 253,
+    "segments": 1040
+  },
+  "remote_windows": false,
+  "scope": "Deterministic pre-fill drawing. Hashes of all 23 source outputs were returned. The reference copy is used for local KiCad review.",
+  "matched_before_fill": 23,
+  "outputs": {
+    "HubLab.kicad_sym": "841bb55563cd76e13958189b452f76cce77b07f91f0ffe8a3a0e5eb37a7ee8bb",
+    "HubLab.pretty/A48393.kicad_mod": "e3c8465b9e186a6221abddd368002cc701496f09e0045c7eb073d9d3783dda07",
+    "HubLab.pretty/ASE3225.kicad_mod": "baaae70d87320e52870a5f25b12dc2b26ca9d746726c5c9a5c4f2ae982c7134b",
+    "HubLab.pretty/B692221.kicad_mod": "6e8a35837605cdf247326ce85bfad9cdb3cc9e4e1e645fdfe026718b790c45bf",
+    "HubLab.pretty/C0402.kicad_mod": "d8271c7450475edcdeb9406989c588aee98cb132377ed08854c606805271fd9b",
+    "HubLab.pretty/C0603.kicad_mod": "87c39b01a240e59f211e4e14f56df8d707a4b4dbd531362c95858a9d7499e448",
+    "HubLab.pretty/C0805.kicad_mod": "569d3547e9686802a8d5b6358873c06930f9f1be709adf5a08049ca7962ab1b6",
+    "HubLab.pretty/C1210.kicad_mod": "22bbaffb7829d54f96c55931ff4a155e5689579032a6f663d1561ecf1d3c33ad",
+    "HubLab.pretty/DBV5.kicad_mod": "38252dea92b03beae3f692688680d928ce2627973656b3f3ce704ace0bbb0b2b",
+    "HubLab.pretty/DBV6.kicad_mod": "039f5f4be1dbd9d7c024eb9430fe3ef1165b650bf6a1b3697668820413cbbeb4",
+    "HubLab.pretty/DPY.kicad_mod": "9e71c67eb7bc6434bbc7a0a531fabba944da74b11e614983d41b5200df261ba6",
+    "HubLab.pretty/E63.kicad_mod": "b55c0aff2893f8e7ded05de5718b5e5766dc3de1a64e0106bad5dea76efe9436",
+    "HubLab.pretty/Mount_M3.kicad_mod": "3799bf2eb3fb458fd1f6a09a44cab05c8998abb28845de94c3093bb151414f41",
+    "HubLab.pretty/R0402.kicad_mod": "614dd817c273bea19950398de0341e3186b8edfc7947263f17034453b92234ff",
+    "HubLab.pretty/SCN6K.kicad_mod": "bde3b70c6c9a3f7b03cfeccf605b656a8e9816ce8d198b9579264f61b9eb6d25",
+    "HubLab.pretty/VQFN100_KD.kicad_mod": "2304e16888d8e070e7411c99e4906013b2b6829dae78682f5c4f9cfdeb088a33",
+    "USB5806_Lab.kicad_pcb": "c1f4e750ab505b095c5494160b21810549525d5e77b16e83a5a972e3459c890c",
+    "USB5806_Lab.kicad_pro": "ac7187ca6b14a82e28c1c431efabbbd45bc73b3ce28fb0dbed0ed354f9b295f3",
+    "USB5806_Lab.kicad_sch": "acfe771334ca60cd0925d944cc1ece23ecfce4fd725bca5bc059a838a699173a",
+    "bom.csv": "84e0cde04bbfda1587d7f4e68475383e427a127a47d6a720220734fd734775d6",
+    "design.json": "0c71647039c64e5db033df7792fa16d3a54e7aaea4db49d8314a26ef06cb2e8c",
+    "fp-lib-table": "ff4f99880612e6f3e7810ec27a83c3dba67c1b8f749d95327ab192254d5ecadb",
+    "sym-lib-table": "a2fd17c03809c1654f76d1a602c001cbda741d43cebe84c579ce37bed8dfb571"
+  },
+  "inputs": {
+    "circuit.py": "1c8c865a801eea83e74344b2f2a7a328afead9f74deb16a4598e5a7d6f5f9124",
+    "common.py": "215f8832fba27c92b300b4c6f2a61e7de02334aafa0aa512514cafc4beff7919",
+    "geometry.py": "ea0fcd403db7c772caa2570438900cde076506773a3b34baca4a3f763285e19e",
+    "placement.py": "7ac9d0ce2b9e71e0bc31a0fe755ef3a006476a3c04c7621e6c2938fa040b0c95",
+    "sheet.py": "f24fb2529f28c0337cd744dab60fb3da333e77e7a76e24c54b236e4f2ae97a96",
+    "draw.py": "d368fc712a02c6053f9501f6052cb9a491a989d35d46b51fcbcb8a52f6d2f90d",
+    "pairs.py": "802d300d06d19af5d88beca026e94e51e7e3babfd2eccc3aac8c0cbc2e534e75",
+    "data/pins.csv": "ead2e823ad88c674dbc8c624c9a10390398b8654d6309876e070e1d931b66ff4",
+    "data/controls.json": "6c989c19885921e978d1692ae06bdeee132992be2e14b0f1f9e13033e3ddffa2"
+  },
+  "peer_ephemeral_cleanup": true
+}

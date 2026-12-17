@@ -1,0 +1,61 @@
+{
+  "engine": "FreeCAD 1.1.4",
+  "assembly_sha256": "70115c83042ed1b70d7e8d244a8953ceed67d471e21d353459516d48f0340cd3",
+  "populations": {
+    "R0402": 26,
+    "A48393": 6,
+    "DPY": 42,
+    "C0402": 38,
+    "C0603": 13,
+    "DBV6": 8,
+    "SCN6K": 2,
+    "E63": 6,
+    "C1210": 3,
+    "VQFN100_KD": 1,
+    "ASE3225": 1,
+    "DBV5": 1,
+    "B692221": 1,
+    "C0805": 4
+  },
+  "components": 152,
+  "bodies": 787,
+  "all_valid": true,
+  "body_bounds_mm": [
+    82.0,
+    -167.0,
+    0.0,
+    210.0,
+    -37.0,
+    1.13
+  ],
+  "assembly_bounds_mm": [
+    80.75,
+    -168.25,
+    -2.685,
+    210.0,
+    -34.99,
+    13.425
+  ],
+  "xyz_mm": [
+    129.25,
+    133.26,
+    16.11
+  ],
+  "substrate_mm": 1.13,
+  "outer_copper_each_mm": 0.035,
+  "nominal_mm": 1.2,
+  "max_proxy_z_mm": 12.21,
+  "plated_tails_verified": 101,
+  "proxy_board_overlap_mm3": 0.0,
+  "m3_cylinders_clear": 4,
+  "solid_pairs": 308505,
+  "exact_overlap_tests": 43,
+  "proxy_collisions": 0,
+  "type_A_tail_minus_board_mm": [
+    -0.25,
+    -0.1,
+    0.05
+  ],
+  "release": false,
+  "note": "Representative, non-vendor solids. No solder, lead spring/compression, cable envelope, hole finish tolerance, paste process or mating guarantee."
+}

@@ -1,0 +1,26 @@
+{
+  "engine": "Chromium 159.0.8154.6",
+  "widths": [
+    320,
+    390,
+    768,
+    890,
+    1100,
+    1400
+  ],
+  "modes": 4,
+  "channel_views": 21,
+  "pin_checks": [
+    83,
+    101,
+    100,
+    103
+  ],
+  "layers": 6,
+  "issues": 74,
+  "models": 3,
+  "gates": 7,
+  "lesson_count": 50,
+  "network": 0,
+  "console_errors": 0
+}

@@ -1,0 +1,184 @@
+{
+  "VQFN100_KD": {
+    "bounds_mm": [
+      -6.0,
+      -6.0,
+      0.0,
+      6.0,
+      6.0,
+      0.862
+    ],
+    "solids": 103,
+    "volume_mm3": 110.15745,
+    "representation": "illustrative proxy"
+  },
+  "R0402": {
+    "bounds_mm": [
+      -0.5,
+      -0.25,
+      0.0,
+      0.5,
+      0.25,
+      0.36
+    ],
+    "solids": 3,
+    "volume_mm3": 0.171,
+    "representation": "illustrative proxy"
+  },
+  "C0402": {
+    "bounds_mm": [
+      -0.5,
+      -0.25,
+      0.0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "solids": 3,
+    "volume_mm3": 0.241,
+    "representation": "illustrative proxy"
+  },
+  "C0603": {
+    "bounds_mm": [
+      -0.8,
+      -0.4,
+      0.0,
+      0.8,
+      0.4,
+      0.82
+    ],
+    "solids": 3,
+    "volume_mm3": 1.02656,
+    "representation": "illustrative proxy"
+  },
+  "C0805": {
+    "bounds_mm": [
+      -1.0,
+      -0.625,
+      0.0,
+      1.0,
+      0.625,
+      1.0
+    ],
+    "solids": 3,
+    "volume_mm3": 2.455,
+    "representation": "illustrative proxy"
+  },
+  "C1210": {
+    "bounds_mm": [
+      -1.6,
+      -1.25,
+      0.0,
+      1.6,
+      1.25,
+      2.1
+    ],
+    "solids": 3,
+    "volume_mm3": 16.656,
+    "representation": "illustrative proxy"
+  },
+  "E63": {
+    "bounds_mm": [
+      -3.75,
+      -3.3,
+      0.0,
+      3.75,
+      3.3,
+      5.822
+    ],
+    "solids": 5,
+    "volume_mm3": 186.30232,
+    "representation": "illustrative proxy"
+  },
+  "DPY": {
+    "bounds_mm": [
+      -0.5,
+      -0.3,
+      0.0,
+      0.5,
+      0.3,
+      0.423
+    ],
+    "solids": 4,
+    "volume_mm3": 0.23577,
+    "representation": "illustrative proxy"
+  },
+  "ASE3225": {
+    "bounds_mm": [
+      -1.6,
+      -1.25,
+      0.0,
+      1.6,
+      1.25,
+      1.185
+    ],
+    "solids": 7,
+    "volume_mm3": 8.3636,
+    "representation": "illustrative proxy"
+  },
+  "DBV5": {
+    "bounds_mm": [
+      -1.55,
+      -1.45,
+      0.0,
+      1.55,
+      1.45,
+      1.312
+    ],
+    "solids": 7,
+    "volume_mm3": 5.7488,
+    "representation": "illustrative proxy"
+  },
+  "DBV6": {
+    "bounds_mm": [
+      -1.55,
+      -1.45,
+      0.0,
+      1.55,
+      1.45,
+      1.312
+    ],
+    "solids": 8,
+    "volume_mm3": 5.8248,
+    "representation": "illustrative proxy"
+  },
+  "A48393": {
+    "bounds_mm": [
+      -6.9,
+      -13.25,
+      -1.1,
+      6.9,
+      1.0,
+      6.86
+    ],
+    "solids": 19,
+    "volume_mm3": 822.65928,
+    "representation": "illustrative proxy"
+  },
+  "B692221": {
+    "bounds_mm": [
+      -6.72,
+      -17.01,
+      -3.9,
+      6.72,
+      1.29,
+      12.21
+    ],
+    "solids": 13,
+    "volume_mm3": 2180.92324,
+    "representation": "illustrative proxy"
+  },
+  "SCN6K": {
+    "bounds_mm": [
+      -8.25,
+      -1.8,
+      -1.8,
+      8.25,
+      2.1,
+      8.13
+    ],
+    "solids": 14,
+    "volume_mm3": 436.25568,
+    "representation": "illustrative proxy"
+  }
+}

@@ -1,0 +1,2 @@
+(fp_lib_table (version 7)
+ (lib (name "HubLab")(type "KiCad")(uri "${KIPRJMOD}/HubLab.pretty")(options "")(descr "USB5806 study")))

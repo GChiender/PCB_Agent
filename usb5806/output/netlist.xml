@@ -1,0 +1,3595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>USB5806_Lab.kicad_sch</source>
+    <date>2026-12-17T03:56:03-0800</date>
+    <tool>Eeschema 9.0.9-9.0.9~ubuntu22.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>USB5806  /  Six-port laboratory hub</title>
+        <company>PCB Agent  /  engineering study</company>
+        <rev>A</rev>
+        <date>2026-12-17</date>
+        <source>USB5806_Lab.kicad_sch</source>
+        <comment number="1" value="For review only. Not released for fabrication."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.2</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.2"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a292768-88fd-5dc4-93e9-f011c2a0046b</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.5</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.5"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1e54e9d-b1a1-57a6-b255-cdbd90fe9ab6</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.10</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.10"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74f63878-1e7d-5f6c-b359-bf1fe1483a33</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.17</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.17"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0edff8da-01e8-519a-9518-ba588b582339</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.26</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.26"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d0e8790-ecd8-56f0-900d-922f8cd9e136</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.27</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.27"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c8a25d9-02d1-52fa-b814-1dba5b2454e1</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.32</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.32"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cda016a9-d4d2-5ac6-89e9-b5d554d46979</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.39</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.39"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0051bb06-2bb5-5c47-b197-e1df16d322f7</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.42</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.42"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>535f0dbc-6b5e-5df1-8ca9-9dc01b3fb348</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.47</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.47"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ba14707c-bcdd-5ad6-9ab7-2efecd1e5937</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.54</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.54"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95b026e8-7293-5a60-a50b-69f186951000</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.59</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.59"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4fc1ce74-68f6-5865-9bb9-40f6fb1f73a7</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.64</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.64"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a418a16e-5815-5598-b617-b972c66be82f</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.72</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.72"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42e985a3-bd93-5522-8c7c-f14538357b60</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.78</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.78"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2863926d-2396-5ad4-b9ca-4fe8f2313724</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.83</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.83"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7238f5a9-165f-5c89-b77e-2562ea35e9da</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.90</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.90"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e44a27f-e83e-5cee-94b2-4cc13b53db8e</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.93</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.93"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1906c988-700b-53a9-8fe6-e3e818a38063</tstamps>
+    </comp>
+    <comp ref="C19">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U1.98</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U1.98"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6624162-2ed1-5246-8ecb-a87f8ea7340d</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">host input</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="host input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e47e2be-9fd4-5c98-9475-7e08311fa805</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U10 bypass</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U10 bypass"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41ef89a4-6c01-5b3e-9657-c4cefd0c5b75</tstamps>
+    </comp>
+    <comp ref="C22">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U8 bypass</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U8 bypass"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>27edcc7a-fbbe-5bb7-b8d2-5e1e88b521ec</tstamps>
+    </comp>
+    <comp ref="C23">
+      <value>100n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">U9 bypass</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="U9 bypass"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>688f276f-f7ff-5076-b869-c6a654ddba16</tstamps>
+    </comp>
+    <comp ref="C24">
+      <value>10n 10V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">Y1 bypass</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="Y1 bypass"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec870e6d-fce6-5b4a-b66a-b2e5edf9a9b8</tstamps>
+    </comp>
+    <comp ref="C25">
+      <value>22u 10V</value>
+      <footprint>HubLab:C1210</footprint>
+      <fields>
+        <field name="Function">input reservoir</field>
+        <field name="Footprint">HubLab:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="input reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eebb96c5-8923-532b-8924-57c3570b3998</tstamps>
+    </comp>
+    <comp ref="C26">
+      <value>22u 10V</value>
+      <footprint>HubLab:C1210</footprint>
+      <fields>
+        <field name="Function">input reservoir</field>
+        <field name="Footprint">HubLab:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="input reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23d205d8-6664-56d2-8cde-d2caa85210dd</tstamps>
+    </comp>
+    <comp ref="C27">
+      <value>22u 10V</value>
+      <footprint>HubLab:C1210</footprint>
+      <fields>
+        <field name="Function">input reservoir</field>
+        <field name="Footprint">HubLab:C1210</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="input reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b655ee3-cad3-5f8a-9cd2-717065730d4f</tstamps>
+    </comp>
+    <comp ref="C28">
+      <value>10u 10V</value>
+      <footprint>HubLab:C0805</footprint>
+      <fields>
+        <field name="Function">hub reservoir</field>
+        <field name="Footprint">HubLab:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="hub reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adcdc59a-5359-5959-8244-b8ea2f924f78</tstamps>
+    </comp>
+    <comp ref="C29">
+      <value>10u 10V</value>
+      <footprint>HubLab:C0805</footprint>
+      <fields>
+        <field name="Function">hub reservoir</field>
+        <field name="Footprint">HubLab:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="hub reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7888ab07-6f14-59ef-9310-9f90defb7ab1</tstamps>
+    </comp>
+    <comp ref="C30">
+      <value>10u 10V</value>
+      <footprint>HubLab:C0805</footprint>
+      <fields>
+        <field name="Function">hub reservoir</field>
+        <field name="Footprint">HubLab:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="hub reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c8801d7f-10e2-5e0d-b09c-5de9ac6c8d4c</tstamps>
+    </comp>
+    <comp ref="C31">
+      <value>10u 10V</value>
+      <footprint>HubLab:C0805</footprint>
+      <fields>
+        <field name="Function">hub reservoir</field>
+        <field name="Footprint">HubLab:C0805</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="hub reservoir"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6ca7d4b-33fc-5ee0-99cc-1a7d3f869b3a</tstamps>
+    </comp>
+    <comp ref="C41">
+      <value>1u 10V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">switch input</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="switch input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5067f568-4ed2-5410-bacb-23c6e20662a0</tstamps>
+    </comp>
+    <comp ref="C42">
+      <value>1u 10V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">switch input</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="switch input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21122291-cab4-5fbe-b704-3af830d3e115</tstamps>
+    </comp>
+    <comp ref="C43">
+      <value>1u 10V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">switch input</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="switch input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b6177db1-c8c3-52e7-8b88-1d34ed0b9807</tstamps>
+    </comp>
+    <comp ref="C44">
+      <value>1u 10V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">switch input</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="switch input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f52b03e-1966-5c2e-9373-bcc69321a6ff</tstamps>
+    </comp>
+    <comp ref="C45">
+      <value>1u 10V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">switch input</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="switch input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10fd90dc-28a4-5b35-88aa-a45cf00cfef5</tstamps>
+    </comp>
+    <comp ref="C46">
+      <value>1u 10V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">switch input</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="switch input"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51638186-3c91-57b8-88e3-a9024ff7389d</tstamps>
+    </comp>
+    <comp ref="C51">
+      <value>150u 10V BIN</value>
+      <footprint>HubLab:E63</footprint>
+      <fields>
+        <field name="Function">port bulk / qualify effective 120 to 150uF</field>
+        <field name="Footprint">HubLab:E63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="CP" description=""/>
+      <property name="Function" value="port bulk / qualify effective 120 to 150uF"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d24a3fd-8f0a-5da4-9140-00dff6d6162e</tstamps>
+    </comp>
+    <comp ref="C52">
+      <value>150u 10V BIN</value>
+      <footprint>HubLab:E63</footprint>
+      <fields>
+        <field name="Function">port bulk / qualify effective 120 to 150uF</field>
+        <field name="Footprint">HubLab:E63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="CP" description=""/>
+      <property name="Function" value="port bulk / qualify effective 120 to 150uF"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6caff94c-a6fb-5a37-8595-b6ad221d5b5d</tstamps>
+    </comp>
+    <comp ref="C53">
+      <value>150u 10V BIN</value>
+      <footprint>HubLab:E63</footprint>
+      <fields>
+        <field name="Function">port bulk / qualify effective 120 to 150uF</field>
+        <field name="Footprint">HubLab:E63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="CP" description=""/>
+      <property name="Function" value="port bulk / qualify effective 120 to 150uF"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fdf1a822-75cc-5d32-aa4d-dd16dcf339f1</tstamps>
+    </comp>
+    <comp ref="C54">
+      <value>150u 10V BIN</value>
+      <footprint>HubLab:E63</footprint>
+      <fields>
+        <field name="Function">port bulk / qualify effective 120 to 150uF</field>
+        <field name="Footprint">HubLab:E63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="CP" description=""/>
+      <property name="Function" value="port bulk / qualify effective 120 to 150uF"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a4f5af1-3417-5bbe-a0bf-19b7ed0d2eb8</tstamps>
+    </comp>
+    <comp ref="C55">
+      <value>150u 10V BIN</value>
+      <footprint>HubLab:E63</footprint>
+      <fields>
+        <field name="Function">port bulk / qualify effective 120 to 150uF</field>
+        <field name="Footprint">HubLab:E63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="CP" description=""/>
+      <property name="Function" value="port bulk / qualify effective 120 to 150uF"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65967c45-6e6d-51c9-babb-8b01b96ca100</tstamps>
+    </comp>
+    <comp ref="C56">
+      <value>150u 10V BIN</value>
+      <footprint>HubLab:E63</footprint>
+      <fields>
+        <field name="Function">port bulk / qualify effective 120 to 150uF</field>
+        <field name="Footprint">HubLab:E63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="CP" description=""/>
+      <property name="Function" value="port bulk / qualify effective 120 to 150uF"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77480347-89c2-5558-8632-cafb3ad55d21</tstamps>
+    </comp>
+    <comp ref="C60">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a7afb73-9a6e-5ddf-9527-61e725db0470</tstamps>
+    </comp>
+    <comp ref="C61">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>defe4579-aeac-5728-bd7c-ad49bfc8463b</tstamps>
+    </comp>
+    <comp ref="C62">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b66cc2d7-632d-56f6-a304-5f4653cda32c</tstamps>
+    </comp>
+    <comp ref="C63">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5f4d0a4-baf9-57c2-ab9b-56c17984fb07</tstamps>
+    </comp>
+    <comp ref="C64">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9814811b-53cd-5f83-ba5e-253b512c5f10</tstamps>
+    </comp>
+    <comp ref="C65">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d10c8955-79eb-5f38-958b-5090e5049427</tstamps>
+    </comp>
+    <comp ref="C66">
+      <value>100n 50V</value>
+      <footprint>HubLab:C0603</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:C0603</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5c4bbb1-0490-562e-ab5a-8b974e16602f</tstamps>
+    </comp>
+    <comp ref="C100">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>92f0780b-a88a-56ed-bc50-5081eef936b0</tstamps>
+    </comp>
+    <comp ref="C101">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50815b29-2242-5410-a192-79de2da0634b</tstamps>
+    </comp>
+    <comp ref="C102">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c88e2d24-6c7c-5fb4-b1e8-ffb0bbd885a9</tstamps>
+    </comp>
+    <comp ref="C103">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>350f45ee-5e78-59d0-9fac-9bfa91fb6bbe</tstamps>
+    </comp>
+    <comp ref="C104">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6db43c90-5c59-5e4f-9d38-51e9482ce0e4</tstamps>
+    </comp>
+    <comp ref="C105">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd51bbe0-3aad-5139-bc45-6987a3225379</tstamps>
+    </comp>
+    <comp ref="C106">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26f06021-71ac-5b44-9969-e546aad709c7</tstamps>
+    </comp>
+    <comp ref="C107">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ad27fc0-fb23-5619-9cc4-5398e7b770fe</tstamps>
+    </comp>
+    <comp ref="C108">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8b64f72-e015-593b-b9e6-db09c45bd8cf</tstamps>
+    </comp>
+    <comp ref="C109">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>49ea5fb5-d6af-51d0-8225-eae2c5429cac</tstamps>
+    </comp>
+    <comp ref="C110">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b997b2eb-bea1-5153-aec4-f4434899865b</tstamps>
+    </comp>
+    <comp ref="C111">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c54d2e38-38d2-5c53-9521-44fddf58b5a9</tstamps>
+    </comp>
+    <comp ref="C112">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4678ac8c-0b0f-5caf-8d14-5237a792b690</tstamps>
+    </comp>
+    <comp ref="C113">
+      <value>100n 16V</value>
+      <footprint>HubLab:C0402</footprint>
+      <fields>
+        <field name="Function">TX DC block</field>
+        <field name="Footprint">HubLab:C0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="C" description=""/>
+      <property name="Function" value="TX DC block"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6528dd8b-cd42-58a3-8319-8e71e9c1d557</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec3ecdf9-8f2a-50ea-ae3c-b78bbc8b2410</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67e8be03-0d33-589b-8d84-230d8f38a7d1</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a80addb-2b7f-5983-b8cf-44f38e456a01</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>079aee3c-5dfe-5f81-aab1-13107f49961b</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc2139de-bcbc-5bc4-a8bb-956a60929049</tstamps>
+    </comp>
+    <comp ref="D6">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f0dca20d-abae-5404-92b9-f756885a3eb0</tstamps>
+    </comp>
+    <comp ref="D7">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a23bcf15-59ed-58a9-a412-c840ec7eb4cc</tstamps>
+    </comp>
+    <comp ref="D8">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6d5118d-6c96-5b95-880c-319cf0721d2d</tstamps>
+    </comp>
+    <comp ref="D9">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>376b0327-c697-5338-b1e9-eaa59ca361f8</tstamps>
+    </comp>
+    <comp ref="D10">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cbdfcdb7-7e2c-55d3-bad9-cf94b387110b</tstamps>
+    </comp>
+    <comp ref="D11">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8819ba78-6083-52f7-b5e8-9197a787688e</tstamps>
+    </comp>
+    <comp ref="D12">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>485c45f7-5703-5ff7-9ef1-df470259adcd</tstamps>
+    </comp>
+    <comp ref="D13">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a4aa2e5-d5d2-505b-9fb8-a366e5203b0d</tstamps>
+    </comp>
+    <comp ref="D14">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>871f894f-5dad-5fb9-b913-e126f84d3b09</tstamps>
+    </comp>
+    <comp ref="D15">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64bbfaf2-23fd-584d-aa06-7017d62d4113</tstamps>
+    </comp>
+    <comp ref="D16">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c03179dc-0ce1-5616-9207-9e652a42df4e</tstamps>
+    </comp>
+    <comp ref="D17">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31e0f07a-fa61-5d41-ae3b-d2718b92707f</tstamps>
+    </comp>
+    <comp ref="D18">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ca85592-66ea-5d2f-a1be-56ecacb6fcd5</tstamps>
+    </comp>
+    <comp ref="D19">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eea8f93a-7d6b-5aaf-94a2-4945499b916d</tstamps>
+    </comp>
+    <comp ref="D20">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58a8a029-7758-5217-9bf9-f81bf1c9acb2</tstamps>
+    </comp>
+    <comp ref="D21">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ef28daf-9758-57fc-bc15-6d5965db49e6</tstamps>
+    </comp>
+    <comp ref="D22">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93c1b089-4876-572d-9a30-799ab5a8f06b</tstamps>
+    </comp>
+    <comp ref="D23">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3677bf46-b108-57a5-99e6-cd12c87a4b1d</tstamps>
+    </comp>
+    <comp ref="D24">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10cee630-d5b0-5e61-8e7e-ed5e6473d70c</tstamps>
+    </comp>
+    <comp ref="D25">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0436dbe-c7d5-598b-a005-29b05b74da0d</tstamps>
+    </comp>
+    <comp ref="D26">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7adcc3e-ca17-53ac-844e-cc48131cd1fa</tstamps>
+    </comp>
+    <comp ref="D27">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0972ba9a-9918-50b8-a1ea-1de8efb5f033</tstamps>
+    </comp>
+    <comp ref="D28">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45b273f4-b551-5be0-bd3b-31789a5dae82</tstamps>
+    </comp>
+    <comp ref="D29">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a4f050d0-17dc-59fd-a5c3-14bac8e0cc3a</tstamps>
+    </comp>
+    <comp ref="D30">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e503b361-c1a7-5184-b52d-39b4d79739ab</tstamps>
+    </comp>
+    <comp ref="D31">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>181e1fec-ad47-55fd-ad03-c8146a991856</tstamps>
+    </comp>
+    <comp ref="D32">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7815fcd1-3af5-5bda-93d5-202e26d3eda6</tstamps>
+    </comp>
+    <comp ref="D33">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10f99c44-fe1f-5eb7-9488-d0085ef58f19</tstamps>
+    </comp>
+    <comp ref="D34">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66be92d5-9fb1-5c96-b64e-4072757ed570</tstamps>
+    </comp>
+    <comp ref="D35">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ead94cd9-d43a-5ad5-982c-2ac1aedfd2a7</tstamps>
+    </comp>
+    <comp ref="D36">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bd96729-cd26-51fb-98b7-2ae42666e969</tstamps>
+    </comp>
+    <comp ref="D37">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>107a1d80-99eb-55fd-b99f-1335b71e8e99</tstamps>
+    </comp>
+    <comp ref="D38">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d823d8e-68e1-5c7d-bb98-3e34bc179435</tstamps>
+    </comp>
+    <comp ref="D39">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c5f7c9e-39c4-5e58-84b6-edef16b02198</tstamps>
+    </comp>
+    <comp ref="D40">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b11bd98-cd99-51a4-888a-872779e140ac</tstamps>
+    </comp>
+    <comp ref="D41">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67802808-1d0c-5d46-8466-d0fc5fa36ab7</tstamps>
+    </comp>
+    <comp ref="D42">
+      <value>TPD1E05U06DPYR</value>
+      <footprint>HubLab:DPY</footprint>
+      <fields>
+        <field name="Function">data ESD shunt</field>
+        <field name="Footprint">HubLab:DPY</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="ESD" description=""/>
+      <property name="Function" value="data ESD shunt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>901c6ec4-7049-55f3-b1d2-b80b4db93fb8</tstamps>
+    </comp>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>HubLab:Mount_M3</footprint>
+      <fields>
+        <field name="Function">3.2 mm NPTH</field>
+        <field name="Footprint">HubLab:Mount_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="NPTH" description=""/>
+      <property name="Function" value="3.2 mm NPTH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cffca6c4-9f79-5e13-9064-77dd18945202</tstamps>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>HubLab:Mount_M3</footprint>
+      <fields>
+        <field name="Function">3.2 mm NPTH</field>
+        <field name="Footprint">HubLab:Mount_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="NPTH" description=""/>
+      <property name="Function" value="3.2 mm NPTH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8c54028-d432-5225-852e-3e133c27d3e1</tstamps>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>HubLab:Mount_M3</footprint>
+      <fields>
+        <field name="Function">3.2 mm NPTH</field>
+        <field name="Footprint">HubLab:Mount_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="NPTH" description=""/>
+      <property name="Function" value="3.2 mm NPTH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecbb1669-253a-580d-a941-b8f82dbf7193</tstamps>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>HubLab:Mount_M3</footprint>
+      <fields>
+        <field name="Function">3.2 mm NPTH</field>
+        <field name="Footprint">HubLab:Mount_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="NPTH" description=""/>
+      <property name="Function" value="3.2 mm NPTH"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>138133f3-3889-5f81-96a2-42b340d6d88a</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>692221030100</value>
+      <footprint>HubLab:B692221</footprint>
+      <fields>
+        <field name="Function">upstream / SS polarity inversion</field>
+        <field name="Footprint">HubLab:B692221</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="B" description=""/>
+      <property name="Function" value="upstream / SS polarity inversion"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02f08828-90e0-5234-920f-491f691d7a28</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>48393-0003</value>
+      <footprint>HubLab:A48393</footprint>
+      <fields>
+        <field name="Function">downstream P1</field>
+        <field name="Footprint">HubLab:A48393</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="A" description=""/>
+      <property name="Function" value="downstream P1"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f232ee3-dfe3-52b6-82e2-e102f422c5a4</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>48393-0003</value>
+      <footprint>HubLab:A48393</footprint>
+      <fields>
+        <field name="Function">downstream P2</field>
+        <field name="Footprint">HubLab:A48393</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="A" description=""/>
+      <property name="Function" value="downstream P2"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07cd6e1c-64f3-5ab3-ab09-b9bf1b0ee3a9</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>48393-0003</value>
+      <footprint>HubLab:A48393</footprint>
+      <fields>
+        <field name="Function">downstream P3</field>
+        <field name="Footprint">HubLab:A48393</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="A" description=""/>
+      <property name="Function" value="downstream P3"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ec5620b-f231-5db8-a31e-f7f8009e6ee0</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>48393-0003</value>
+      <footprint>HubLab:A48393</footprint>
+      <fields>
+        <field name="Function">downstream P4</field>
+        <field name="Footprint">HubLab:A48393</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="A" description=""/>
+      <property name="Function" value="downstream P4"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>20124ea9-8456-56aa-abc9-c3aefb3a1189</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>48393-0003</value>
+      <footprint>HubLab:A48393</footprint>
+      <fields>
+        <field name="Function">downstream P5</field>
+        <field name="Footprint">HubLab:A48393</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="A" description=""/>
+      <property name="Function" value="downstream P5"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17bc5b7b-2a9c-5c73-9b4d-2a11f107394b</tstamps>
+    </comp>
+    <comp ref="J7">
+      <value>48393-0003</value>
+      <footprint>HubLab:A48393</footprint>
+      <fields>
+        <field name="Function">downstream P6</field>
+        <field name="Footprint">HubLab:A48393</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="A" description=""/>
+      <property name="Function" value="downstream P6"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1037ab3-6606-5b26-813c-0b8a9eb18ded</tstamps>
+    </comp>
+    <comp ref="J8">
+      <value>6P-SCN / K</value>
+      <footprint>HubLab:SCN6K</footprint>
+      <fields>
+        <field name="Function">fixed 5V feed / SCN-001T-1.0K</field>
+        <field name="Footprint">HubLab:SCN6K</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="FEED5" description=""/>
+      <property name="Function" value="fixed 5V feed / SCN-001T-1.0K"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e73cfcd-2061-53fe-bfbb-35d2581ee68f</tstamps>
+    </comp>
+    <comp ref="J9">
+      <value>6P-SCN / K</value>
+      <footprint>HubLab:SCN6K</footprint>
+      <fields>
+        <field name="Function">fixed logic feed / SCN-001T-1.0K</field>
+        <field name="Footprint">HubLab:SCN6K</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="FEEDIC" description=""/>
+      <property name="Function" value="fixed logic feed / SCN-001T-1.0K"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99c4f008-6622-584e-b3bf-28b416733ac7</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>12k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">dedicated analog return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="dedicated analog return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21c69e48-b4fe-5e1c-a244-1bf58e250b0a</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>200k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">CONFIG1</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="CONFIG1"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d346c5a7-dbf0-5e49-aa3b-68a24862b564</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>200k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">no charging</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="no charging"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>863dbef3-5d60-565b-8542-476a3e1b1040</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>200k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">all removable</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="all removable"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5614690-6887-5cb9-aad6-449af7401a01</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>10k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">normal host role</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="normal host role"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e0e6cd39-39f3-5e52-af9b-7adc73d93f0e</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>10k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">legacy A/B attach</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="legacy A/B attach"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ebb4057-d71a-5f53-9fee-c398630d2042</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>10k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">legacy A/B attach</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="legacy A/B attach"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb8eccc7-ce26-5e6f-a5c5-a15ff7de9f00</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>10k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">legacy A/B attach</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="legacy A/B attach"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7123c1f-100d-5980-93d8-94eccd7c348d</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>10k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">legacy A/B attach</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="legacy A/B attach"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b632a10-776a-5a5a-a628-e54c4856a5cb</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>12k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">wired open-drain reset</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="wired open-drain reset"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48299846-b9a3-5212-a830-7ea1ca703452</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>12k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">divider high</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="divider high"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05aa8e8d-f7e8-5571-b4d3-d9da76ad28f9</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>22k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">divider low</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="divider low"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7aaa2d8e-e407-5a02-8e3e-3edd876a68bb</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>10k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">define host-off while buffer is unpowered</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="define host-off while buffer is unpowered"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fedb93ca-9c40-5350-adb8-b594c9bbd963</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>20k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">current limit</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="current limit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f990219e-3b2c-5f42-ac8e-cf5369cc9221</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>20k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">current limit</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="current limit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>476edba8-004e-5473-9d35-d69bfea59ef5</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>20k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">current limit</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="current limit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7020404-cce9-5370-9a36-a3d4bbc801af</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>20k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">current limit</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="current limit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a180b23d-f0a7-5f17-a60a-55fb340f4e0d</tstamps>
+    </comp>
+    <comp ref="R25">
+      <value>20k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">current limit</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="current limit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d72489e8-fdd7-5823-b579-836c7acfffce</tstamps>
+    </comp>
+    <comp ref="R26">
+      <value>20k 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">current limit</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="current limit"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6955a055-575f-5de8-af1e-ee77454dfd0d</tstamps>
+    </comp>
+    <comp ref="R30">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e4b8f71-2f16-5840-a833-a94d02052ba8</tstamps>
+    </comp>
+    <comp ref="R31">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>897247a4-04e4-547b-bbc9-21feb6239cd7</tstamps>
+    </comp>
+    <comp ref="R32">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdea804e-e530-5398-a833-9f1b6012122b</tstamps>
+    </comp>
+    <comp ref="R33">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71574a71-b345-50f8-a15d-a28d1ec67288</tstamps>
+    </comp>
+    <comp ref="R34">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3c516965-1146-5dc5-8ef5-150be38a3122</tstamps>
+    </comp>
+    <comp ref="R35">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>edd045b9-4ffe-5695-9de4-e2988dd3a20d</tstamps>
+    </comp>
+    <comp ref="R36">
+      <value>330R 1%</value>
+      <footprint>HubLab:R0402</footprint>
+      <fields>
+        <field name="Function">shield return</field>
+        <field name="Footprint">HubLab:R0402</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="R" description=""/>
+      <property name="Function" value="shield return"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f752d9a5-a317-5727-9116-463b43d435ff</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>USB5806/KD</value>
+      <footprint>HubLab:VQFN100_KD</footprint>
+      <fields>
+        <field name="Function">6-port Gen1 hub / external sequenced rails</field>
+        <field name="Footprint">HubLab:VQFN100_KD</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="HUB" description=""/>
+      <property name="Function" value="6-port Gen1 hub / external sequenced rails"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6de5d64-8c26-5803-906f-792a8ce90df0</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>TPS2553DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">port switch</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SW" description=""/>
+      <property name="Function" value="port switch"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c22d4c51-dd32-5d93-8193-1731b2d0b861</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>TPS2553DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">port switch</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SW" description=""/>
+      <property name="Function" value="port switch"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>167885e6-233d-5198-926b-ec09d275a72e</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>TPS2553DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">port switch</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SW" description=""/>
+      <property name="Function" value="port switch"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9681abb-1f68-5a35-b0b8-81ab9addd5c8</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>TPS2553DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">port switch</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SW" description=""/>
+      <property name="Function" value="port switch"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25433963-bf25-5187-b045-470199f08336</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>TPS2553DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">port switch</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SW" description=""/>
+      <property name="Function" value="port switch"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>773a6232-ce48-5662-8b3b-e9d69e9e2f6d</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>TPS2553DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">port switch</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SW" description=""/>
+      <property name="Function" value="port switch"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11c9b434-a85d-5cae-90b6-f65988f6e5c8</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>TPS3808G12DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">CT open / reset monitor VDD12</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SUP" description=""/>
+      <property name="Function" value="CT open / reset monitor VDD12"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1a4c1c5-135d-571c-9ece-93226ada6f0a</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>TPS3808G33DBVR</value>
+      <footprint>HubLab:DBV6</footprint>
+      <fields>
+        <field name="Function">CT open / reset monitor VDD33</field>
+        <field name="Footprint">HubLab:DBV6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SUP" description=""/>
+      <property name="Function" value="CT open / reset monitor VDD33"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9f085dd7-dc0e-57e6-9619-d84cfbfe812a</tstamps>
+    </comp>
+    <comp ref="U10">
+      <value>SN74LVC1G17DBVR</value>
+      <footprint>HubLab:DBV5</footprint>
+      <fields>
+        <field name="Function">partial power down / Schmitt</field>
+        <field name="Footprint">HubLab:DBV5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="SCHMITT" description=""/>
+      <property name="Function" value="partial power down / Schmitt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4a6b6d7-c555-512a-99ce-4a4dd9a11ab2</tstamps>
+    </comp>
+    <comp ref="Y1">
+      <value>ASE-25.000MHz-L-R-T</value>
+      <footprint>HubLab:ASE3225</footprint>
+      <fields>
+        <field name="Function">25 MHz external clock</field>
+        <field name="Footprint">HubLab:ASE3225</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="HubLab" part="XO" description=""/>
+      <property name="Function" value="25 MHz external clock"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="USB5806_Lab.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4d2042f-6eb0-567f-8e84-8d26569d8af9</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="HubLab" part="A">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="passive"/>
+        <pin num="2" name="D-" type="passive"/>
+        <pin num="3" name="D+" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="RX-" type="passive"/>
+        <pin num="6" name="RX+" type="passive"/>
+        <pin num="7" name="DRAIN" type="passive"/>
+        <pin num="8" name="TX-" type="passive"/>
+        <pin num="9" name="TX+" type="passive"/>
+        <pin num="10" name="SHELL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="B">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">B</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_out"/>
+        <pin num="2" name="D-" type="passive"/>
+        <pin num="3" name="D+" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+        <pin num="5" name="TX-" type="passive"/>
+        <pin num="6" name="TX+" type="passive"/>
+        <pin num="7" name="DRAIN" type="passive"/>
+        <pin num="8" name="RX-" type="passive"/>
+        <pin num="9" name="RX+" type="passive"/>
+        <pin num="10" name="SHELL" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="CP">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="ESD">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">ESD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="FEED5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">FEED5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="5V" type="power_out"/>
+        <pin num="2" name="5V" type="passive"/>
+        <pin num="3" name="5V" type="passive"/>
+        <pin num="4" name="RET" type="power_out"/>
+        <pin num="5" name="RET" type="passive"/>
+        <pin num="6" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="FEEDIC">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">FEEDIC</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1V2" type="power_out"/>
+        <pin num="2" name="1V2" type="passive"/>
+        <pin num="3" name="3V3" type="power_out"/>
+        <pin num="4" name="RET" type="passive"/>
+        <pin num="5" name="RET" type="passive"/>
+        <pin num="6" name="RET" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="HUB">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">HUB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RBIAS" type="passive"/>
+        <pin num="2" name="VDD33" type="power_in"/>
+        <pin num="3" name="XTALI_CLKIN" type="input"/>
+        <pin num="4" name="XTALO" type="output"/>
+        <pin num="5" name="VDD33" type="power_in"/>
+        <pin num="6" name="USB2DN_DP1_PRT_DIS_P1" type="bidirectional"/>
+        <pin num="7" name="USB2DN_DM1_PRT_DIS_M1" type="bidirectional"/>
+        <pin num="8" name="USB3DN_TXDP1" type="output"/>
+        <pin num="9" name="USB3DN_TXDM1" type="output"/>
+        <pin num="10" name="VDD12" type="power_in"/>
+        <pin num="11" name="USB3DN_RXDP1" type="input"/>
+        <pin num="12" name="USB3DN_RXDM1" type="input"/>
+        <pin num="13" name="USB2DN_DP2_PRT_DIS_P2" type="bidirectional"/>
+        <pin num="14" name="USB2DN_DM2_PRT_DIS_M2" type="bidirectional"/>
+        <pin num="15" name="USB3DN_TXDP2" type="output"/>
+        <pin num="16" name="USB3DN_TXDM2" type="output"/>
+        <pin num="17" name="VDD12" type="power_in"/>
+        <pin num="18" name="USB3DN_RXDP2" type="input"/>
+        <pin num="19" name="USB3DN_RXDM2" type="input"/>
+        <pin num="20" name="GPIO12_CFG_STRAP" type="input"/>
+        <pin num="21" name="FLEX_CMD" type="input"/>
+        <pin num="22" name="FLEX_STATE" type="output"/>
+        <pin num="23" name="TESTEN" type="input"/>
+        <pin num="24" name="VBUS_DET" type="input"/>
+        <pin num="25" name="RESET_N" type="input"/>
+        <pin num="26" name="VDD12" type="power_in"/>
+        <pin num="27" name="VDD33" type="power_in"/>
+        <pin num="28" name="USB2DN_DP3_PRT_DIS_P3" type="bidirectional"/>
+        <pin num="29" name="USB2DN_DM3_PRT_DIS_M3" type="bidirectional"/>
+        <pin num="30" name="USB3DN_TXDP3" type="output"/>
+        <pin num="31" name="USB3DN_TXDM3" type="output"/>
+        <pin num="32" name="VDD12" type="power_in"/>
+        <pin num="33" name="USB3DN_RXDP3" type="input"/>
+        <pin num="34" name="USB3DN_RXDM3" type="input"/>
+        <pin num="35" name="USB2DN_DP4_PRT_DIS_P4" type="bidirectional"/>
+        <pin num="36" name="USB2DN_DM4_PRT_DIS_M4" type="bidirectional"/>
+        <pin num="37" name="USB3DN_TXDP4" type="output"/>
+        <pin num="38" name="USB3DN_TXDM4" type="output"/>
+        <pin num="39" name="VDD12" type="power_in"/>
+        <pin num="40" name="USB3DN_RXDP4" type="input"/>
+        <pin num="41" name="USB3DN_RXDM4" type="input"/>
+        <pin num="42" name="VDD33" type="power_in"/>
+        <pin num="43" name="USB2DN_DP5_PRT_DIS_P5" type="bidirectional"/>
+        <pin num="44" name="USB2DN_DM5_PRT_DIS_M5" type="bidirectional"/>
+        <pin num="45" name="USB3DN_TXDP5" type="output"/>
+        <pin num="46" name="USB3DN_TXDM5" type="output"/>
+        <pin num="47" name="VDD12" type="power_in"/>
+        <pin num="48" name="USB3DN_RXDP5" type="input"/>
+        <pin num="49" name="USB3DN_RXDM5" type="input"/>
+        <pin num="50" name="SPEED_IND5_BC_IND5_GPIO65" type="output"/>
+        <pin num="51" name="PRT_CTL6_GPIO22" type="bidirectional"/>
+        <pin num="52" name="PRT_CTL5_GPIO21" type="bidirectional"/>
+        <pin num="53" name="HOST_TYPE0_GPIO23" type="output"/>
+        <pin num="54" name="VDD33" type="power_in"/>
+        <pin num="55" name="HOST_TYPE1_GPIO67" type="output"/>
+        <pin num="56" name="SPEED_IND3_BC_IND3_GPIO2" type="output"/>
+        <pin num="57" name="PRT_CTL4_GANG_PWR_GPIO20" type="bidirectional"/>
+        <pin num="58" name="PRT_CTL3_GPIO19" type="bidirectional"/>
+        <pin num="59" name="VDD12" type="power_in"/>
+        <pin num="60" name="SPEED_IND4_BC_IND4_GPIO3" type="output"/>
+        <pin num="61" name="SPEED_IND2_BC_IND2_GPIO71" type="output"/>
+        <pin num="62" name="PRT_CTL2_GPIO18" type="bidirectional"/>
+        <pin num="63" name="SPEED_IND1_BC_IND1_GPIO70" type="output"/>
+        <pin num="64" name="VDD33" type="power_in"/>
+        <pin num="65" name="SPI_CLK_C_ATTACH3_GPIO4" type="input"/>
+        <pin num="66" name="SPI_DO_C_ATTACH2_GPIO5" type="input"/>
+        <pin num="67" name="SPI_DI_GPIO9_CFG_BC_EN" type="input"/>
+        <pin num="68" name="SPI_CE_N_GPIO7_CFG_NON_REM" type="input"/>
+        <pin num="69" name="GPIO69" type="bidirectional"/>
+        <pin num="70" name="PRT_CTL1_GPIO17" type="bidirectional"/>
+        <pin num="71" name="SPEED_IND6_BC_IND6_GPIO66" type="output"/>
+        <pin num="72" name="VDD33" type="power_in"/>
+        <pin num="73" name="C_ATTACH1_GPIO1" type="input"/>
+        <pin num="74" name="SMBDATA_GPIO6" type="bidirectional"/>
+        <pin num="75" name="SMBCLK_GPIO8" type="bidirectional"/>
+        <pin num="76" name="C_ATTACH0_GPIO64" type="input"/>
+        <pin num="77" name="SUSP_IND_GPIO68" type="output"/>
+        <pin num="78" name="VDD12" type="power_in"/>
+        <pin num="79" name="NC" type="no_connect"/>
+        <pin num="80" name="NC" type="no_connect"/>
+        <pin num="81" name="NC" type="no_connect"/>
+        <pin num="82" name="NC" type="no_connect"/>
+        <pin num="83" name="VDD12" type="power_in"/>
+        <pin num="84" name="NC" type="no_connect"/>
+        <pin num="85" name="NC" type="no_connect"/>
+        <pin num="86" name="USB2DN_DP6_PRT_DIS_P6" type="bidirectional"/>
+        <pin num="87" name="USB2DN_DM6_PRT_DIS_M6" type="bidirectional"/>
+        <pin num="88" name="USB3DN_TXDP6" type="output"/>
+        <pin num="89" name="USB3DN_TXDM6" type="output"/>
+        <pin num="90" name="VDD12" type="power_in"/>
+        <pin num="91" name="USB3DN_RXDP6" type="input"/>
+        <pin num="92" name="USB3DN_RXDM6" type="input"/>
+        <pin num="93" name="VDD33" type="power_in"/>
+        <pin num="94" name="USB2UP_DP" type="bidirectional"/>
+        <pin num="95" name="USB2UP_DM" type="bidirectional"/>
+        <pin num="96" name="USB3UP_TXDP" type="output"/>
+        <pin num="97" name="USB3UP_TXDM" type="output"/>
+        <pin num="98" name="VDD12" type="power_in"/>
+        <pin num="99" name="USB3UP_RXDP" type="input"/>
+        <pin num="100" name="USB3UP_RXDM" type="input"/>
+        <pin num="101" name="VSS_EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="NPTH">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">NPTH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="HubLab" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="SCHMITT">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SCHMITT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="SUP">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SUP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="RESET_N" type="open_collector"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="MR_N" type="input"/>
+        <pin num="4" name="CT" type="passive"/>
+        <pin num="5" name="SENSE" type="input"/>
+        <pin num="6" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="SW">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="FAULT_N" type="open_collector"/>
+        <pin num="5" name="ILIM" type="output"/>
+        <pin num="6" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="HubLab" part="XO">
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">XO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OE" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT" type="output"/>
+        <pin num="4" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="HubLab">
+      <uri>HubLab.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="CFG_BC_EN" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="67" pinfunction="SPI_DI_GPIO9_CFG_BC_EN" pintype="input"/>
+    </net>
+    <net code="2" name="CFG_NON_REM" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="68" pinfunction="SPI_CE_N_GPIO7_CFG_NON_REM" pintype="input"/>
+    </net>
+    <net code="3" name="CFG_STRAP" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="GPIO12_CFG_STRAP" pintype="input"/>
+    </net>
+    <net code="4" name="C_ATTACH0" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="76" pinfunction="C_ATTACH0_GPIO64" pintype="input"/>
+    </net>
+    <net code="5" name="C_ATTACH1" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="73" pinfunction="C_ATTACH1_GPIO1" pintype="input"/>
+    </net>
+    <net code="6" name="C_ATTACH2" class="Default">
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="66" pinfunction="SPI_DO_C_ATTACH2_GPIO5" pintype="input"/>
+    </net>
+    <net code="7" name="C_ATTACH3" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="65" pinfunction="SPI_CLK_C_ATTACH3_GPIO4" pintype="input"/>
+    </net>
+    <net code="8" name="FLEX_CMD" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="FLEX_CMD" pintype="input"/>
+    </net>
+    <net code="9" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="C44" pin="2" pintype="passive"/>
+      <node ref="C45" pin="2" pintype="passive"/>
+      <node ref="C46" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C51" pin="2" pintype="passive"/>
+      <node ref="C52" pin="2" pintype="passive"/>
+      <node ref="C53" pin="2" pintype="passive"/>
+      <node ref="C54" pin="2" pintype="passive"/>
+      <node ref="C55" pin="2" pintype="passive"/>
+      <node ref="C56" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C60" pin="2" pintype="passive"/>
+      <node ref="C61" pin="2" pintype="passive"/>
+      <node ref="C62" pin="2" pintype="passive"/>
+      <node ref="C63" pin="2" pintype="passive"/>
+      <node ref="C64" pin="2" pintype="passive"/>
+      <node ref="C65" pin="2" pintype="passive"/>
+      <node ref="C66" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="D10" pin="2" pintype="passive"/>
+      <node ref="D11" pin="2" pintype="passive"/>
+      <node ref="D12" pin="2" pintype="passive"/>
+      <node ref="D13" pin="2" pintype="passive"/>
+      <node ref="D14" pin="2" pintype="passive"/>
+      <node ref="D15" pin="2" pintype="passive"/>
+      <node ref="D16" pin="2" pintype="passive"/>
+      <node ref="D17" pin="2" pintype="passive"/>
+      <node ref="D18" pin="2" pintype="passive"/>
+      <node ref="D19" pin="2" pintype="passive"/>
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="D20" pin="2" pintype="passive"/>
+      <node ref="D21" pin="2" pintype="passive"/>
+      <node ref="D22" pin="2" pintype="passive"/>
+      <node ref="D23" pin="2" pintype="passive"/>
+      <node ref="D24" pin="2" pintype="passive"/>
+      <node ref="D25" pin="2" pintype="passive"/>
+      <node ref="D26" pin="2" pintype="passive"/>
+      <node ref="D27" pin="2" pintype="passive"/>
+      <node ref="D28" pin="2" pintype="passive"/>
+      <node ref="D29" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="D30" pin="2" pintype="passive"/>
+      <node ref="D31" pin="2" pintype="passive"/>
+      <node ref="D32" pin="2" pintype="passive"/>
+      <node ref="D33" pin="2" pintype="passive"/>
+      <node ref="D34" pin="2" pintype="passive"/>
+      <node ref="D35" pin="2" pintype="passive"/>
+      <node ref="D36" pin="2" pintype="passive"/>
+      <node ref="D37" pin="2" pintype="passive"/>
+      <node ref="D38" pin="2" pintype="passive"/>
+      <node ref="D39" pin="2" pintype="passive"/>
+      <node ref="D4" pin="2" pintype="passive"/>
+      <node ref="D40" pin="2" pintype="passive"/>
+      <node ref="D41" pin="2" pintype="passive"/>
+      <node ref="D42" pin="2" pintype="passive"/>
+      <node ref="D5" pin="2" pintype="passive"/>
+      <node ref="D6" pin="2" pintype="passive"/>
+      <node ref="D7" pin="2" pintype="passive"/>
+      <node ref="D8" pin="2" pintype="passive"/>
+      <node ref="D9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J1" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J2" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J3" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J4" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J5" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J6" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="GND" pintype="passive"/>
+      <node ref="J7" pin="7" pinfunction="DRAIN" pintype="passive"/>
+      <node ref="J8" pin="4" pinfunction="RET" pintype="power_out"/>
+      <node ref="J8" pin="5" pinfunction="RET" pintype="passive"/>
+      <node ref="J8" pin="6" pinfunction="RET" pintype="passive"/>
+      <node ref="J9" pin="4" pinfunction="RET" pintype="passive"/>
+      <node ref="J9" pin="5" pinfunction="RET" pintype="passive"/>
+      <node ref="J9" pin="6" pinfunction="RET" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="U1" pin="101" pinfunction="VSS_EP" pintype="power_in"/>
+      <node ref="U1" pin="23" pinfunction="TESTEN" pintype="input"/>
+      <node ref="U10" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U7" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U8" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U9" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="Y1" pin="2" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="10" name="HOST_SENSE" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="11" name="HOST_VBUS" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="VBUS" pintype="power_out"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="ILIM1" class="Default">
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="ILIM" pintype="output"/>
+    </net>
+    <net code="13" name="ILIM2" class="Default">
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="ILIM" pintype="output"/>
+    </net>
+    <net code="14" name="ILIM3" class="Default">
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="ILIM" pintype="output"/>
+    </net>
+    <net code="15" name="ILIM4" class="Default">
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="ILIM" pintype="output"/>
+    </net>
+    <net code="16" name="ILIM5" class="Default">
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="ILIM" pintype="output"/>
+    </net>
+    <net code="17" name="ILIM6" class="Default">
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="U7" pin="5" pinfunction="ILIM" pintype="output"/>
+    </net>
+    <net code="18" name="P1_D_N" class="Default">
+      <node ref="D12" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="USB2DN_DM1_PRT_DIS_M1" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="P1_D_P" class="Default">
+      <node ref="D11" pin="1" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="USB2DN_DP1_PRT_DIS_P1" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="P1_RX_N" class="Default">
+      <node ref="D10" pin="1" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="USB3DN_RXDM1" pintype="input"/>
+    </net>
+    <net code="21" name="P1_RX_P" class="Default">
+      <node ref="D9" pin="1" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="USB3DN_RXDP1" pintype="input"/>
+    </net>
+    <net code="22" name="P1_TX_IC_N" class="Default">
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="USB3DN_TXDM1" pintype="output"/>
+    </net>
+    <net code="23" name="P1_TX_IC_P" class="Default">
+      <node ref="C102" pin="1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="USB3DN_TXDP1" pintype="output"/>
+    </net>
+    <net code="24" name="P1_TX_N" class="Default">
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="D8" pin="1" pintype="passive"/>
+      <node ref="J2" pin="8" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="25" name="P1_TX_P" class="Default">
+      <node ref="C102" pin="2" pintype="passive"/>
+      <node ref="D7" pin="1" pintype="passive"/>
+      <node ref="J2" pin="9" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="26" name="P1_VBUS" class="Default">
+      <node ref="C51" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="27" name="P2_D_N" class="Default">
+      <node ref="D18" pin="1" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="USB2DN_DM2_PRT_DIS_M2" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="P2_D_P" class="Default">
+      <node ref="D17" pin="1" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="USB2DN_DP2_PRT_DIS_P2" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="P2_RX_N" class="Default">
+      <node ref="D16" pin="1" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="USB3DN_RXDM2" pintype="input"/>
+    </net>
+    <net code="30" name="P2_RX_P" class="Default">
+      <node ref="D15" pin="1" pintype="passive"/>
+      <node ref="J3" pin="6" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="USB3DN_RXDP2" pintype="input"/>
+    </net>
+    <net code="31" name="P2_TX_IC_N" class="Default">
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="USB3DN_TXDM2" pintype="output"/>
+    </net>
+    <net code="32" name="P2_TX_IC_P" class="Default">
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="USB3DN_TXDP2" pintype="output"/>
+    </net>
+    <net code="33" name="P2_TX_N" class="Default">
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="D14" pin="1" pintype="passive"/>
+      <node ref="J3" pin="8" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="34" name="P2_TX_P" class="Default">
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="D13" pin="1" pintype="passive"/>
+      <node ref="J3" pin="9" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="35" name="P2_VBUS" class="Default">
+      <node ref="C52" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="36" name="P3_D_N" class="Default">
+      <node ref="D24" pin="1" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="USB2DN_DM3_PRT_DIS_M3" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="P3_D_P" class="Default">
+      <node ref="D23" pin="1" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="USB2DN_DP3_PRT_DIS_P3" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="P3_RX_N" class="Default">
+      <node ref="D22" pin="1" pintype="passive"/>
+      <node ref="J4" pin="5" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="USB3DN_RXDM3" pintype="input"/>
+    </net>
+    <net code="39" name="P3_RX_P" class="Default">
+      <node ref="D21" pin="1" pintype="passive"/>
+      <node ref="J4" pin="6" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="USB3DN_RXDP3" pintype="input"/>
+    </net>
+    <net code="40" name="P3_TX_IC_N" class="Default">
+      <node ref="C107" pin="1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="USB3DN_TXDM3" pintype="output"/>
+    </net>
+    <net code="41" name="P3_TX_IC_P" class="Default">
+      <node ref="C106" pin="1" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="USB3DN_TXDP3" pintype="output"/>
+    </net>
+    <net code="42" name="P3_TX_N" class="Default">
+      <node ref="C107" pin="2" pintype="passive"/>
+      <node ref="D20" pin="1" pintype="passive"/>
+      <node ref="J4" pin="8" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="43" name="P3_TX_P" class="Default">
+      <node ref="C106" pin="2" pintype="passive"/>
+      <node ref="D19" pin="1" pintype="passive"/>
+      <node ref="J4" pin="9" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="44" name="P3_VBUS" class="Default">
+      <node ref="C53" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="45" name="P4_D_N" class="Default">
+      <node ref="D30" pin="1" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="USB2DN_DM4_PRT_DIS_M4" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="P4_D_P" class="Default">
+      <node ref="D29" pin="1" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="USB2DN_DP4_PRT_DIS_P4" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="P4_RX_N" class="Default">
+      <node ref="D28" pin="1" pintype="passive"/>
+      <node ref="J5" pin="5" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="USB3DN_RXDM4" pintype="input"/>
+    </net>
+    <net code="48" name="P4_RX_P" class="Default">
+      <node ref="D27" pin="1" pintype="passive"/>
+      <node ref="J5" pin="6" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="USB3DN_RXDP4" pintype="input"/>
+    </net>
+    <net code="49" name="P4_TX_IC_N" class="Default">
+      <node ref="C109" pin="1" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="USB3DN_TXDM4" pintype="output"/>
+    </net>
+    <net code="50" name="P4_TX_IC_P" class="Default">
+      <node ref="C108" pin="1" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="USB3DN_TXDP4" pintype="output"/>
+    </net>
+    <net code="51" name="P4_TX_N" class="Default">
+      <node ref="C109" pin="2" pintype="passive"/>
+      <node ref="D26" pin="1" pintype="passive"/>
+      <node ref="J5" pin="8" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="52" name="P4_TX_P" class="Default">
+      <node ref="C108" pin="2" pintype="passive"/>
+      <node ref="D25" pin="1" pintype="passive"/>
+      <node ref="J5" pin="9" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="53" name="P4_VBUS" class="Default">
+      <node ref="C54" pin="1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="54" name="P5_D_N" class="Default">
+      <node ref="D36" pin="1" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="USB2DN_DM5_PRT_DIS_M5" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="P5_D_P" class="Default">
+      <node ref="D35" pin="1" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="USB2DN_DP5_PRT_DIS_P5" pintype="bidirectional"/>
+    </net>
+    <net code="56" name="P5_RX_N" class="Default">
+      <node ref="D34" pin="1" pintype="passive"/>
+      <node ref="J6" pin="5" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="49" pinfunction="USB3DN_RXDM5" pintype="input"/>
+    </net>
+    <net code="57" name="P5_RX_P" class="Default">
+      <node ref="D33" pin="1" pintype="passive"/>
+      <node ref="J6" pin="6" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="USB3DN_RXDP5" pintype="input"/>
+    </net>
+    <net code="58" name="P5_TX_IC_N" class="Default">
+      <node ref="C111" pin="1" pintype="passive"/>
+      <node ref="U1" pin="46" pinfunction="USB3DN_TXDM5" pintype="output"/>
+    </net>
+    <net code="59" name="P5_TX_IC_P" class="Default">
+      <node ref="C110" pin="1" pintype="passive"/>
+      <node ref="U1" pin="45" pinfunction="USB3DN_TXDP5" pintype="output"/>
+    </net>
+    <net code="60" name="P5_TX_N" class="Default">
+      <node ref="C111" pin="2" pintype="passive"/>
+      <node ref="D32" pin="1" pintype="passive"/>
+      <node ref="J6" pin="8" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="61" name="P5_TX_P" class="Default">
+      <node ref="C110" pin="2" pintype="passive"/>
+      <node ref="D31" pin="1" pintype="passive"/>
+      <node ref="J6" pin="9" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="62" name="P5_VBUS" class="Default">
+      <node ref="C55" pin="1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="63" name="P6_D_N" class="Default">
+      <node ref="D42" pin="1" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="87" pinfunction="USB2DN_DM6_PRT_DIS_M6" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="P6_D_P" class="Default">
+      <node ref="D41" pin="1" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="86" pinfunction="USB2DN_DP6_PRT_DIS_P6" pintype="bidirectional"/>
+    </net>
+    <net code="65" name="P6_RX_N" class="Default">
+      <node ref="D40" pin="1" pintype="passive"/>
+      <node ref="J7" pin="5" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="92" pinfunction="USB3DN_RXDM6" pintype="input"/>
+    </net>
+    <net code="66" name="P6_RX_P" class="Default">
+      <node ref="D39" pin="1" pintype="passive"/>
+      <node ref="J7" pin="6" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="91" pinfunction="USB3DN_RXDP6" pintype="input"/>
+    </net>
+    <net code="67" name="P6_TX_IC_N" class="Default">
+      <node ref="C113" pin="1" pintype="passive"/>
+      <node ref="U1" pin="89" pinfunction="USB3DN_TXDM6" pintype="output"/>
+    </net>
+    <net code="68" name="P6_TX_IC_P" class="Default">
+      <node ref="C112" pin="1" pintype="passive"/>
+      <node ref="U1" pin="88" pinfunction="USB3DN_TXDP6" pintype="output"/>
+    </net>
+    <net code="69" name="P6_TX_N" class="Default">
+      <node ref="C113" pin="2" pintype="passive"/>
+      <node ref="D38" pin="1" pintype="passive"/>
+      <node ref="J7" pin="8" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="70" name="P6_TX_P" class="Default">
+      <node ref="C112" pin="2" pintype="passive"/>
+      <node ref="D37" pin="1" pintype="passive"/>
+      <node ref="J7" pin="9" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="71" name="P6_VBUS" class="Default">
+      <node ref="C56" pin="1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="VBUS" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="OUT" pintype="power_out"/>
+    </net>
+    <net code="72" name="PORT5V" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="C45" pin="1" pintype="passive"/>
+      <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="5V" pintype="power_out"/>
+      <node ref="J8" pin="2" pinfunction="5V" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="5V" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="IN" pintype="power_in"/>
+      <node ref="U7" pin="1" pinfunction="IN" pintype="power_in"/>
+    </net>
+    <net code="73" name="PRT_CTL1" class="Default">
+      <node ref="U1" pin="70" pinfunction="PRT_CTL1_GPIO17" pintype="bidirectional"/>
+      <node ref="U2" pin="3" pinfunction="EN" pintype="input"/>
+      <node ref="U2" pin="4" pinfunction="FAULT_N" pintype="open_collector"/>
+    </net>
+    <net code="74" name="PRT_CTL2" class="Default">
+      <node ref="U1" pin="62" pinfunction="PRT_CTL2_GPIO18" pintype="bidirectional"/>
+      <node ref="U3" pin="3" pinfunction="EN" pintype="input"/>
+      <node ref="U3" pin="4" pinfunction="FAULT_N" pintype="open_collector"/>
+    </net>
+    <net code="75" name="PRT_CTL3" class="Default">
+      <node ref="U1" pin="58" pinfunction="PRT_CTL3_GPIO19" pintype="bidirectional"/>
+      <node ref="U4" pin="3" pinfunction="EN" pintype="input"/>
+      <node ref="U4" pin="4" pinfunction="FAULT_N" pintype="open_collector"/>
+    </net>
+    <net code="76" name="PRT_CTL4" class="Default">
+      <node ref="U1" pin="57" pinfunction="PRT_CTL4_GANG_PWR_GPIO20" pintype="bidirectional"/>
+      <node ref="U5" pin="3" pinfunction="EN" pintype="input"/>
+      <node ref="U5" pin="4" pinfunction="FAULT_N" pintype="open_collector"/>
+    </net>
+    <net code="77" name="PRT_CTL5" class="Default">
+      <node ref="U1" pin="52" pinfunction="PRT_CTL5_GPIO21" pintype="bidirectional"/>
+      <node ref="U6" pin="3" pinfunction="EN" pintype="input"/>
+      <node ref="U6" pin="4" pinfunction="FAULT_N" pintype="open_collector"/>
+    </net>
+    <net code="78" name="PRT_CTL6" class="Default">
+      <node ref="U1" pin="51" pinfunction="PRT_CTL6_GPIO22" pintype="bidirectional"/>
+      <node ref="U7" pin="3" pinfunction="EN" pintype="input"/>
+      <node ref="U7" pin="4" pinfunction="FAULT_N" pintype="open_collector"/>
+    </net>
+    <net code="79" name="RBIAS" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="RBIAS" pintype="passive"/>
+    </net>
+    <net code="80" name="REF25" class="Default">
+      <node ref="U1" pin="3" pinfunction="XTALI_CLKIN" pintype="input"/>
+      <node ref="Y1" pin="3" pinfunction="OUT" pintype="output"/>
+    </net>
+    <net code="81" name="RESET_N" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="RESET_N" pintype="input"/>
+      <node ref="U8" pin="1" pinfunction="RESET_N" pintype="open_collector"/>
+      <node ref="U9" pin="1" pinfunction="RESET_N" pintype="open_collector"/>
+    </net>
+    <net code="82" name="SHIELD0" class="Default">
+      <node ref="C60" pin="1" pintype="passive"/>
+      <node ref="J1" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+    </net>
+    <net code="83" name="SHIELD1" class="Default">
+      <node ref="C61" pin="1" pintype="passive"/>
+      <node ref="J2" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+    </net>
+    <net code="84" name="SHIELD2" class="Default">
+      <node ref="C62" pin="1" pintype="passive"/>
+      <node ref="J3" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+    </net>
+    <net code="85" name="SHIELD3" class="Default">
+      <node ref="C63" pin="1" pintype="passive"/>
+      <node ref="J4" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+    </net>
+    <net code="86" name="SHIELD4" class="Default">
+      <node ref="C64" pin="1" pintype="passive"/>
+      <node ref="J5" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+    </net>
+    <net code="87" name="SHIELD5" class="Default">
+      <node ref="C65" pin="1" pintype="passive"/>
+      <node ref="J6" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+    </net>
+    <net code="88" name="SHIELD6" class="Default">
+      <node ref="C66" pin="1" pintype="passive"/>
+      <node ref="J7" pin="10" pinfunction="SHELL" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+    </net>
+    <net code="89" name="UP_D_N" class="Default">
+      <node ref="D6" pin="1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="D-" pintype="passive"/>
+      <node ref="U1" pin="95" pinfunction="USB2UP_DM" pintype="bidirectional"/>
+    </net>
+    <net code="90" name="UP_D_P" class="Default">
+      <node ref="D5" pin="1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="D+" pintype="passive"/>
+      <node ref="U1" pin="94" pinfunction="USB2UP_DP" pintype="bidirectional"/>
+    </net>
+    <net code="91" name="UP_RX_N" class="Default">
+      <node ref="D4" pin="1" pintype="passive"/>
+      <node ref="J1" pin="9" pinfunction="RX+" pintype="passive"/>
+      <node ref="U1" pin="100" pinfunction="USB3UP_RXDM" pintype="input"/>
+    </net>
+    <net code="92" name="UP_RX_P" class="Default">
+      <node ref="D3" pin="1" pintype="passive"/>
+      <node ref="J1" pin="8" pinfunction="RX-" pintype="passive"/>
+      <node ref="U1" pin="99" pinfunction="USB3UP_RXDP" pintype="input"/>
+    </net>
+    <net code="93" name="UP_TX_IC_N" class="Default">
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="U1" pin="97" pinfunction="USB3UP_TXDM" pintype="output"/>
+    </net>
+    <net code="94" name="UP_TX_IC_P" class="Default">
+      <node ref="C100" pin="1" pintype="passive"/>
+      <node ref="U1" pin="96" pinfunction="USB3UP_TXDP" pintype="output"/>
+    </net>
+    <net code="95" name="UP_TX_N" class="Default">
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="TX+" pintype="passive"/>
+    </net>
+    <net code="96" name="UP_TX_P" class="Default">
+      <node ref="C100" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="TX-" pintype="passive"/>
+    </net>
+    <net code="97" name="VBUS_DET" class="Default">
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="VBUS_DET" pintype="input"/>
+      <node ref="U10" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+    <net code="98" name="VDD12" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="1V2" pintype="power_out"/>
+      <node ref="J9" pin="2" pinfunction="1V2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="17" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="26" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="32" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="39" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="47" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="59" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="78" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="83" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="90" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U1" pin="98" pinfunction="VDD12" pintype="power_in"/>
+      <node ref="U8" pin="5" pinfunction="SENSE" pintype="input"/>
+    </net>
+    <net code="99" name="VDD33" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J9" pin="3" pinfunction="3V3" pintype="power_out"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="27" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="42" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="5" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="54" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="64" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="72" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U1" pin="93" pinfunction="VDD33" pintype="power_in"/>
+      <node ref="U10" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U8" pin="3" pinfunction="MR_N" pintype="input"/>
+      <node ref="U8" pin="6" pinfunction="VDD" pintype="power_in"/>
+      <node ref="U9" pin="3" pinfunction="MR_N" pintype="input"/>
+      <node ref="U9" pin="5" pinfunction="SENSE" pintype="input"/>
+      <node ref="U9" pin="6" pinfunction="VDD" pintype="power_in"/>
+      <node ref="Y1" pin="1" pinfunction="OE" pintype="input"/>
+      <node ref="Y1" pin="4" pinfunction="VDD" pintype="power_in"/>
+    </net>
+    <net code="100" name="unconnected-(U1-FLEX_STATE-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="FLEX_STATE" pintype="output+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U1-GPIO69-Pad69)" class="Default">
+      <node ref="U1" pin="69" pinfunction="GPIO69" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U1-HOST_TYPE0_GPIO23-Pad53)" class="Default">
+      <node ref="U1" pin="53" pinfunction="HOST_TYPE0_GPIO23" pintype="output+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U1-HOST_TYPE1_GPIO67-Pad55)" class="Default">
+      <node ref="U1" pin="55" pinfunction="HOST_TYPE1_GPIO67" pintype="output+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U1-NC-Pad79)" class="Default">
+      <node ref="U1" pin="79" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U1-NC-Pad80)" class="Default">
+      <node ref="U1" pin="80" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U1-NC-Pad81)" class="Default">
+      <node ref="U1" pin="81" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U1-NC-Pad82)" class="Default">
+      <node ref="U1" pin="82" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(U1-NC-Pad84)" class="Default">
+      <node ref="U1" pin="84" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="109" name="unconnected-(U1-NC-Pad85)" class="Default">
+      <node ref="U1" pin="85" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="110" name="unconnected-(U1-SMBCLK_GPIO8-Pad75)" class="Default">
+      <node ref="U1" pin="75" pinfunction="SMBCLK_GPIO8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="111" name="unconnected-(U1-SMBDATA_GPIO6-Pad74)" class="Default">
+      <node ref="U1" pin="74" pinfunction="SMBDATA_GPIO6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="112" name="unconnected-(U1-SPEED_IND1_BC_IND1_GPIO70-Pad63)" class="Default">
+      <node ref="U1" pin="63" pinfunction="SPEED_IND1_BC_IND1_GPIO70" pintype="output+no_connect"/>
+    </net>
+    <net code="113" name="unconnected-(U1-SPEED_IND2_BC_IND2_GPIO71-Pad61)" class="Default">
+      <node ref="U1" pin="61" pinfunction="SPEED_IND2_BC_IND2_GPIO71" pintype="output+no_connect"/>
+    </net>
+    <net code="114" name="unconnected-(U1-SPEED_IND3_BC_IND3_GPIO2-Pad56)" class="Default">
+      <node ref="U1" pin="56" pinfunction="SPEED_IND3_BC_IND3_GPIO2" pintype="output+no_connect"/>
+    </net>
+    <net code="115" name="unconnected-(U1-SPEED_IND4_BC_IND4_GPIO3-Pad60)" class="Default">
+      <node ref="U1" pin="60" pinfunction="SPEED_IND4_BC_IND4_GPIO3" pintype="output+no_connect"/>
+    </net>
+    <net code="116" name="unconnected-(U1-SPEED_IND5_BC_IND5_GPIO65-Pad50)" class="Default">
+      <node ref="U1" pin="50" pinfunction="SPEED_IND5_BC_IND5_GPIO65" pintype="output+no_connect"/>
+    </net>
+    <net code="117" name="unconnected-(U1-SPEED_IND6_BC_IND6_GPIO66-Pad71)" class="Default">
+      <node ref="U1" pin="71" pinfunction="SPEED_IND6_BC_IND6_GPIO66" pintype="output+no_connect"/>
+    </net>
+    <net code="118" name="unconnected-(U1-SUSP_IND_GPIO68-Pad77)" class="Default">
+      <node ref="U1" pin="77" pinfunction="SUSP_IND_GPIO68" pintype="output+no_connect"/>
+    </net>
+    <net code="119" name="unconnected-(U1-XTALO-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="XTALO" pintype="output+no_connect"/>
+    </net>
+    <net code="120" name="unconnected-(U8-CT-Pad4)" class="Default">
+      <node ref="U8" pin="4" pinfunction="CT" pintype="passive+no_connect"/>
+    </net>
+    <net code="121" name="unconnected-(U9-CT-Pad4)" class="Default">
+      <node ref="U9" pin="4" pinfunction="CT" pintype="passive+no_connect"/>
+    </net>
+    <net code="122" name="unconnected-(U10-NC-Pad1)" class="Default">
+      <node ref="U10" pin="1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

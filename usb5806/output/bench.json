@@ -1,0 +1,231 @@
+{
+  "scope": "All inputs synthetic. Script has no hardware access.",
+  "baseline": {
+    "v12_V": 1.2,
+    "v33_V": 3.3,
+    "v12_delay_us": -120,
+    "t12_us": 170,
+    "t33_us": 220,
+    "vdet_early": false,
+    "reset_hold_us": 12000,
+    "release_before_good": false,
+    "clk_ready": true,
+    "ppm": 25,
+    "jitter_ps": 50,
+    "duty": 50,
+    "strap_hold_us": 2000,
+    "config2": false,
+    "smb_pulls": false,
+    "host_attach": false,
+    "custom_image": false,
+    "vbus_present": true,
+    "pid_hs": "2806",
+    "pid_ss": "5806",
+    "ss_path": true,
+    "pid_hfc": "2840",
+    "observed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "triage": [
+    {
+      "change": {},
+      "result": "continue_to_electrical_lab"
+    },
+    {
+      "change": {
+        "v12_V": 1.4
+      },
+      "result": "rail_out_of_window"
+    },
+    {
+      "change": {
+        "v33_V": 3.09
+      },
+      "result": "rail_out_of_window"
+    },
+    {
+      "change": {
+        "v12_delay_us": 200
+      },
+      "result": "supply_order"
+    },
+    {
+      "change": {
+        "vdet_early": true
+      },
+      "result": "supply_order"
+    },
+    {
+      "change": {
+        "t12_us": 450
+      },
+      "result": "rise_time"
+    },
+    {
+      "change": {
+        "reset_hold_us": 3
+      },
+      "result": "reset"
+    },
+    {
+      "change": {
+        "clk_ready": false
+      },
+      "result": "reference_clock"
+    },
+    {
+      "change": {
+        "jitter_ps": 102
+      },
+      "result": "reference_clock"
+    },
+    {
+      "change": {
+        "ppm": 81
+      },
+      "result": "reference_clock"
+    },
+    {
+      "change": {
+        "strap_hold_us": 900
+      },
+      "result": "strap_window"
+    },
+    {
+      "change": {
+        "config2": true,
+        "smb_pulls": true
+      },
+      "result": "check_soc_cfg"
+    },
+    {
+      "change": {
+        "vbus_present": false
+      },
+      "result": "await_host"
+    },
+    {
+      "change": {
+        "pid_ss": null
+      },
+      "result": "inspect_superspeed"
+    },
+    {
+      "change": {
+        "ss_path": false,
+        "pid_ss": null
+      },
+      "result": "usb2_only_fixture"
+    },
+    {
+      "change": {
+        "pid_hs": "2805",
+        "pid_ss": "5805"
+      },
+      "result": "check_port_disable_or_pid_override"
+    },
+    {
+      "change": {
+        "custom_image": true,
+        "pid_hs": "2805"
+      },
+      "result": "review_descriptor_overrides"
+    },
+    {
+      "change": {
+        "pid_hfc": null
+      },
+      "result": "check_hfc"
+    },
+    {
+      "change": {
+        "observed": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "result": "isolate_socket_path"
+    }
+  ],
+  "overcurrent": [
+    {
+      "prt_low_ms": [
+        [
+          2,
+          8
+        ]
+      ],
+      "result": "no_event_in_model"
+    },
+    {
+      "prt_low_ms": [
+        [
+          22,
+          28
+        ]
+      ],
+      "result": "continuous_low"
+    },
+    {
+      "prt_low_ms": [
+        [
+          2,
+          17
+        ]
+      ],
+      "result": "continuous_low"
+    },
+    {
+      "prt_low_ms": [
+        [
+          23,
+          24
+        ]
+      ],
+      "result": "no_event_in_model"
+    },
+    {
+      "prt_low_ms": [
+        [
+          22,
+          23
+        ],
+        [
+          34,
+          35
+        ]
+      ],
+      "result": "double_pulse"
+    },
+    {
+      "prt_low_ms": [
+        [
+          22,
+          23
+        ],
+        [
+          46,
+          47
+        ]
+      ],
+      "result": "no_event_in_model"
+    }
+  ],
+  "timers_ms": {
+    "start_lockout": 10,
+    "minimum_low": 5,
+    "rolling_window": 20
+  },
+  "note": "Approximate sampled input model, gaps measured from trailing to leading edge. The switch fault filter and the hub sampling clock are not modeled. Check boundary cases on actual silicon.",
+  "electrically_tested": false,
+  "release": false
+}

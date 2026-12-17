@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+root=$(dirname "$(realpath "$0")")
+runtime="${HUB_PY:-python3}"
+if [ -z "${HUB_PY:-}" ] && [ -x "$root/../Tools/xiaotian_workflow/.venv/bin/python" ]; then
+    runtime="$root/../Tools/xiaotian_workflow/.venv/bin/python"
+fi
+exec "$runtime" -IB "$root/usb5806/hub.py" "$@"

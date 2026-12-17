@@ -1,0 +1,347 @@
+{
+  "convergence": [
+    {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.01,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 89.488,
+      "Codd_pF_m": 132.3532,
+      "Cair_pF_m": 41.9906,
+      "delay_ps_mm": 5.922
+    },
+    {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.006,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 89.881,
+      "Codd_pF_m": 131.7486,
+      "Cair_pF_m": 41.8157,
+      "delay_ps_mm": 5.9208
+    },
+    {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 90.064,
+      "Codd_pF_m": 131.4736,
+      "Cair_pF_m": 41.7325,
+      "delay_ps_mm": 5.9205
+    },
+    {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.0025,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 90.189,
+      "Codd_pF_m": 131.2859,
+      "Cair_pF_m": 41.6765,
+      "delay_ps_mm": 5.9203
+    },
+    {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.0016,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 90.254,
+      "Codd_pF_m": 131.1877,
+      "Cair_pF_m": 41.6477,
+      "delay_ps_mm": 5.9201
+    }
+  ],
+  "scenarios": {
+    "nominal": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 90.064,
+      "Codd_pF_m": 131.4736,
+      "Cair_pF_m": 41.7325,
+      "delay_ps_mm": 5.9205
+    },
+    "limit_near": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 1.55
+      },
+      "Zdiff_ohm": 90.086,
+      "Codd_pF_m": 131.463,
+      "Cair_pF_m": 41.716,
+      "delay_ps_mm": 5.9215
+    },
+    "limit_far": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 4.0
+      },
+      "Zdiff_ohm": 90.061,
+      "Codd_pF_m": 131.4751,
+      "Cair_pF_m": 41.7349,
+      "delay_ps_mm": 5.9204
+    },
+    "no_mask": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 97.388,
+      "Codd_pF_m": 112.4445,
+      "Cair_pF_m": 41.7323,
+      "delay_ps_mm": 5.4754
+    },
+    "narrow": {
+      "params": {
+        "w": 0.145,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 94.81,
+      "Codd_pF_m": 124.8097,
+      "Cair_pF_m": 39.67,
+      "delay_ps_mm": 5.9166
+    },
+    "wide": {
+      "params": {
+        "w": 0.175,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 85.699,
+      "Codd_pF_m": 138.2605,
+      "Cair_pF_m": 43.8298,
+      "delay_ps_mm": 5.9244
+    },
+    "thin_dielectric": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.09,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 85.626,
+      "Codd_pF_m": 139.1055,
+      "Cair_pF_m": 43.6378,
+      "delay_ps_mm": 5.9555
+    },
+    "thick_dielectric": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.11,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 94.03,
+      "Codd_pF_m": 125.2713,
+      "Cair_pF_m": 40.1824,
+      "delay_ps_mm": 5.8896
+    },
+    "low_Dk": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 3.8,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 92.566,
+      "Codd_pF_m": 124.4628,
+      "Cair_pF_m": 41.7325,
+      "delay_ps_mm": 5.7605
+    },
+    "high_Dk": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.4,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.4,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 87.763,
+      "Codd_pF_m": 138.4591,
+      "Cair_pF_m": 41.7325,
+      "delay_ps_mm": 6.0758
+    },
+    "tight": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.36,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 87.839,
+      "Codd_pF_m": 134.4288,
+      "Cair_pF_m": 42.9097,
+      "delay_ps_mm": 5.904
+    },
+    "spread": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.44,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 91.646,
+      "Codd_pF_m": 129.5601,
+      "Cair_pF_m": 40.8999,
+      "delay_ps_mm": 5.9368
+    },
+    "stress_low_Z": {
+      "params": {
+        "w": 0.175,
+        "pitch": 0.4,
+        "h": 0.09,
+        "t": 0.04,
+        "er": 4.4,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 78.12,
+      "Codd_pF_m": 156.7078,
+      "Cair_pF_m": 46.537,
+      "delay_ps_mm": 6.121
+    },
+    "stress_high_Z": {
+      "params": {
+        "w": 0.145,
+        "pitch": 0.4,
+        "h": 0.11,
+        "t": 0.03,
+        "er": 3.8,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 103.437,
+      "Codd_pF_m": 110.6463,
+      "Cair_pF_m": 37.5951,
+      "delay_ps_mm": 5.7225
+    },
+    "uncoupled_contact_screen": {
+      "params": {
+        "w": 0.16,
+        "pitch": 0.84,
+        "h": 0.1,
+        "t": 0.035,
+        "er": 4.1,
+        "m": 0.012,
+        "mr": 3.5,
+        "dx": 0.004,
+        "extent": 2.5
+      },
+      "Zdiff_ohm": 96.434,
+      "Codd_pF_m": 125.1518,
+      "Cair_pF_m": 38.2406,
+      "delay_ps_mm": 6.0344
+    }
+  },
+  "assumptions": "2D odd mode, rectangular trace, uniform filled mask, no roughness, dispersion, discontinuities or losses. Stress cases are hypotheses, not fab tolerances."
+}

@@ -1,0 +1,26 @@
+{
+  "table_page": 9,
+  "DS00002236E_vs_DS00003173D": {
+    "pin_name_matches": 100,
+    "reset_matches": 100
+  },
+  "DS00002236C_vs_DS00002236E": {
+    "primary_matches": 100,
+    "reset_matches": 100,
+    "changed_aliases": {
+      "21": {
+        "old": "FLEX_CMD/GPIO10",
+        "current": "FLEX_CMD"
+      },
+      "22": {
+        "old": "FLEX_STATE/GPIO72",
+        "current": "FLEX_STATE"
+      },
+      "24": {
+        "old": "VBUS_DET/GPIO16",
+        "current": "VBUS_DET"
+      }
+    },
+    "revision_history_page": 57
+  }
+}

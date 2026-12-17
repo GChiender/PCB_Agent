@@ -1,0 +1,133 @@
+{
+  "windows": false,
+  "steps": [
+    {
+      "step": "evidence",
+      "seconds": 1.12,
+      "accepted": true,
+      "details": {
+        "variant": "USB5806/KD",
+        "pins_csv_sha256": "ead2e823ad88c674dbc8c624c9a10390398b8654d6309876e070e1d931b66ff4",
+        "sources": 22,
+        "cli": "9.0.9",
+        "langgraph": "1.3.2",
+        "reference_study": true
+      }
+    },
+    {
+      "step": "local",
+      "seconds": 0.131,
+      "accepted": true,
+      "details": {
+        "reference": {
+          "system": "Linux",
+          "python": "3.12.14",
+          "parts": 156,
+          "nets": 99,
+          "pairs": 21,
+          "vias": 253,
+          "segments": 1040
+        },
+        "peer": {
+          "system": "Linux",
+          "python": "3.12.14",
+          "parts": 156,
+          "nets": 99,
+          "pairs": 21,
+          "vias": 253,
+          "segments": 1040
+        },
+        "remote_windows": false,
+        "matched_before_fill": 23
+      }
+    },
+    {
+      "step": "native",
+      "seconds": 2.395,
+      "accepted": true,
+      "details": {
+        "erc": 0,
+        "drc": 0,
+        "opens": 0,
+        "parity": 0
+      }
+    },
+    {
+      "step": "connectivity",
+      "seconds": 0.851,
+      "accepted": true,
+      "details": {
+        "parts": 156,
+        "pins": 504,
+        "nets": 99,
+        "unconnected_markers": 23,
+        "drc": 0,
+        "erc": 0,
+        "parity": 0,
+        "unrouted": 0,
+        "exclusions": 0,
+        "ignored_drc_rules": 0,
+        "version": "9.0.9-9.0.9~ubuntu22.04.1",
+        "spacing_reviews": 74,
+        "pairs": 21,
+        "vias": 253
+      }
+    },
+    {
+      "step": "power_and_si",
+      "seconds": 14.856,
+      "accepted": true,
+      "details": {
+        "nominal_diff_ohm": 90.254,
+        "min_port_condition_V": 4.90679,
+        "ngspice": "ngspice-36",
+        "dc_cases": 16,
+        "startup_cases": 12,
+        "synthetic_troubleshooting": 25,
+        "verified_in_silicon": false
+      }
+    },
+    {
+      "step": "assembly",
+      "seconds": 21.372,
+      "accepted": true,
+      "details": {
+        "engine": "FreeCAD 1.1.4",
+        "components": 152,
+        "bodies": 787,
+        "plated_tails_verified": 101,
+        "proxy_collisions": 0,
+        "release": false
+      }
+    },
+    {
+      "step": "counterexamples",
+      "seconds": 7.568,
+      "accepted": true,
+      "details": {
+        "readback_and_fixtures": 35,
+        "disposable_KiCad_projects": 4
+      }
+    },
+    {
+      "step": "review",
+      "seconds": 0.005,
+      "accepted": true,
+      "details": {
+        "fabrication": false,
+        "awaiting": [
+          "part identity and revisions",
+          "vendor geometry and assembly review",
+          "stackup, loss, differential impedance and EMC",
+          "power, reset and load validation",
+          "independent schematic and layout approval",
+          "USB bench compliance"
+        ]
+      }
+    }
+  ],
+  "failed": "",
+  "status": "STUDY_COMPLETE_ONLY",
+  "utc": "2026-12-17T11:56:49+00:00",
+  "release": false
+}

@@ -1,0 +1,18 @@
+{
+  "cli": "9.0.9",
+  "unpacked_files": 37,
+  "erc": 0,
+  "drc_before": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "exported_step": true,
+  "drc_after": {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0
+  },
+  "geometry_matches": true,
+  "same_netlist_ignoring_date_and_path": true
+}

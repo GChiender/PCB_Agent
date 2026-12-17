@@ -1,0 +1,135 @@
+{
+  "hub": {
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/00002236E.pdf",
+    "sha256": "f1b157f01cb145694fab0d13c7e47de9646391ddec435f6f54d783f9669ca347",
+    "bytes": 2747907,
+    "pages": 62
+  },
+  "ds": {
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/00002236C.pdf",
+    "sha256": "64126f268ea4492af31580e5c36ae9a8b4b95f7abd49b8eaf98f41711bed30ee",
+    "bytes": 813946,
+    "pages": 59
+  },
+  "dsc": {
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB5806C-Data-Sheet-DS00003173.pdf",
+    "sha256": "a3927a430d5b96b49c5a3a3b889efc6803b73dd9feac2d0effd88d294dd331d7",
+    "bytes": 910918,
+    "pages": 60
+  },
+  "err": {
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB58xx-USB59xx-Errata-DS80000720B.pdf",
+    "sha256": "478ab405d7c79bffed9e37e9c94ac668685a69335f161a3fbc608c6a3819d87c",
+    "bytes": 120204,
+    "pages": 6
+  },
+  "errc": {
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/Errata/800001003A.pdf",
+    "sha256": "dec2e44fdb6315857c126e6be75e633337c8512deb43404c54de1aaee6b44514",
+    "bytes": 222370,
+    "pages": 6
+  },
+  "checkc": {
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5806C-HW-Design-Checklist-00004190.pdf",
+    "sha256": "02e2ff864d027e6a086fdef077173d81e4ad50bbe1dafdec638133a665a97fdb",
+    "bytes": 978841,
+    "pages": 30
+  },
+  "evb": {
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5806-sch.PDF",
+    "sha256": "62b394419d5ef525e1608ed9147a0ac4e96ce7b6ac025592da021050b42d1674",
+    "bytes": 1382312,
+    "pages": 4
+  },
+  "evba": {
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5806_A1-sch.pdf",
+    "sha256": "ebda6540a1495dd5b5fe7293b783d594f5c621a060a23d38f8d7c491ca190ef6",
+    "bytes": 2093168,
+    "pages": 4
+  },
+  "guide": {
+    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/50002543A.pdf",
+    "sha256": "4e61ce31d526ad0de1c2bb95d615b7a341d5d1c2ba3704f85b3c5f7d9a9890f6",
+    "bytes": 2650660,
+    "pages": 33
+  },
+  "layout": {
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ApplicationNotes/ApplicationNotes/AN26.2-Application-Note-DS00001876.pdf",
+    "sha256": "d7b713462749e38ab82b22b74623d62a4200a686a5db8411664b6f989e4664e9",
+    "bytes": 3644619,
+    "pages": 26
+  },
+  "typea": {
+    "url": "https://asset.conrad.com/media10/add/160267/c1/-/en/002448942CD00/shema-spajanja-2448942-zenski-konektor-molex-mol-micro-solutions-483930003-300-molex-sadrzaj-300-st.pdf",
+    "sha256": "44900c764c2eb7dd1ba232f7b34392c6b3b5ee090f0a5af2673daf98523168de",
+    "bytes": 264437,
+    "pages": 1
+  },
+  "wu": {
+    "url": "https://285624.selcdn.ru/syms1/iblock/a86/a86f879e863bd9198f79a11d606a099a/ad6002106124b05a4e716978929e5675.pdf",
+    "sha256": "5cfa1c31dc1c4c3a33f2dd7c6296ed564499e352cb27fa7bed46b7128dff5459",
+    "bytes": 1701866,
+    "pages": 3
+  },
+  "scn": {
+    "url": "https://www.jst.com/wp-content/uploads/2021/09/eSCN-new.pdf",
+    "sha256": "3e3de4084cdd860e1047d9af2011bf6a01674636d0e5131bd5c90700b2ad0690",
+    "bytes": 377634,
+    "pages": 2
+  },
+  "switch": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+    "bytes": 2470936,
+    "pages": 46
+  },
+  "tvs": {
+    "url": "https://www.ti.com/lit/ds/symlink/tpd1e05u06.pdf",
+    "sha256": "798ab5d3cf58d18abb1de446de304b402e794f10dbdba0d04bc40ea256002df8",
+    "bytes": 2800803,
+    "pages": 39
+  },
+  "reset": {
+    "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83",
+    "bytes": 2044617,
+    "pages": 39
+  },
+  "trigger": {
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "sha256": "008258178704e94bd61b81ca2bf082cc16c0ba765e1afaab6a1019812e1b27b9",
+    "bytes": 3016224,
+    "pages": 53
+  },
+  "xo": {
+    "url": "https://abracon.com/Oscillators/ASEseries.pdf",
+    "sha256": "5f5a3070e85cac34ace32dc6dfbec8066f5b09e63e19ca7084fb208296e261f1",
+    "bytes": 406886,
+    "pages": 6
+  },
+  "route2015": {
+    "url": "https://archive.fosdem.org/2015/schedule/event/pcb_routing/attachments/slides/796/export/events/attachments/pcb_routing/slides/796/fosdem_router.pdf",
+    "sha256": "544afe7a6f0d85607890994c4a8c7b14f9d0811a3b175fccbb76322c477b6f8c",
+    "bytes": 2454478,
+    "pages": 33
+  },
+  "wire2025": {
+    "url": "https://archive.fosdem.org/2025/events/attachments/fosdem-2025-4612-wireviz-beautiful-wiring-documentation/slides/238858/WireViz_-_D7i0noH.pdf",
+    "sha256": "cdb81603bc02537044d13a8dd162bd8a6df3f999319d6f3e1edadbddb5c17591",
+    "bytes": 11967583,
+    "pages": 94
+  },
+  "options": {
+    "url": "https://ww1.microchip.com/downloads/en/AppNotes/AN2316-Configuration-Options-for-USB58xx-and-USB59xx-Application-Note-00002316B.pdf",
+    "sha256": "3e6527a4f9497d9baa7fa35603d55446bd54eac8e9c2172c3314b4597e5545c2",
+    "bytes": 1808041,
+    "pages": 166
+  },
+  "wurev": {
+    "url": "https://www.allelcoelec.com/datasheets.cf/692221030100.pdf",
+    "sha256": "4286d859a633ee835a31f418d203988046e3c0782131dcd59d082a1ebc4adb8d",
+    "bytes": 469896,
+    "pages": 7,
+    "manufacturer_url": "https://www.we-online.com/components/products/datasheet/692221030100.pdf"
+  }
+}

@@ -1,0 +1,12 @@
+(footprint "Mount_M3"
+ (version 20241229) (generator "HubLab")
+ (layer "F.Cu")
+ (property "Reference" "REF**" (at 0 0 0) (layer "F.Fab")  (uuid "e5ddeced-c970-5df8-9d5b-e1c26cb8ec92") (effects (font (size 0.8 0.8) (thickness 0.128)) ))
+ (property "Value" "Mount_M3" (at 0 4.6 0) (layer "F.Fab") (hide yes) (uuid "4cc0554d-0e8b-58f1-a663-6c8da233b7f0") (effects (font (size 0.8 0.8) (thickness 0.128)) ))
+ (attr through_hole)
+ (fp_rect (start -3.6 -3.6) (end 3.6 3.6) (stroke (width 0.08) (type default)) (fill no) (layer "F.Fab") (uuid "e14c3ab3-b275-56a5-b5dd-e208a51dcd8d"))
+ (fp_rect (start -3.75 -3.75) (end 3.75 3.75) (stroke (width 0.05) (type default)) (fill no) (layer "F.CrtYd") (uuid "2104fed9-0a49-5494-b0ec-83367a96fb60"))
+ (pad "" np_thru_hole circle (at 0 0 0) (size 3.2 3.2)
+ (drill 3.2) (layers "*.Cu" "*.Mask") (remove_unused_layers no)
+ (uuid "173f54a1-f91e-5871-96a7-0c7d1d0f7022"))
+ )

@@ -1,0 +1,250 @@
+{
+  "simulator": "ngspice-36",
+  "deck_sha256": "88919befcafa4f2e8c5947166be9f6b378f662e8e9d837aa29089f9bd46f62fe",
+  "samples": 5209,
+  "corners": [
+    {
+      "host_V": 4.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 21780,
+      "leak_uA": -5,
+      "sense_V": 2.9502
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 21780,
+      "leak_uA": 5,
+      "sense_V": 2.873329
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 22220,
+      "leak_uA": -5,
+      "sense_V": 2.970964
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 22220,
+      "leak_uA": 5,
+      "sense_V": 2.893552
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 21780,
+      "leak_uA": -5,
+      "sense_V": 2.930085
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 21780,
+      "leak_uA": 5,
+      "sense_V": 2.852216
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 22220,
+      "leak_uA": -5,
+      "sense_V": 2.950976
+    },
+    {
+      "host_V": 4.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 22220,
+      "leak_uA": 5,
+      "sense_V": 2.872553
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 21780,
+      "leak_uA": -5,
+      "sense_V": 3.597259
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 21780,
+      "leak_uA": 5,
+      "sense_V": 3.520388
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 22220,
+      "leak_uA": -5,
+      "sense_V": 3.622577
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 11880,
+      "bottom_ohm": 22220,
+      "leak_uA": 5,
+      "sense_V": 3.545165
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 21780,
+      "leak_uA": -5,
+      "sense_V": 3.572562
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 21780,
+      "leak_uA": 5,
+      "sense_V": 3.494694
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 22220,
+      "leak_uA": -5,
+      "sense_V": 3.598035
+    },
+    {
+      "host_V": 5.5,
+      "top_ohm": 12120,
+      "bottom_ohm": 22220,
+      "leak_uA": 5,
+      "sense_V": 3.519612
+    }
+  ],
+  "dc_max_error_V": 3.548406013464955e-11,
+  "unplug": {
+    "C20_nF": 100,
+    "R11_k": 12,
+    "R12_k": 22,
+    "host_source_V": 5,
+    "sense_fall_to_0p89_ms": 4.388335,
+    "analytic_no_Cin_ms": 4.388222,
+    "threshold_sample_VCC_V": 3,
+    "threshold_not_for_guarantees": true
+  },
+  "reset_fixture": {
+    "R10_k": 12,
+    "pF": 50,
+    "leak_uA": 0.6,
+    "threshold_test_V": 2.1,
+    "rise_us": 0.615019,
+    "excludes_supervisor_hold": true
+  },
+  "port_cases": [
+    {
+      "port_cap_uF": 120,
+      "demand_ms": 0.65,
+      "stress_resistor": false,
+      "peak_A": 0.94154,
+      "at_4p75_ms": 0.62159,
+      "clipped_ms": 0.0,
+      "final_V": 5.1
+    },
+    {
+      "port_cap_uF": 120,
+      "demand_ms": 0.65,
+      "stress_resistor": true,
+      "peak_A": 1.2,
+      "at_4p75_ms": 0.85756,
+      "clipped_ms": 0.69944,
+      "final_V": 4.98133
+    },
+    {
+      "port_cap_uF": 120,
+      "demand_ms": 1,
+      "stress_resistor": false,
+      "peak_A": 0.612,
+      "at_4p75_ms": 0.94757,
+      "clipped_ms": 0.0,
+      "final_V": 5.1
+    },
+    {
+      "port_cap_uF": 120,
+      "demand_ms": 1,
+      "stress_resistor": true,
+      "peak_A": 1.2,
+      "at_4p75_ms": 1.04241,
+      "clipped_ms": 0.408,
+      "final_V": 4.98133
+    },
+    {
+      "port_cap_uF": 120,
+      "demand_ms": 1.6,
+      "stress_resistor": false,
+      "peak_A": 0.3825,
+      "at_4p75_ms": 1.5064,
+      "clipped_ms": 0.0,
+      "final_V": 5.1
+    },
+    {
+      "port_cap_uF": 120,
+      "demand_ms": 1.6,
+      "stress_resistor": true,
+      "peak_A": 1.2,
+      "at_4p75_ms": 1.54187,
+      "clipped_ms": 0.088,
+      "final_V": 4.98133
+    },
+    {
+      "port_cap_uF": 150,
+      "demand_ms": 0.65,
+      "stress_resistor": false,
+      "peak_A": 1.17692,
+      "at_4p75_ms": 0.62564,
+      "clipped_ms": 0.0,
+      "final_V": 5.1
+    },
+    {
+      "port_cap_uF": 150,
+      "demand_ms": 0.65,
+      "stress_resistor": true,
+      "peak_A": 1.2,
+      "at_4p75_ms": 1.03915,
+      "clipped_ms": 1.04497,
+      "final_V": 4.98133
+    },
+    {
+      "port_cap_uF": 150,
+      "demand_ms": 1,
+      "stress_resistor": false,
+      "peak_A": 0.765,
+      "at_4p75_ms": 0.95162,
+      "clipped_ms": 0.0,
+      "final_V": 5.1
+    },
+    {
+      "port_cap_uF": 150,
+      "demand_ms": 1,
+      "stress_resistor": true,
+      "peak_A": 1.2,
+      "at_4p75_ms": 1.15141,
+      "clipped_ms": 0.69897,
+      "final_V": 4.98133
+    },
+    {
+      "port_cap_uF": 150,
+      "demand_ms": 1.6,
+      "stress_resistor": false,
+      "peak_A": 0.47813,
+      "at_4p75_ms": 1.51045,
+      "clipped_ms": 0.0,
+      "final_V": 5.1
+    },
+    {
+      "port_cap_uF": 150,
+      "demand_ms": 1.6,
+      "stress_resistor": true,
+      "peak_A": 1.2,
+      "at_4p75_ms": 1.57097,
+      "clipped_ms": 0.298,
+      "final_V": 4.98133
+    }
+  ],
+  "clipped": 6,
+  "limits": "Independent passive fixtures and imposed slew/current-limit law. No silicon macromodels, enumeration, cable, hot-plug, overcurrent latch behavior, powered-off host leakage, or compliance tests."
+}

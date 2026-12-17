@@ -1,0 +1,326 @@
+{
+  "holes": {
+    "vias": 253,
+    "via_groups": [
+      {
+        "land_mm": 0.4,
+        "drill_mm": 0.2,
+        "count": 52
+      },
+      {
+        "land_mm": 0.42,
+        "drill_mm": 0.2,
+        "count": 1
+      },
+      {
+        "land_mm": 0.46,
+        "drill_mm": 0.22,
+        "count": 42
+      },
+      {
+        "land_mm": 0.5,
+        "drill_mm": 0.25,
+        "count": 65
+      },
+      {
+        "land_mm": 0.55,
+        "drill_mm": 0.28,
+        "count": 7
+      },
+      {
+        "land_mm": 0.56,
+        "drill_mm": 0.28,
+        "count": 14
+      },
+      {
+        "land_mm": 0.62,
+        "drill_mm": 0.3,
+        "count": 24
+      },
+      {
+        "land_mm": 0.62,
+        "drill_mm": 0.33,
+        "count": 36
+      },
+      {
+        "land_mm": 0.65,
+        "drill_mm": 0.32,
+        "count": 12
+      }
+    ],
+    "plated_round": 77,
+    "plated_slots": 24,
+    "mounting_npth": 4,
+    "total_nominal_features": 358,
+    "thermal_subset_of_vias": 36,
+    "min_via_annulus_mm": 0.1,
+    "closest_hole_to_smd_mm_excluding_ep": 0.21144,
+    "closest_smd": "D2.2",
+    "method": "Conservative pad rectangles and nominal holes. No mask swell, plating, registration, router tool paths or tolerance simulation."
+  },
+  "interfaces": {
+    "pins": 100,
+    "land_101": "local EP designation",
+    "mapped_functions": 42,
+    "tvs_distance_max_mm": 6.1647,
+    "clamps": [
+      {
+        "net": "UP_TX_P",
+        "clamp": "D1",
+        "connector_to_tvs_xy_mm": 2.7931,
+        "tvs_gnd_pad_to_via_xy_mm": 0.48
+      },
+      {
+        "net": "UP_TX_N",
+        "clamp": "D2",
+        "connector_to_tvs_xy_mm": 2.7931,
+        "tvs_gnd_pad_to_via_xy_mm": 0.48
+      },
+      {
+        "net": "UP_RX_P",
+        "clamp": "D3",
+        "connector_to_tvs_xy_mm": 2.7931,
+        "tvs_gnd_pad_to_via_xy_mm": 0.48
+      },
+      {
+        "net": "UP_RX_N",
+        "clamp": "D4",
+        "connector_to_tvs_xy_mm": 2.7931,
+        "tvs_gnd_pad_to_via_xy_mm": 0.48
+      },
+      {
+        "net": "UP_D_P",
+        "clamp": "D5",
+        "connector_to_tvs_xy_mm": 6.1647,
+        "tvs_gnd_pad_to_via_xy_mm": 0.48
+      },
+      {
+        "net": "UP_D_N",
+        "clamp": "D6",
+        "connector_to_tvs_xy_mm": 4.1669,
+        "tvs_gnd_pad_to_via_xy_mm": 0.48
+      },
+      {
+        "net": "P1_TX_P",
+        "clamp": "D7",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P1_TX_N",
+        "clamp": "D8",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P1_RX_P",
+        "clamp": "D9",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P1_RX_N",
+        "clamp": "D10",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P1_D_P",
+        "clamp": "D11",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P1_D_N",
+        "clamp": "D12",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P2_TX_P",
+        "clamp": "D13",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P2_TX_N",
+        "clamp": "D14",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P2_RX_P",
+        "clamp": "D15",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P2_RX_N",
+        "clamp": "D16",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P2_D_P",
+        "clamp": "D17",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P2_D_N",
+        "clamp": "D18",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P3_TX_P",
+        "clamp": "D19",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P3_TX_N",
+        "clamp": "D20",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P3_RX_P",
+        "clamp": "D21",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P3_RX_N",
+        "clamp": "D22",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P3_D_P",
+        "clamp": "D23",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P3_D_N",
+        "clamp": "D24",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P4_TX_P",
+        "clamp": "D25",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P4_TX_N",
+        "clamp": "D26",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P4_RX_P",
+        "clamp": "D27",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P4_RX_N",
+        "clamp": "D28",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P4_D_P",
+        "clamp": "D29",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P4_D_N",
+        "clamp": "D30",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P5_TX_P",
+        "clamp": "D31",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P5_TX_N",
+        "clamp": "D32",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P5_RX_P",
+        "clamp": "D33",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P5_RX_N",
+        "clamp": "D34",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P5_D_P",
+        "clamp": "D35",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P5_D_N",
+        "clamp": "D36",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P6_TX_P",
+        "clamp": "D37",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P6_TX_N",
+        "clamp": "D38",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P6_RX_P",
+        "clamp": "D39",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P6_RX_N",
+        "clamp": "D40",
+        "connector_to_tvs_xy_mm": 2.8242,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P6_D_P",
+        "clamp": "D41",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      },
+      {
+        "net": "P6_D_N",
+        "clamp": "D42",
+        "connector_to_tvs_xy_mm": 4.9092,
+        "tvs_gnd_pad_to_via_xy_mm": 0.69
+      }
+    ]
+  },
+  "nominal_thickness_mm": 1.2,
+  "recommendation_B_mm": 1.6,
+  "recommendation_A_mm": 1.2,
+  "B_note": "New revision 002.002 permits other thicknesses with process review. Confirm J1 heat profile and retention at 1.2 mm.",
+  "fabrication": false
+}

@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "case": "open-SS",
+      "erc": 0,
+      "drc": 2,
+      "opens": 1,
+      "parity": 0
+    },
+    {
+      "case": "swap-D-in-sheet",
+      "erc": 0,
+      "drc": 0,
+      "opens": 0,
+      "parity": 2
+    },
+    {
+      "case": "bad-straps-in-both",
+      "erc": 0,
+      "drc": 0,
+      "opens": 0,
+      "parity": 0,
+      "additional_gate": "strap resistance"
+    },
+    {
+      "case": "omit-near-ground",
+      "erc": 0,
+      "drc": 7,
+      "opens": 0,
+      "parity": 0,
+      "additional_gate": "reference layers"
+    }
+  ],
+  "source_unchanged": true
+}

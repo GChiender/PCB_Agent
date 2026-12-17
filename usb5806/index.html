@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; object-src 'none'; connect-src 'none'; base-uri 'none'">
+<title>USB5806 六口集线器 · PCB Agent 研习台</title>
+<link rel="stylesheet" href="viewer/style.css"><link rel="icon" href="data:,">
+<script src="viewer/evidence.js" defer></script><script src="viewer/view.js" defer></script>
+</head>
+<body>
+<header><div class="bar wrap"><a class="logo" href="#board" aria-label="PCB Agent 首页"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.3"><rect x="2" y="2" width="32" height="32" rx="7"/><path d="M11 28V18l7-7h7M18 28v-7l4-4h6M9 10h3"/><circle cx="25" cy="11" r="2.3"/><circle cx="25" cy="25" r="2.3"/></svg>PCB <b>Agent</b></a><nav><a href="#board">审图</a><a href="#power">电源</a><a href="#workflow">验证</a><a href="#notes">研读</a></nav><a class="headerlink" href="USB5806-研读手册.pdf" target="_blank" rel="noopener">研读手册 <span>↗</span></a></div></header>
+<main class="wrap">
+<section id="board">
+<div class="heading"><div><div class="eyebrow"><i></i> 设计练习　/　REV A　 ·　2026.12.17</div>
+<h1>USB5806 <span>六口集线器</span></h1>
+<p class="deck">上行 Type-B　<span>→</span>　六路 Type-A　<span>·</span>　外部三路供电　<span>·</span>　5 Gb/s 为接口目标</p></div>
+<div class="actions"><a href="output/USB5806_Lab.pdf" target="_blank" rel="noopener">原理图 ↗</a><a class="primary" href="output/USB5806-KiCad.zip" download>KiCad 工程包 ↓</a></div></div>
+<noscript>交互视图需要启用 JavaScript。也可直接打开研读手册和原理图。</noscript>
+<div class="workbench">
+<div class="inspector">
+<div id="modes" class="modes" role="group" aria-label="审图模式">
+<button data-mode="routes" aria-pressed="true">差分走线</button><button data-mode="layers">六层叠层</button><button data-mode="gaps">间距复查 <em>74</em></button><button data-mode="model">三维装配</button>
+</div>
+<div class="stage" id="stage">
+<canvas id="map" aria-label="按 KiCad 实测几何绘制的平面图，可在右侧选择端口或层"></canvas>
+<img id="assembly" alt="KiCad 渲染的元件装配代理模型" src="output/assembly.jpg" hidden>
+<div class="tools" id="tools"><button id="plus" aria-label="放大">+</button><button id="minus" aria-label="缩小">−</button><button id="fit" aria-label="回到全板">全板</button></div>
+<div class="corner" id="status">顶视图</div>
+</div>
+<div id="legend" class="legend"></div></div>
+<aside><div id="panel"></div><div class="pins"><label for="pin">定位 U1 引脚</label><div><input id="pin" type="number" min="1" max="101" step="1" value="83" aria-label="芯片脚号 1 至 101"><button id="locate">查看</button><a href="output/pin-review.csv" download>逐脚表 ↓</a></div><output id="pininfo" for="pin" aria-live="polite"></output></div></aside>
+</div>
+<div class="spec"><div><b>128 × 130</b> mm <span>板框 · 1.20 mm 标称板厚</span></div><div><b>21</b> 对<span>14 对 SS 与 7 对 USB 2.0</span></div><div><b>253</b> 个过孔<span>含 36 个裸露焊盘散热孔</span></div><div><b>0</b> 项<span>ERC / DRC / 未连 / 图板差异</span></div></div>
+<div class="notice"><b>仅供学习　未放行生产</b><span>六只 Type-A 参考 1.20 mm 板厚，Type-B 推荐 1.6 mm。焊尾、工艺、温升、信号完整性与实物功能仍需确认。</span><a href="output/bench-template.csv" download>首板核查表 ↓</a></div>
+</section>
+<section id="power">
+<div class="sectionTitle"><div class="eyebrow">01　/　电源与启动</div><h2>芯片电压合格，复位就一定能释放吗？</h2><p>调整 J9 焊盘处的负偏差，比较 1.2 V 核心供电下限与监控器释放门限。计算采用本例的静态铜面压降。</p></div>
+<div class="experiments">
+<div class="experiment"><div class="line"><h3>核心电源的释放裕量</h3><a href="output/electrical.json">计算依据 ↗</a></div>
+<label for="tol">板端负偏差 <output id="tolValue">1%</output></label>
+<input id="tol" type="range" min="0" max="5" step=".1" value="1">
+<div class="between"><small>0%</small><small>5%</small></div>
+<div class="meters"><div><span>芯片端估值</span><strong id="vlow"></strong></div><div><span>释放门限估值</span><strong id="vtrip"></strong></div><div><span>释放裕量</span><strong id="margin"></strong></div></div>
+<p id="reading" aria-live="polite"></p><p class="fine">上界采用 TPS3808G12 的标称阈值、最大正偏与迟滞叠加。忽略接触电阻、动态负载和噪声。</p></div>
+<div class="experiment"><div class="line"><h3>单口启动电流</h3><a href="output/supply.cir" download>SPICE 输入 ↓</a></div>
+<div class="line choices"><label for="bulk">电容 <select id="bulk"><option>150</option><option>120</option></select> µF</label><label for="stress"><input type="checkbox" id="stress"> 施加 5.67 Ω 压力负载</label></div>
+<div id="barplot" aria-live="polite"></div><p class="fine">每行左侧为驱动斜坡时间，右侧为峰值。12 组 ngspice 行为模型设定 1.20 A 限流，未模拟真实开关内部保护。</p></div></div>
+</section>
+<section id="workflow">
+<div class="sectionTitle"><div class="eyebrow">02　/　工程复查</div><h2>从手册到可编辑工程</h2><p>本轮在 Linux 上生成并复核。选择一个环节，查看对应原件和未通过时的处理方法。</p></div>
+<div class="process"><div id="gates" aria-label="验证步骤"></div><div id="detail"></div></div>
+</section>
+<section id="notes">
+<div class="sectionTitle"><div class="eyebrow">03　/　研读卡片</div><h2>从现象找证据</h2><p>页面可离线筛选 50 条笔记，点击条目展开依据、检查动作和出处。浏览器内使用关键词匹配，向量检索另见工程说明。</p></div>
+<div class="filters"><input id="query" type="search" placeholder="搜索编号、器件、脚号或现象" aria-label="搜索研读卡片"><select id="chapter" aria-label="筛选章节"><option value="">全部章节</option></select><output id="count"></output></div>
+<div id="noteslist"></div><button id="more">再显示 8 条</button>
+</section>
+<footer><span>PCB Agent　/　USB5806 · KD　/　研究版</span><a href="README.md">复现说明 ↗</a><a href="output/USB5806_Lab.step">STEP 装配 ↓</a><a href="output/harness.svg">线束图 ↗</a><a href="#board">回到顶部 ↑</a></footer>
+</main>
+</body></html>

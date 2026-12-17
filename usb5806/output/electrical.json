@@ -1,0 +1,129 @@
+{
+  "rails": {
+    "VDD12": {
+      "tolerance_pct": 1.0,
+      "low_with_drop_V": 1.183519,
+      "high_V": 1.212,
+      "falling_min_V": 1.1032,
+      "release_max_screen_V": 1.16522,
+      "threshold_margin_mV": 18.299,
+      "min_function_margin_mV": 103.519
+    },
+    "VDD33": {
+      "tolerance_pct": 1.0,
+      "low_with_drop_V": 3.262923,
+      "high_V": 3.333,
+      "falling_min_V": 3.02395,
+      "release_max_screen_V": 3.193951,
+      "threshold_margin_mV": 68.972,
+      "min_function_margin_mV": 127.923
+    },
+    "reject_3pct_1V2": {
+      "tolerance_pct": 3.0,
+      "low_with_drop_V": 1.159519,
+      "high_V": 1.236,
+      "falling_min_V": 1.1032,
+      "release_max_screen_V": 1.16522,
+      "threshold_margin_mV": -5.701,
+      "min_function_margin_mV": 79.519
+    }
+  },
+  "host": {
+    "raw_hub_divider_high_V": 3.6667,
+    "direct_C_check_nominal_low_V": 2.4171,
+    "direct_C_check_nominal_high_V": 2.9543,
+    "after_divider_min_V": 2.8522,
+    "after_divider_max_V": 3.6226,
+    "schmitt_VT_plus_sampled_V": {
+      "at_3V": 1.92,
+      "at_4p5V": 2.74
+    },
+    "buffer_input_operating_max_V": 5.5,
+    "powered_high_screen_V": 0.11222,
+    "floating_host_input_leak_screen_V": 0.1111,
+    "off_output_from_Ioff_V": 0.101,
+    "host_cap_uF": 0.1,
+    "caveat": "VT+ is tabulated at discrete supplies. 2.74 V is a conservative screening reference, not a guaranteed continuous curve. Check host-first ramp and power-off leakage."
+  },
+  "ports": {
+    "ports": 6,
+    "case_A": 0.9,
+    "all_ports_A": 5.4,
+    "nominal_out_W": 27,
+    "mosfet_max_mohm": 135,
+    "single_loss_mW": 109.35,
+    "six_loss_mW": 656.1,
+    "short_limit_at_exact_20k_A": [
+      1.2,
+      1.295,
+      1.375
+    ],
+    "six_coincident_upper_screen_A": 8.25,
+    "oc_fault_filter_ms": [
+      3,
+      7.5,
+      11
+    ],
+    "enable_VIH_V": 1.1,
+    "enable_VIL_V": 0.66,
+    "hub_VOL_max_V": 0.4,
+    "fault_VOL_max_at_1mA_V": 0.18,
+    "estimated_high_V_at_50k_and_1p5uA_leak": 2.925,
+    "output_cap_nominal_uF": 150,
+    "unselected_tolerance_uF": [
+      120,
+      180
+    ],
+    "lab_bin_uF": [
+      120,
+      150
+    ],
+    "example_inrush_150u_5p1V_at_1ms_A": 0.765,
+    "case_notes": "Check actual current-limit resistor tolerance, rail impedance, contact balance, deglitch and hot plug. Coincident maximum is an overload scenario."
+  },
+  "timing": {
+    "t10_90_us_max": 400,
+    "v12_before_or_with_v33": true,
+    "minimum_asserted_width_us": 5,
+    "reset_pullup_ohm": 12000,
+    "reset_pullup_min_ohm": 11880,
+    "strap_hold_min_ms": 1,
+    "CT_open_delay_ms": [
+      12,
+      20,
+      28
+    ],
+    "osc_max_start_ms": 2,
+    "early_release_margin_screen_ms": 9.6,
+    "osc_tolerance_ppm": 25,
+    "first_year_aging_ppm": 3,
+    "oscillation_screen_ppm": 28,
+    "duty_target_pct": [
+      40,
+      60
+    ],
+    "jitter_target_RMS_ps_lt": 100,
+    "warning": "Assumes both ramps complete within 400 us of threshold crossing. Check reference stability before reset release and correct host detection across every rail transition."
+  },
+  "chip": {
+    "TA_typ_C": 25,
+    "case_6SS_mW": 1333,
+    "case_6SS_HS_mW": 1545,
+    "reported_max_W": 2.15,
+    "A0_reset_noVBUS_suspend_mW": [
+      82,
+      80.8,
+      82
+    ],
+    "DS00002236E_reset_noVBUS_suspend_mW": [
+      16,
+      23,
+      23
+    ],
+    "theta_reference_only_C_per_W": 19,
+    "temperature_rise_illustration_C": 40.85,
+    "caveat": "2S2P thermal reference only. Actual 2S4P hotspot, airflow, enclosure and TJ not verified."
+  },
+  "disposition": "ENGINEERING STUDY ONLY",
+  "engineering_release": false
+}

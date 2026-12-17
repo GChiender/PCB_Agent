@@ -1,0 +1,8 @@
+{
+  "status": ["Microchip USB5806 状态页", "https://www.microchip.com/en-us/product/usb5806"],
+  "statusc": ["Microchip USB5806C 状态页", "https://www.microchip.com/en-us/product/usb5806c"],
+  "board": ["Microchip EVB-USB5806", "https://www.microchip.com/en-us/development-tool/EVB-USB5806"],
+  "current": ["USB-IF 供电政策", "https://compliance.usb.org/index.asp?Format=Standard&UpdateFile=Policies"],
+  "can": ["Panasonic EEEFK1A151AL 候选电容", "https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/lineup/aluminum-electrolytic-capacitors-surface-mount-type/series/133494/model/133739"],
+  "aref": ["Molex 48393-0003 产品页", "https://www.molex.com/en-us/products/part-detail/483930003"]
+}

@@ -1,0 +1,627 @@
+{
+  "scope": "自拟检索回归。复述题和无关题单列，不能外推为硬件设计通过率。",
+  "engine": "d401d83827db18a39d97ba9feee85a7124c78dc742dc6323fb3aed227988aa2c",
+  "index": {
+    "version": "pcb-1/614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "model": "intfloat/multilingual-e5-small",
+    "dim": 384,
+    "cards": 113,
+    "source_sha256": "2cde1d347aed59f863e9cf557aa0270291e64a3f3003026e4875597cdcb77df0",
+    "retrieval": "FTS5/BM25 + E5 cosine + RRF(60)",
+    "refs": {
+      "video": 27,
+      "doc": 273,
+      "lab": 121
+    }
+  },
+  "total_refs": 421,
+  "lookup": {
+    "total": 50,
+    "digest": "bf2ba47cebfe3785ea8be51f5fa083c1878fe4667552420ed6ce6ffe4b14811f",
+    "top1": 48,
+    "top3": 49,
+    "cases": [
+      {
+        "query": "USB5806 是否还推荐用在新设计里",
+        "kind": null,
+        "expected": "USB01",
+        "hits": [
+          "USB01",
+          "USB05",
+          "USB02"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "USB5806C 换料能直接沿用 GPIO16 吗",
+        "kind": null,
+        "expected": "USB02",
+        "hits": [
+          "USB02",
+          "USB01",
+          "USB04"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "A0 这版待机功耗为何对不上",
+        "kind": null,
+        "expected": "USB03",
+        "hits": [
+          "USB03",
+          "USB17",
+          "D04"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "USB58xxC 的端口2翻转勘误和我有关吗",
+        "kind": null,
+        "expected": "USB04",
+        "hits": [
+          "USB04",
+          "USB26",
+          "USB44"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "EVB 的 J18 第七口在六口型号里干嘛",
+        "kind": null,
+        "expected": "USB05",
+        "hits": [
+          "USB05",
+          "USB06",
+          "USB23"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "A1 版的 124 欧能直接用在本板吗",
+        "kind": null,
+        "expected": "USB06",
+        "hits": [
+          "USB06",
+          "USB16",
+          "D04"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "U1.83 两边全写 NC 它要接哪条电源",
+        "kind": null,
+        "expected": "USB07",
+        "hits": [
+          "USB07",
+          "USB34",
+          "USB39"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "RBIAS 多大，TESTEN 是否可以不接",
+        "kind": null,
+        "expected": "USB08",
+        "hits": [
+          "USB08",
+          "B03"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "无 SPI 的 A 口怎么接 C_ATTACH",
+        "kind": null,
+        "expected": "USB09",
+        "hits": [
+          "USB09",
+          "USB11",
+          "Q44"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "20、67 和 68 脚为什么全用 200k 下拉",
+        "kind": null,
+        "expected": "USB10",
+        "hits": [
+          "USB10",
+          "USB09",
+          "USB42"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "配成 CONFIG2 后等在 SOC_CFG 不动了",
+        "kind": null,
+        "expected": "USB11",
+        "hits": [
+          "USB11",
+          "USB10"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "VDD12 和 VDD33 先后次序和上升时间",
+        "kind": null,
+        "expected": "USB12",
+        "hits": [
+          "USB12",
+          "USB07",
+          "USB24"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "TPS3808 的 CT 开路后等多久才释放",
+        "kind": null,
+        "expected": "USB13",
+        "hits": [
+          "USB13",
+          "USB14",
+          "B04"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "1.2V 电源 3% 误差会影响复位监控器吗",
+        "kind": null,
+        "expected": "USB14",
+        "hits": [
+          "USB13",
+          "USB12",
+          "B02"
+        ],
+        "rank": null
+      },
+      {
+        "query": "选 25M 有源振荡器时 XTALO 怎么办",
+        "kind": null,
+        "expected": "USB15",
+        "hits": [
+          "USB15",
+          "USB14",
+          "Q44"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "上游 5.5V 怎么分压给 VBUS_DET",
+        "kind": null,
+        "expected": "USB16",
+        "hits": [
+          "USB16",
+          "USB12",
+          "USB17"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "ngspice 算出拔线后 HOST_SENSE 多久放完电",
+        "kind": null,
+        "expected": "USB17",
+        "hits": [
+          "USB17",
+          "USB22",
+          "USB16"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "开关的 EN 和 FAULT_N 为什么接在同一根线",
+        "kind": null,
+        "expected": "USB18",
+        "hits": [
+          "USB18",
+          "S03",
+          "USB33"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "六个 USB3 接口都插设备要留几安电流",
+        "kind": null,
+        "expected": "USB19",
+        "hits": [
+          "USB43",
+          "USB19",
+          "USB34"
+        ],
+        "rank": 2
+      },
+      {
+        "query": "PRT_CTL 的双脉冲过流窗口是多少",
+        "kind": null,
+        "expected": "USB20",
+        "hits": [
+          "USB20",
+          "USB18",
+          "USB47"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "下行储能电容的 150uF 容差怎么算",
+        "kind": null,
+        "expected": "USB21",
+        "hits": [
+          "USB21",
+          "USB31",
+          "USB22"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "端口上电软启动模型有几组进入限流",
+        "kind": null,
+        "expected": "USB22",
+        "hits": [
+          "USB22",
+          "USB19",
+          "USB23"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "热态开关 135mΩ 时哪个口电压最低",
+        "kind": null,
+        "expected": "USB23",
+        "hits": [
+          "USB23",
+          "USB22",
+          "B01"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "热阻19度每瓦能用来预测 2S4P 实物温度吗",
+        "kind": null,
+        "expected": "USB24",
+        "hits": [
+          "USB24",
+          "F03",
+          "B01"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Type-B 5和6号脚到底是接收还是发射",
+        "kind": null,
+        "expected": "USB25",
+        "hits": [
+          "USB25",
+          "USB38",
+          "USB09"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "上行 TX_P 接 TX- 了为什么不报错",
+        "kind": null,
+        "expected": "USB26",
+        "hits": [
+          "USB26",
+          "USB45",
+          "D04"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "七路 USB3 在哪端串隔直电容",
+        "kind": null,
+        "expected": "USB27",
+        "hits": [
+          "USB27",
+          "R04",
+          "USB22"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "TPD1E05U06 接线怎么避免支线",
+        "kind": null,
+        "expected": "USB28",
+        "hits": [
+          "USB28",
+          "USB42",
+          "USB25"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "接口屏蔽壳用 330 欧并电容怎么落地",
+        "kind": null,
+        "expected": "USB29",
+        "hits": [
+          "USB29",
+          "R04",
+          "B07"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "六层的 3.3V 和端口 5V 分在什么层",
+        "kind": null,
+        "expected": "USB30",
+        "hits": [
+          "USB30",
+          "Q61",
+          "Q42"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "90 欧差分截面去掉阻焊会怎样",
+        "kind": null,
+        "expected": "USB31",
+        "hits": [
+          "USB31",
+          "USB35",
+          "USB34"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "这个芯片 TX 与 RX 也要互相等长吗",
+        "kind": null,
+        "expected": "USB32",
+        "hits": [
+          "USB32",
+          "USB27",
+          "USB25"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "SS 走了多少个换层孔，地孔多远",
+        "kind": null,
+        "expected": "USB33",
+        "hits": [
+          "USB33",
+          "B07",
+          "USB34"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "P3 贴近 27 脚反焊盘会不会出现回流缺口",
+        "kind": null,
+        "expected": "USB34",
+        "hits": [
+          "USB34",
+          "USB23",
+          "USB20"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "74 组线距提示是 DRC 报错吗",
+        "kind": null,
+        "expected": "USB35",
+        "hits": [
+          "USB35",
+          "D01",
+          "USB42"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "KD 为什么多了一个101 焊盘，钢网怎么开",
+        "kind": null,
+        "expected": "USB36",
+        "hits": [
+          "USB36",
+          "F04",
+          "R02"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "过孔和 PTH 长槽一共有多少个孔槽特征",
+        "kind": null,
+        "expected": "USB37",
+        "hits": [
+          "USB37",
+          "B13",
+          "B15"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "1.2mm 的板装推荐 1.6 的 B 座行吗",
+        "kind": null,
+        "expected": "USB38",
+        "hits": [
+          "USB38",
+          "B12",
+          "F02"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "J9 的 6 根电源排线针序与端子料号",
+        "kind": null,
+        "expected": "USB39",
+        "hits": [
+          "USB39",
+          "USB49",
+          "USB12"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "STEP 代理模型没有碰撞可以直接装机吗",
+        "kind": null,
+        "expected": "USB40",
+        "hits": [
+          "USB40",
+          "H04",
+          "H01"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Windows SSH 断了以后 LangGraph 实际在哪重绘",
+        "kind": null,
+        "expected": "USB41",
+        "hits": [
+          "USB41",
+          "G04",
+          "R02"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "把配置电阻在两张图同时写错 DRC 能发现吗",
+        "kind": null,
+        "expected": "USB42",
+        "hits": [
+          "USB42",
+          "D02",
+          "D01"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "USB 设备树里的 2840 是什么",
+        "kind": null,
+        "expected": "USB43",
+        "hits": [
+          "USB43",
+          "USB38",
+          "USB21"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "USB5806 枚举出了 PID 2805 和 5805",
+        "kind": null,
+        "expected": "USB44",
+        "hits": [
+          "USB44",
+          "USB43",
+          "USB04"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "上行只能识别为 USB2 排查哪些位置",
+        "kind": null,
+        "expected": "USB45",
+        "hits": [
+          "USB45",
+          "USB11",
+          "USB17"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Tomasz Włostowski 05:00",
+        "kind": "video",
+        "expected": "USB46",
+        "hits": [
+          "USB46"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Tomasz Włostowski 12:13",
+        "kind": "video",
+        "expected": "USB47",
+        "hits": [
+          "USB47"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Tomasz Włostowski 15:46",
+        "kind": "video",
+        "expected": "USB48",
+        "hits": [
+          "USB48"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Daniel Rojas 05:30",
+        "kind": "video",
+        "expected": "USB49",
+        "hits": [
+          "USB49"
+        ],
+        "rank": 1
+      },
+      {
+        "query": "Daniel Rojas 07:30",
+        "kind": "video",
+        "expected": "USB50",
+        "hits": [
+          "USB50"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "negative": {
+    "total": 6,
+    "digest": "47e3f7a71df1ab065b2bee2f152daf2efe00ca3c44b8798303610027a409b3c6",
+    "empty": 5,
+    "cases": [
+      {
+        "query": "珠穆朗玛峰今天的积雪厚度是多少",
+        "kind": null,
+        "expected": null,
+        "hits": [
+          "X02",
+          "USB23",
+          "B12"
+        ],
+        "rank": null
+      },
+      {
+        "query": "李白在哪个朝代写诗",
+        "kind": null,
+        "expected": null,
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "这周五的午餐菜单",
+        "kind": null,
+        "expected": null,
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "请问火车票改签费",
+        "kind": null,
+        "expected": null,
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "Daniel Rojas 43:06",
+        "kind": null,
+        "expected": null,
+        "hits": [],
+        "rank": null
+      },
+      {
+        "query": "Tomasz Włostowski 37:30",
+        "kind": null,
+        "expected": null,
+        "hits": [],
+        "rank": null
+      }
+    ]
+  },
+  "blind": {
+    "count": 15,
+    "usb_ids": 0,
+    "rejected_ids": [
+      "USB01",
+      "USB35",
+      "USB50"
+    ],
+    "snapshot": "d5595ad6efe8051ef763c3a37939333aa3597d5c9c7d137a94c016a7956d2c7d"
+  }
+}

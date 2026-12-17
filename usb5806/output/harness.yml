@@ -1,0 +1,107 @@
+connectors:
+  PSU1:
+    type: 5V supply
+    subtype: regulated bench leads
+    pinlabels: &id001
+    - PORT5V
+    - PORT5V
+    - PORT5V
+    - GND
+    - GND
+    - GND
+    notes: Logical wire numbers only
+  J8:
+    type: 6P-SCN
+    subtype: soldered
+    manufacturer: JST
+    mpn: 6P-SCN
+    pinlabels: *id001
+    notes: SCN-001T-1.0K crimp x 6
+  PSU2:
+    type: Logic supply
+    subtype: regulated bench leads
+    pinlabels: &id002
+    - VDD12
+    - VDD12
+    - VDD33
+    - GND
+    - GND
+    - GND
+    notes: Logical wire numbers only
+  J9:
+    type: 6P-SCN
+    subtype: soldered
+    manufacturer: JST
+    mpn: 6P-SCN
+    pinlabels: *id002
+    notes: SCN-001T-1.0K crimp x 6
+cables:
+  W1:
+    gauge: 22 AWG
+    category: bundle
+    colors:
+    - RD
+    - RD
+    - RD
+    - BK
+    - BK
+    - BK
+    wirecount: 6
+    show_wirenumbers: true
+    notes: Mark both ends. Cut length TBD.
+  W2:
+    gauge: 22 AWG
+    category: bundle
+    colors:
+    - BU
+    - BU
+    - OG
+    - BK
+    - BK
+    - BK
+    wirecount: 6
+    show_wirenumbers: true
+    notes: Mark both ends. Cut length TBD.
+connections:
+- - PSU1:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  - W1:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  - J8:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+- - PSU2:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  - W2:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  - J9:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6

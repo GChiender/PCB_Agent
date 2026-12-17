@@ -1,0 +1,215 @@
+{
+  "scope": "定版后自拟的口语复述题，未按本组结果调参。题目来自已读材料，不计入盲测。",
+  "cards": 113,
+  "digests": {
+    "rag.py": "5a48b9dc6890b3bc19ea151206e173d485b918a15e42927c0517d80f3314572f",
+    "index.sqlite": "91e9188610ed31acc81bc54db565ab97d5973210f0d24d35061212a75151299c",
+    "cards.json": "567b5b530a4475f95253a5d7fbcb70b3dba5e494a5d34382ae3d1a4eb250f9e2",
+    "paraphrase.txt": "39a5fd0107aaddb5c3191721c6cc5a3e5f9b368c280ed4a19b5323cc9e2c8bee"
+  },
+  "total": 20,
+  "top1": 14,
+  "top3": 18,
+  "cases": [
+    {
+      "query": "老批次 A0 一直按住 reset，为什么功率仍有八十几毫瓦",
+      "expected": "USB03",
+      "hits": [
+        "USB03",
+        "USB13",
+        "USB12"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "看原厂评估板选了 124 欧，换成 TPS2553 还适用吗",
+      "expected": "USB06",
+      "hits": [
+        "USB06",
+        "USB18",
+        "USB05"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "没装 Type C 口，四根 attach 脚是否可以空着",
+      "expected": "USB09",
+      "hits": [
+        "USB09",
+        "USB38",
+        "B04"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "外面只焊了两根总线的上拉，没有控制器，集线器一直不挂上主机",
+      "expected": "USB11",
+      "hits": [
+        "R03",
+        "USB11",
+        "B08"
+      ],
+      "rank": 2
+    },
+    {
+      "query": "示波器看到 3V3 比核心电压早建立，哪里可能有问题",
+      "expected": "USB12",
+      "hits": [
+        "USB12",
+        "V01",
+        "USB34"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "电源规格降到正负百分之三，板子会卡在复位吗",
+      "expected": "USB14",
+      "hits": [
+        "USB14",
+        "USB13",
+        "USB12"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "有源时钟已经送进芯片，另一只振荡脚该接哪里",
+      "expected": "USB15",
+      "hits": [
+        "USB15",
+        "Q44",
+        "R04"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "上行线拔掉几毫秒后还能测到检测脚电压，怎么估放电时间",
+      "expected": "USB17",
+      "hits": [
+        "USB17",
+        "USB16",
+        "USB45"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "两个很短的低脉冲只隔了十毫秒，可否触发端口过流",
+      "expected": "USB20",
+      "hits": [
+        "USB20",
+        "USB18",
+        "USB44"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "每口拉九百毫安，铜箔和开关一共吞掉了多少伏",
+      "expected": "USB23",
+      "hits": [
+        "USB23",
+        "USB19",
+        "R01"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "为什么只能在发射这一边串小电容",
+      "expected": "USB27",
+      "hits": [
+        "R04",
+        "USB27",
+        "B06"
+      ],
+      "rank": 2
+    },
+    {
+      "query": "防静电器件接在一小段分叉上可以吗",
+      "expected": "USB28",
+      "hits": [
+        "M04",
+        "USB42",
+        "B02"
+      ],
+      "rank": null
+    },
+    {
+      "query": "走线改成裸铜不盖绿油，差分阻抗会有什么变化",
+      "expected": "USB31",
+      "hits": [
+        "B08",
+        "USB31",
+        "USB34"
+      ],
+      "rank": 2
+    },
+    {
+      "query": "线中心没跨地缝，为什么还要量整条铜带",
+      "expected": "USB34",
+      "hits": [
+        "USB34",
+        "B08",
+        "USB32"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "芯片只有一百根腿，网表里的 101 脚怎么焊",
+      "expected": "USB36",
+      "hits": [
+        "USB36",
+        "D04",
+        "D02"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "两束板入电源线错接可能把 5V 送到核心，先看哪张接线表",
+      "expected": "USB39",
+      "hits": [
+        "USB39",
+        "S02",
+        "USB12"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "结构件在三维软件里不碰撞就能保证插拔吗",
+      "expected": "USB40",
+      "hits": [
+        "USB40",
+        "P02",
+        "USB46"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "原理图跟板上电阻都填错了，常规规则扫描能报出来吗",
+      "expected": "USB42",
+      "hits": [
+        "D04",
+        "USB42",
+        "S04"
+      ],
+      "rank": 2
+    },
+    {
+      "query": "缺了一路下行，两个设备标识的末位都从 6 变成了 5",
+      "expected": "USB44",
+      "hits": [
+        "USB05",
+        "F03",
+        "M03"
+      ],
+      "rank": null
+    },
+    {
+      "query": "六只插座的旧 U 盘都能用，接高速硬盘却始终跑不到 SuperSpeed",
+      "expected": "USB45",
+      "hits": [
+        "USB45",
+        "USB33",
+        "USB26"
+      ],
+      "rank": 1
+    }
+  ]
+}

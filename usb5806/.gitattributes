@@ -1,0 +1,7 @@
+* -text
+*.py text eol=lf
+*.cpp text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.css text eol=lf

@@ -1,0 +1,146 @@
+{
+  "rejected": 35,
+  "outcomes": [
+    {
+      "test": "drop-83",
+      "stopped_by": "supply pin 83"
+    },
+    {
+      "test": "remove-ep",
+      "stopped_by": "EP"
+    },
+    {
+      "test": "test-high",
+      "stopped_by": "U1.23 assignment"
+    },
+    {
+      "test": "host-backfeed",
+      "stopped_by": "pin map R11"
+    },
+    {
+      "test": "switch-cross",
+      "stopped_by": "port control PRT_CTL1"
+    },
+    {
+      "test": "short-shell",
+      "stopped_by": "shield"
+    },
+    {
+      "test": "strap-up",
+      "stopped_by": "pin map R2"
+    },
+    {
+      "test": "force-xtalo",
+      "stopped_by": "U1.4 should be isolated"
+    },
+    {
+      "test": "io-cable-cross",
+      "stopped_by": "pin map J9"
+    },
+    {
+      "test": "drop-bypass",
+      "stopped_by": "decoupling C16"
+    },
+    {
+      "test": "incorrect-QFN",
+      "stopped_by": "QFN pitch / pin 100"
+    },
+    {
+      "test": "thermal-array",
+      "stopped_by": "thermal"
+    },
+    {
+      "test": "incorrect-ILIM",
+      "stopped_by": "ILIM resistance"
+    },
+    {
+      "test": "D-plus-minus",
+      "stopped_by": "P2_D_P polarity or clamp"
+    },
+    {
+      "test": "unexpected-SS-map",
+      "stopped_by": "UP_TX_P polarity or clamp"
+    },
+    {
+      "test": "TX-to-RX",
+      "stopped_by": "P3_TX_P polarity or clamp"
+    },
+    {
+      "test": "DC-block-value",
+      "stopped_by": "UP_TX_N series"
+    },
+    {
+      "test": "open-trace",
+      "stopped_by": "UP_TX_P stub or break"
+    },
+    {
+      "test": "branch-stub",
+      "stopped_by": "P5_D_N stub or break"
+    },
+    {
+      "test": "extra-via",
+      "stopped_by": "UP_RX_N transition"
+    },
+    {
+      "test": "lost-island",
+      "stopped_by": "reference layers"
+    },
+    {
+      "test": "pin27-antipad",
+      "stopped_by": "ground void outside own antipad"
+    },
+    {
+      "test": "closed-escape",
+      "stopped_by": "U1.58 escape reserved for PRT_CTL3"
+    },
+    {
+      "test": "switch-active-low",
+      "stopped_by": "switch polarity"
+    },
+    {
+      "test": "high-reset-threshold",
+      "stopped_by": "reset SKU"
+    },
+    {
+      "test": "reset-pull-small",
+      "stopped_by": "reset pullup range"
+    },
+    {
+      "test": "host-large-load",
+      "stopped_by": "upstream capacitance"
+    },
+    {
+      "test": "attach-wrong-pull",
+      "stopped_by": "mode strapping"
+    },
+    {
+      "test": "bulk-error",
+      "stopped_by": "bulk capacitance"
+    },
+    {
+      "test": "wrong-XO",
+      "stopped_by": "oscillator grade"
+    },
+    {
+      "test": "shield-magnitude",
+      "stopped_by": "shield values"
+    },
+    {
+      "test": "reflected-B",
+      "stopped_by": "mirror or hole shift J1"
+    },
+    {
+      "test": "round-shell-slot",
+      "stopped_by": "shell hole or slot J3"
+    },
+    {
+      "test": "reverse-feed",
+      "stopped_by": "feed rotation J9"
+    },
+    {
+      "test": "wicking",
+      "stopped_by": "via in SMT land"
+    }
+  ],
+  "scope": "33 mutations of KiCad readback and 2 geometric failure fixtures, kept out of the live project."
+}
