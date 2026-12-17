@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+umask 077
+cd -- "$(dirname "$(realpath "$0")")/.."
+printf '%s\n' 'PCB Agent · NAS 全量入库' '检查源码、手册、元件库、试验工程和记录。只新增并回读。' '请输入本机已有的群晖账号，密码和验证码均不回显。不要发到聊天。留空可退出。'
+rc=0
+/usr/bin/python3 -IB cloud/archive.py upload "$@" || rc=$?
+printf '归档进程退出码 %d。只有出现 NAS 全部回读完成才算成功。\n' "$rc"
+read -r -p '按回车关闭。' _ || true
+exit "$rc"

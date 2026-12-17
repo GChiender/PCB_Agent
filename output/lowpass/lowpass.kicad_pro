@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "filename": "lowpass.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2,
+        "min_track_width": 0.2,
+        "min_copper_edge_clearance": 0.5
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.3
+      }
+    ]
+  },
+  "sheets": [
+    [
+      "084805a0-f69f-5721-b051-f1833f9a849f",
+      "Root"
+    ]
+  ]
+}

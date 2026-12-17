@@ -1,0 +1,22 @@
+test_chat_forwarding (test_agent.AgentTest) ... ok
+test_invalid_spec (test_agent.AgentTest) ... ok
+test_led (test_agent.AgentTest) ... ok
+test_limits (test_agent.AgentTest) ... ok
+test_press_example (test_agent.AgentTest) ... ok
+test_project (test_agent.AgentTest) ... ok
+test_review_duplicate_key (test_agent.AgentTest) ... ok
+test_review_numbers (test_agent.AgentTest) ... ok
+test_review_quantities (test_agent.AgentTest) ... ok
+test_review_symlink (test_agent.AgentTest) ... ok
+test_review_uuids (test_agent.AgentTest) ... ok
+test_open_trace_cannot_pass (test_inspection.InspectionTests) ... ok
+test_swapped_led_cannot_pass (test_inspection.InspectionTests) ... ok
+test_editable_symbols_match_board (test_schematic.SchematicTests) ... ok
+test_kicad_recovers_pin_numbers_and_nets (test_schematic.SchematicTests) ... ok
+test_library_covers_all_parts (test_schematic.SchematicTests) ... ok
+test_series_elements_share_a_row_in_electrical_order (test_schematic.SchematicTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.737s
+
+OK

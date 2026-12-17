@@ -1,0 +1,5 @@
+button.kicad_pro {'kicad': '9.0.9', 'pins_checked': 7, 'pins_match': True, 'erc': 0, 'drc': 0, 'parity': 0, 'unconnected': 0, 'errors': 0, 'warnings': 0}
+divider.kicad_pro {'kicad': '9.0.9', 'pins_checked': 7, 'pins_match': True, 'erc': 0, 'drc': 0, 'parity': 0, 'unconnected': 0, 'errors': 0, 'warnings': 0}
+indicator.kicad_pro {'kicad': '9.0.9', 'pins_checked': 10, 'pins_match': True, 'erc': 0, 'drc': 0, 'parity': 0, 'unconnected': 0, 'errors': 0, 'warnings': 0}
+lowpass.kicad_pro {'kicad': '9.0.9', 'pins_checked': 8, 'pins_match': True, 'erc': 0, 'drc': 0, 'parity': 0, 'unconnected': 0, 'errors': 0, 'warnings': 0}
+press.kicad_pro {'kicad': '9.0.9', 'pins_checked': 12, 'pins_match': True, 'erc': 0, 'drc': 0, 'parity': 0, 'unconnected': 0, 'errors': 0, 'warnings': 0}

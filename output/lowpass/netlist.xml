@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>lowpass.kicad_sch</source>
+    <date>2026-12-16T22:49:12-0800</date>
+    <tool>Eeschema 9.0.9-9.0.9~ubuntu22.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>lowpass</title>
+        <company>BoardAgent</company>
+        <rev/>
+        <date/>
+        <source>lowpass.kicad_sch</source>
+        <comment number="1" value="DRAFT  /  Verify component pinouts and ratings before fabrication."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="C_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="lowpass.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88dd14f2-ba91-59a4-a83a-f8c6565c7244</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>IN</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="HEADER_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="lowpass.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aea69880-f1be-56ec-bcf7-ed1b2051fcb2</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>OUT</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="HEADER_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="lowpass.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8d53bbc-b534-5ea8-8dbd-1efb5eda857d</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>1k</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="R_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="lowpass.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fcc5aa3b-0a1f-5e46-ae64-c02729ada231</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BoardAgent" part="C_2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardAgent" part="HEADER_2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">HEADER_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardAgent" part="R_2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BoardAgent">
+      <uri>BoardAgent.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pintype="passive"/>
+      <node ref="J2" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="IN" class="Default">
+      <node ref="J1" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="OUT" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+  </nets>
+</export>

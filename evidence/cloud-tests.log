@@ -1,0 +1,63 @@
+test_chat_forwarding (test_agent.AgentTest) ... ok
+test_invalid_spec (test_agent.AgentTest) ... ok
+test_led (test_agent.AgentTest) ... ok
+test_limits (test_agent.AgentTest) ... ok
+test_press_example (test_agent.AgentTest) ... ok
+test_project (test_agent.AgentTest) ... ok
+test_review_duplicate_key (test_agent.AgentTest) ... ok
+test_review_numbers (test_agent.AgentTest) ... ok
+test_review_quantities (test_agent.AgentTest) ... ok
+test_review_symlink (test_agent.AgentTest) ... ok
+test_review_uuids (test_agent.AgentTest) ... ok
+test_change_detected (test_archive.PackTest) ... ok
+test_outside_scope (test_archive.PackTest) ... ok
+test_publication_error (test_archive.PackTest) ... ok
+test_restore_press (test_archive.PackTest) ... ok
+test_roundtrip (test_archive.PackTest) ... ok
+test_open_trace_cannot_pass (test_inspection.InspectionTests) ... ok
+test_swapped_led_cannot_pass (test_inspection.InspectionTests) ... ok
+test_bad_catalog_metadata (test_restore.RestoreTests) ... ok
+test_corrupt_part (test_restore.RestoreTests) ... ok
+test_empty (test_restore.RestoreTests) ... ok
+test_restore_across_parts (test_restore.RestoreTests) ... ok
+test_search_needs_only_catalog (test_restore.RestoreTests) ... ok
+test_editable_symbols_match_board (test_schematic.SchematicTests) ... ok
+test_kicad_recovers_pin_numbers_and_nets (test_schematic.SchematicTests) ... ok
+test_library_covers_all_parts (test_schematic.SchematicTests) ... ok
+test_series_elements_share_a_row_in_electrical_order (test_schematic.SchematicTests) ... ok
+test_bad_download_is_not_published (test_sources.SourceTests) ... ok
+test_collect_resume_and_verify (test_sources.SourceTests) ... 已核验 datasheets/test.pdf  30 B
+已核验 datasheets/test.pdf  30 B
+已核验 datasheets/test.pdf  30 B
+ok
+test_orphan_file_is_not_accepted (test_sources.SourceTests) ... ok
+test_reject_symlink_target (test_sources.SourceTests) ... ok
+test_retry_short_read_and_timeout (test_sources.SourceTests) ... 已核验 datasheets/test.pdf  30 B
+ok
+test_wrong_commit_is_not_published (test_sources.SourceTests) ... ok
+test_refuse_changed_client_before_loading (test_transport.Integrity) ... ok
+test_refuse_non_interactive_login (test_transport.Integrity) ... ok
+test_bad_path_rejected_before_transfer (test_transport.Transfer) ... ok
+test_challenge (test_transport.Transfer) ... ok
+test_conflict_no_write (test_transport.Transfer) ... ok
+test_frozen_content (test_transport.Transfer) ... ok
+test_missing_real_directory (test_transport.Transfer) ... ok
+test_new_then_reuse (test_transport.Transfer) ... ok
+test_no_retry_after_uncertain_write (test_transport.Transfer) ... ok
+test_postcheck_required (test_transport.Transfer) ... ok
+test_probe_has_no_auth (test_transport.Transfer) ... ok
+test_source_path_replacement (test_transport.Transfer) ... ok
+test_tls_before_login (test_transport.Transfer) ... ok
+test_wrong_login_no_retry (test_transport.Transfer) ... ok
+test_changed_file_and_existing_output_rejected (test_windows_handoff.WindowsHandoff) ... ok
+test_cross_task (test_windows_handoff.WindowsHandoff) ... ok
+test_offline_return (test_windows_handoff.WindowsHandoff) ... ok
+test_open_track_fails (test_windows_handoff.WindowsHandoff) ... ok
+test_path_and_digest_checks (test_windows_handoff.WindowsHandoff) ... ok
+test_unrequested_value_change (test_windows_handoff.WindowsHandoff) ... ok
+test_untrusted_reply_rejected (test_windows_handoff.WindowsHandoff) ... ok
+
+----------------------------------------------------------------------
+Ran 54 tests in 18.164s
+
+OK

@@ -1,0 +1,43 @@
+{
+  "name": "lowpass",
+  "width": 40,
+  "height": 26,
+  "parts": [
+    {
+      "ref": "J1",
+      "kind": "header",
+      "value": "IN",
+      "nets": [
+        "IN",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R1",
+      "kind": "r",
+      "value": "1k",
+      "nets": [
+        "IN",
+        "OUT"
+      ]
+    },
+    {
+      "ref": "C1",
+      "kind": "c",
+      "value": "100nF",
+      "nets": [
+        "OUT",
+        "GND"
+      ]
+    },
+    {
+      "ref": "J2",
+      "kind": "header",
+      "value": "OUT",
+      "nets": [
+        "OUT",
+        "GND"
+      ]
+    }
+  ]
+}

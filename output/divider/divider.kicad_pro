@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "filename": "divider.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2,
+        "min_track_width": 0.2,
+        "min_copper_edge_clearance": 0.5
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.3
+      }
+    ]
+  },
+  "sheets": [
+    [
+      "599cbbe4-a0be-57c9-819c-dec4a648944d",
+      "Root"
+    ]
+  ]
+}

@@ -1,0 +1,22 @@
+test_chat_forwarding (test_agent.AgentTest.test_chat_forwarding) ... ok
+test_invalid_spec (test_agent.AgentTest.test_invalid_spec) ... ok
+test_led (test_agent.AgentTest.test_led) ... ok
+test_limits (test_agent.AgentTest.test_limits) ... ok
+test_press_example (test_agent.AgentTest.test_press_example) ... ok
+test_project (test_agent.AgentTest.test_project) ... ok
+test_review_duplicate_key (test_agent.AgentTest.test_review_duplicate_key) ... ok
+test_review_numbers (test_agent.AgentTest.test_review_numbers) ... ok
+test_review_quantities (test_agent.AgentTest.test_review_quantities) ... ok
+test_review_symlink (test_agent.AgentTest.test_review_symlink) ... ok
+test_review_uuids (test_agent.AgentTest.test_review_uuids) ... ok
+test_open_trace_cannot_pass (test_inspection.InspectionTests.test_open_trace_cannot_pass) ... ok
+test_swapped_led_cannot_pass (test_inspection.InspectionTests.test_swapped_led_cannot_pass) ... ok
+test_editable_symbols_match_board (test_schematic.SchematicTests.test_editable_symbols_match_board) ... ok
+test_kicad_recovers_pin_numbers_and_nets (test_schematic.SchematicTests.test_kicad_recovers_pin_numbers_and_nets) ... ok
+test_library_covers_all_parts (test_schematic.SchematicTests.test_library_covers_all_parts) ... ok
+test_series_elements_share_a_row_in_electrical_order (test_schematic.SchematicTests.test_series_elements_share_a_row_in_electrical_order) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.755s
+
+OK

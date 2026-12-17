@@ -1,0 +1,20 @@
+{
+    "changed": [],
+    "clean": true,
+    "drc": 0,
+    "erc": 0,
+    "errors": 0,
+    "kicad": "9.0.9",
+    "mode": "rehearsal",
+    "note": "Linux CLI rehearsal, no Windows login or GUI, no design changes",
+    "parity": 0,
+    "pins": 12,
+    "pins_match": true,
+    "reported_os": "Linux",
+    "sha256": "ce50fdfcad821c88f0896cc28e888105b1f447bae0d64f77b5010481f3c34690",
+    "task_id": "24efc285b3674606a08f652f1f73aa4a",
+    "task_sha256": "9372f209939576adae0f273fa90e83817a1f25366fee4a22dcc1c24309b02c00",
+    "unconnected": 0,
+    "values_match": true,
+    "warnings": 0
+}

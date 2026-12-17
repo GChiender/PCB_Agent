@@ -1,0 +1,35 @@
+{
+  "name": "divider",
+  "width": 40,
+  "height": 26,
+  "parts": [
+    {
+      "ref": "J1",
+      "kind": "header",
+      "value": "5V-IO",
+      "nets": [
+        "VCC",
+        "OUT",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R1",
+      "kind": "r",
+      "value": "10k",
+      "nets": [
+        "VCC",
+        "OUT"
+      ]
+    },
+    {
+      "ref": "R2",
+      "kind": "r",
+      "value": "10k",
+      "nets": [
+        "OUT",
+        "GND"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "button",
+  "width": 40,
+  "height": 26,
+  "parts": [
+    {
+      "ref": "J1",
+      "kind": "header",
+      "value": "3.3V-IO",
+      "nets": [
+        "VCC",
+        "OUT",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R1",
+      "kind": "r",
+      "value": "10k",
+      "nets": [
+        "VCC",
+        "OUT"
+      ]
+    },
+    {
+      "ref": "SW1",
+      "kind": "switch",
+      "value": "NO",
+      "nets": [
+        "OUT",
+        "GND"
+      ]
+    }
+  ]
+}

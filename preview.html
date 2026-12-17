@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>$name · PCB Agent</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f9f6;color:#182e28;font:15px/1.55 system-ui,"Noto Sans CJK SC",sans-serif}
+main{max-width:1380px;margin:auto;padding:0 clamp(16px,4vw,64px) 28px}
+header,nav,.between,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{min-height:66px;border-bottom:1px solid #c9d2cb;padding:12px 0}
+b,code,th,small{font-family:"DejaVu Sans Mono",monospace}
+header b{font-size:16px;letter-spacing:.6px}
+header b:before{content:"";border:5px solid #007555;display:inline-block;border-radius:50%;width:8px;height:8px;margin:0 10px -3px 0}
+nav{gap:18px}a{color:#006a4e;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9bb1a8}
+a:hover{text-decoration-color:currentColor}
+h1{font-size:clamp(22px,2vw,30px);line-height:1.4;margin:27px 0 7px;overflow-wrap:anywhere}
+.meta,footer{font-size:14px;color:#51655f}
+.grid{display:grid;grid-template-columns:minmax(0,1.56fr) minmax(352px,1fr);gap:clamp(20px,3vw,56px);margin:26px 0 30px}
+button{appearance:none;border:none;background:none;font:inherit;color:inherit;cursor:pointer}
+button[data-tab]{padding:11px 13px 10px;border-bottom:3px solid transparent}
+button[data-tab][aria-pressed=true]{border-color:#007555;font-weight:700}
+button:hover{background:#dbeae2}
+.view{background:#edf1ec;border:1px solid #d6ddd6;border-radius:6px;overflow:hidden;min-width:0}
+.view nav{padding:0 10px;border-bottom:1px solid #d6ddd6;justify-content:start;background:white;gap:4px}
+.pane{display:flex;align-items:center;justify-content:center;aspect-ratio:1.44;position:relative}
+.pane[hidden],.note[hidden]{display:none}
+#model{background:radial-gradient(#d5dcd6 .85px,transparent .9px) 0 0/16px 16px}
+.pane img,svg{width:100%;height:100%;object-fit:contain;position:absolute}
+svg{width:90%;height:90%;overflow:visible}
+#schema,#copper{background:white}
+#schema svg{width:96%;height:96%}
+.note{border-top:1px solid #d6ddd6;display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 14px;font-size:13px}
+.note span{margin-right:auto}
+h2{font-size:17px;margin:10px 0 12px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:10px 0;text-align:left;border-bottom:1px solid #d6ddd6}
+th{width:14%}
+td:nth-child(2){width:35%;overflow-wrap:anywhere;padding-right:6px}
+.pin{font:12px/1.6 "DejaVu Sans Mono",monospace;margin:2px 0;padding:2px 6px;background:#e7ede8;border-radius:4px}
+.pin.on{background:#006d52;color:white}
+[data-net]{transition:opacity .15s}
+.faded{opacity:.09}
+.tests{margin:22px 0 12px;padding:14px 0;border-top:2px solid #28463a}
+.tests div{display:flex;justify-content:space-between;margin:8px 0;font-size:14px}
+footer{border-top:1px solid #c9d2cb;padding-top:14px}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:12px}h1{margin-top:18px}nav{gap:12px}header{font-size:13px}button[data-tab]{padding:10px 9px}}
+</style>
+<main>
+<header><b>PCB Agent</b><nav><a href="design.json">连接表</a><a href="bom.csv" download>物料清单</a><a href="board.svg">PCB 原图</a><a href="schematic.svg">原理图原图</a></nav></header>
+<h1>$prompt</h1>
+<div class="meta"><code>$name</code>　 $w × $h mm　 双层通孔板　 $count 个元件</div>
+<div class="grid">
+<section>
+<div class="view">
+<nav aria-label="查看方式">$render<button data-tab="copper">PCB 走线</button><button data-tab="schema">原理图</button></nav>
+$image
+<div id="copper" class="pane">$overlay</div>
+<a id="schema" aria-label="KiCad 电路原理图" class="pane" href="schematic.svg">$circuit</a>
+<div id="legend" class="note"><b style="color:#a33123">━ 正面</b><b style="color:#1c64b6">━ 背面</b><span id="pick" aria-live="polite"></span><button id="reset">全部网络</button></div>
+</div>
+</section>
+<aside>
+<div class="between"><h2>元件与引脚</h2><span class="meta">点选网络查看走线</span></div>
+<table aria-label="网络按引脚编号排列"><tbody>$rows</tbody></table>
+<div class="tests">
+<b>KiCad $kicad</b>
+<div><a href="netlist.xml">网表核对</a><span>$pins_checked 脚相符</span></div>
+<div><a href="erc.json">电气规则 ERC</a><span>$erc 项</span></div>
+<div><a href="drc.json">板图规则 DRC</a><span>$drc 项 · $unconnected 未连接</span></div>
+<div><a href="check.json">图板差异 $parity 项</a><span>共 $errors 错误 · $warnings 警告</span></div>
+</div>
+</aside>
+</div>
+<footer><span>工程草案 · 所有符号使用无源引脚。电路功能、器件额定值与实板尚未验证。</span><code>$name.kicad_pro</code></footer>
+</main>
+<script>
+const all = selector => [...document.querySelectorAll(selector)];
+function tab(id){
+  all('.pane').forEach(e=>e.hidden=e.id!==id);
+  all('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===id));
+  document.getElementById('legend').hidden=id!=='copper';
+  if (id==='schema'){
+    const svg=document.querySelector('#schema svg');
+    const {x,y,width,height}=svg.getBBox();
+    if(width && height) svg.setAttribute('viewBox',[x-4,y-4,width+8,height+8].join(' '));
+  }
+}
+function pick(net){
+  tab('copper');
+  all('[data-net]').forEach(e=>e.classList.toggle('faded',!!net && e.dataset.net!==net));
+  all('[data-pick]').forEach(b=>{
+    b.classList.toggle('on',b.dataset.pick===net);
+    b.setAttribute('aria-pressed',b.dataset.pick===net);
+  });
+  document.getElementById('pick').textContent=net?'高亮 '+net:'';
+}
+all('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
+all('[data-pick]').forEach(b=>b.onclick=()=>pick(b.classList.contains('on')?'':b.dataset.pick));
+document.getElementById('reset').onclick=()=>pick('');
+tab('$first');
+</script>
+</html>

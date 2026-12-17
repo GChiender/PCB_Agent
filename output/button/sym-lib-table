@@ -1,0 +1,2 @@
+(sym_lib_table (version 7)
+ (lib (name "BoardAgent")(type "KiCad")(uri "${KIPRJMOD}/BoardAgent.kicad_sym")(options "")(descr "")))

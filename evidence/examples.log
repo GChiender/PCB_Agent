@@ -1,0 +1,10 @@
+output/press/index.html
+{"kicad": "9.0.9", "pins_checked": 12, "pins_match": true, "erc": 0, "drc": 0, "parity": 0, "unconnected": 0, "errors": 0, "warnings": 0}
+output/indicator/index.html
+{"kicad": "9.0.9", "pins_checked": 10, "pins_match": true, "erc": 0, "drc": 0, "parity": 0, "unconnected": 0, "errors": 0, "warnings": 0}
+output/button/index.html
+{"kicad": "9.0.9", "pins_checked": 7, "pins_match": true, "erc": 0, "drc": 0, "parity": 0, "unconnected": 0, "errors": 0, "warnings": 0}
+output/lowpass/index.html
+{"kicad": "9.0.9", "pins_checked": 8, "pins_match": true, "erc": 0, "drc": 0, "parity": 0, "unconnected": 0, "errors": 0, "warnings": 0}
+output/divider/index.html
+{"kicad": "9.0.9", "pins_checked": 7, "pins_match": true, "erc": 0, "drc": 0, "parity": 0, "unconnected": 0, "errors": 0, "warnings": 0}

@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+import argparse
+import json
+import os
+import sys
+from pathlib import Path
+
+from design import interpret, validate
+
+
+def unique_fields(pairs):
+    obj = {}
+    for key, value in pairs:
+        if key in obj:
+            raise ValueError(f'JSON 中字段 {key} 重复')
+        obj[key] = value
+    return obj
+
+
+def main():
+    parser = argparse.ArgumentParser(description='本地 PCB 设计助手 · KiCad 9')
+    actions = parser.add_subparsers(dest='action', required=True)
+    chat = actions.add_parser('chat', help='在项目中启动交互式 Codex，会使用当前账号和额度')
+    chat.add_argument('prompt', nargs='?', help='自由描述板子或检索任务')
+    for name, help_text in [
+        ('plan', '预览快捷需求的按脚网表'),
+        ('draw', '用中文快捷需求生成工程'),
+        ('build', '从 JSON 网表生成工程'),
+    ]:
+        sub = actions.add_parser(name, help=help_text)
+        sub.add_argument('source', metavar='JSON' if name == 'build' else '需求')
+        if name == 'build':
+            sub.add_argument('--brief', help='将需求原文随工程保留，仅作记录')
+        if name != 'plan':
+            sub.add_argument('--render', action='store_true', help='另存 KiCad 3D 预览图')
+            sub.add_argument('-o', '--output', type=Path, help='新的工程目录')
+    args = parser.parse_args()
+    if args.action == 'chat':
+        # Keep the full request as a single argument. Never interpolate it into a shell.
+        cmd = [
+            'codex',
+            '--cd',
+            str(Path(__file__).resolve().parent),
+            '--sandbox',
+            'workspace-write',
+        ]
+        if args.prompt:
+            cmd.append('请按本目录 AGENTS.md 中的 PCB Agent 工作方式处理以下请求。\n' + args.prompt)
+        os.execvp(cmd[0], cmd)
+    raw = (
+        json.loads(Path(args.source).read_text(), object_pairs_hook=unique_fields)
+        if args.action == 'build'
+        else interpret(args.source)
+    )
+    spec = validate(raw)
+    if args.action == 'plan':
+        print(json.dumps(raw, indent=2, ensure_ascii=False))
+        return
+    from project import generate
+    from datetime import datetime
+
+    dest = args.output or Path('output') / (
+        spec['name'] + '-' + datetime.now().strftime('%Y%m%d-%H%M%S-%f')
+    )
+    generate(spec, raw, dest, args.source if args.action == 'draw' else args.brief, args.render)
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (ValueError, OSError, RuntimeError) as exc:
+        print(f'停止生成 · {exc}', file=sys.stderr)
+        sys.exit(2)

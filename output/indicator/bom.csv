@@ -1,0 +1,6 @@
+﻿位号,类别,参数,封装,网络（按引脚序号）
+J1,header,5V,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"VCC, GND"
+R1,r,680,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"VCC, A1"
+D1,led,RED,LED_THT:LED_D3.0mm,"GND, A1"
+R2,r,680,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"VCC, A2"
+D2,led,RED,LED_THT:LED_D3.0mm,"GND, A2"

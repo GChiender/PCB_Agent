@@ -1,0 +1,34 @@
+#!/bin/sh
+# Use the unpacked KiCad distribution only for this process and its children.
+set -eu
+app=kicad-cli
+if [ "${0##*/}" = open-project ]; then
+    app=kicad
+    if [ "$#" -ne 1 ] || [ ! -f "$1" ]; then
+        echo "用法: $0 path/to/design.kicad_pro" >&2
+        exit 2
+    fi
+    set -- "$(realpath -- "$1")"
+fi
+prefix="${PCB_AGENT_KICAD_ROOT:-$HOME/.local/opt/pcb-agent-kicad}/usr"
+if [ -x "$prefix/bin/$app" ]; then
+    export LD_LIBRARY_PATH="$prefix/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+    export PATH="$prefix/bin:$PATH"
+    export KICAD_STOCK_DATA_HOME="$prefix/share/kicad"
+    export KICAD9_FOOTPRINT_DIR="$KICAD_STOCK_DATA_HOME/footprints"
+    export KICAD9_SYMBOL_DIR="$KICAD_STOCK_DATA_HOME/symbols"
+    export KICAD9_TEMPLATE_DIR="$KICAD_STOCK_DATA_HOME/template"
+    export KICAD9_3DMODEL_DIR="$KICAD_STOCK_DATA_HOME/3dmodels"
+    # KiCad otherwise hardcodes /usr/lib for its STEP loader.
+    if [ -d "$prefix/plugins/3d" ] && [ -d "$prefix/schemas" ]; then
+        export KICAD_RUN_FROM_BUILD_DIR=1
+    fi
+    export KICAD_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}/pcb-agent/kicad"
+    exec "$prefix/bin/$app" "$@"
+fi
+system_app=$(command -v "$app" || true)
+if [ -n "$system_app" ] && ! [ "$0" -ef "$system_app" ]; then
+    exec "$system_app" "$@"
+fi
+echo "缺少 KiCad。请安装 KiCad 9 或按 tools/KICAD.md 配置本地版本。" >&2
+exit 127

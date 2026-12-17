@@ -1,0 +1,52 @@
+{
+  "name": "indicator",
+  "width": 40,
+  "height": 25,
+  "parts": [
+    {
+      "ref": "J1",
+      "kind": "header",
+      "value": "5V",
+      "nets": [
+        "VCC",
+        "GND"
+      ]
+    },
+    {
+      "ref": "R1",
+      "kind": "r",
+      "value": "680",
+      "nets": [
+        "VCC",
+        "A1"
+      ]
+    },
+    {
+      "ref": "D1",
+      "kind": "led",
+      "value": "RED",
+      "nets": [
+        "GND",
+        "A1"
+      ]
+    },
+    {
+      "ref": "R2",
+      "kind": "r",
+      "value": "680",
+      "nets": [
+        "VCC",
+        "A2"
+      ]
+    },
+    {
+      "ref": "D2",
+      "kind": "led",
+      "value": "RED",
+      "nets": [
+        "GND",
+        "A2"
+      ]
+    }
+  ]
+}

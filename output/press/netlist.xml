@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>press.kicad_sch</source>
+    <date>2026-12-16T22:49:02-0800</date>
+    <tool>Eeschema 9.0.9-9.0.9~ubuntu22.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>press</title>
+        <company>BoardAgent</company>
+        <rev/>
+        <date/>
+        <source>press.kicad_sch</source>
+        <comment number="1" value="DRAFT  /  Verify component pinouts and ratings before fabrication."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="D1">
+      <value>RED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="LED_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="press.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f476a9c-597b-592c-a4f3-ac56d6d7c014</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>RED</value>
+      <footprint>LED_THT:LED_D3.0mm</footprint>
+      <fields>
+        <field name="Footprint">LED_THT:LED_D3.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="LED_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="press.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4036bb06-be99-5962-919e-71c9011e38ee</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>5V</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="HEADER_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="press.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>270b21fe-a888-502f-a8f4-383901272b12</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>680</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="R_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="press.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ebec408-4f13-5dce-b9ff-ddd3c292757c</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>680</value>
+      <footprint>Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</footprint>
+      <fields>
+        <field name="Footprint">Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="R_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="press.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>155959ba-4a06-5eb9-b406-da661fcd478f</tstamps>
+    </comp>
+    <comp ref="SW1">
+      <value>NO</value>
+      <footprint>Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243</footprint>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BoardAgent" part="SWITCH_2" description=""/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="press.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adba6e29-1fe6-5b2d-a643-6daf542fb44d</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BoardAgent" part="HEADER_2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">HEADER_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardAgent" part="LED_2">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardAgent" part="R_2">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BoardAgent" part="SWITCH_2">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SWITCH_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BoardAgent">
+      <uri>BoardAgent.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="A1" class="Default">
+      <node ref="D1" pin="2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="2" name="A2" class="Default">
+      <node ref="D2" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="GND" class="Default">
+      <node ref="D1" pin="1" pintype="passive"/>
+      <node ref="D2" pin="1" pintype="passive"/>
+      <node ref="J1" pin="2" pintype="passive"/>
+    </net>
+    <net code="4" name="SW_OUT" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+    </net>
+    <net code="5" name="VCC" class="Default">
+      <node ref="J1" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

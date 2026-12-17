@@ -1,0 +1,4 @@
+﻿位号,类别,参数,封装,网络（按引脚序号）
+J1,header,3.3V-IO,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,"VCC, OUT, GND"
+R1,r,10k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"VCC, OUT"
+SW1,switch,NO,Button_Switch_THT:SW_PUSH_1P1T_6x3.5mm_H4.3_APEM_MJTP1243,"OUT, GND"

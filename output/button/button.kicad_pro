@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "filename": "button.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.2,
+        "min_track_width": 0.2,
+        "min_copper_edge_clearance": 0.5
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.3
+      }
+    ]
+  },
+  "sheets": [
+    [
+      "530b1901-fb36-58c1-b572-38242ccbc4a6",
+      "Root"
+    ]
+  ]
+}

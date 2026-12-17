@@ -1,0 +1,5 @@
+﻿位号,类别,参数,封装,网络（按引脚序号）
+J1,header,IN,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"IN, GND"
+R1,r,1k,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"IN, OUT"
+C1,c,100nF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,"OUT, GND"
+J2,header,OUT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,"OUT, GND"
