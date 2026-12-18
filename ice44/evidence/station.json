@@ -1,0 +1,112 @@
+{
+  "langgraph": {
+    "action": "station",
+    "engine": "langgraph",
+    "host": "Linux",
+    "input": "d2a86232a8bc449eb1523cec74f0ae42d594cb8e18d577548fecb89aab6599fe",
+    "kicad": "9.0.9",
+    "layers": 44,
+    "pcb_rnd": "CHECKED",
+    "project_files": 78,
+    "python": "3.12.14",
+    "release": "BLOCKED",
+    "reports": {
+      "Core": {
+        "errors": 0,
+        "sheets": 5,
+        "terminals": 1144,
+        "warnings": 0
+      },
+      "PLL": {
+        "errors": 0,
+        "sheets": 1,
+        "terminals": 192,
+        "warnings": 0
+      },
+      "PinMap": {
+        "errors": 0,
+        "sheets": 43,
+        "terminals": 34292,
+        "warnings": 655
+      },
+      "S44": {
+        "errors": 0,
+        "sheets": 17,
+        "terminals": 4096,
+        "warnings": 0
+      }
+    },
+    "signoff": false,
+    "status": "HOLD",
+    "steps": [
+      "start",
+      "board",
+      "diagrams",
+      "erc",
+      "editor",
+      "finish"
+    ],
+    "training": "GUIDED",
+    "versions": {
+      "R10": "0c62508a17e82541ba067158d73969fe251a5b71aed2895027a94a27995b5ffc",
+      "R11": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b",
+      "R12": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+      "R6": "d5120d4185fef1b809ada6c52dbbfadbf3508962c59f8a49c96e1cc36168244e",
+      "R7": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c",
+      "R8": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+      "R9": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca"
+    },
+    "whole_drc": "HISTORICAL_MATCH_ONLY"
+  },
+  "python": {
+    "action": "station",
+    "engine": "python",
+    "host": "Linux",
+    "input": "d2a86232a8bc449eb1523cec74f0ae42d594cb8e18d577548fecb89aab6599fe",
+    "kicad": "NOT_RUN",
+    "layers": 44,
+    "pcb_rnd": "NOT_RUN",
+    "project_files": 78,
+    "python": "3.10.12",
+    "release": "BLOCKED",
+    "signoff": false,
+    "status": "HOLD",
+    "steps": [
+      "start",
+      "board",
+      "diagrams",
+      "finish"
+    ],
+    "training": "GUIDED",
+    "versions": {
+      "R10": "0c62508a17e82541ba067158d73969fe251a5b71aed2895027a94a27995b5ffc",
+      "R11": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b",
+      "R12": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+      "R6": "d5120d4185fef1b809ada6c52dbbfadbf3508962c59f8a49c96e1cc36168244e",
+      "R7": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c",
+      "R8": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+      "R9": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca"
+    },
+    "whole_drc": "HISTORICAL_MATCH_ONLY"
+  },
+  "release": "BLOCKED",
+  "runner": "051dd5cf6de6217869febae77d447a4d6f033cb2e7defc972801a32acefe87f3",
+  "texts": {
+    "Core": {
+      "pages": 5,
+      "sha256": "a92594b123f919f49bf28478b0fe35c24af4b82bd99c8fdae8ab57c6d0b69442"
+    },
+    "PLL": {
+      "pages": 1,
+      "sha256": "ca214a047b9d911bbd5270e5be0bf8cdf798ad62ae4a8213f8aa2e97b2e3be41"
+    },
+    "PinMap": {
+      "pages": 43,
+      "sha256": "74a9f4f8fd01b90aed6254d72d3103f95053363d294771d077b480ea68235a78"
+    },
+    "S44": {
+      "pages": 17,
+      "sha256": "8911f07145206055c5e2439de5ae8c3148a01a57290fb0f15d4d4bdd7795624a"
+    }
+  }
+}

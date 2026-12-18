@@ -1,0 +1,528 @@
+{
+  "at_step": 37,
+  "bytes": 19771496743,
+  "candidates": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "eda_sha256": {
+    "masks": "c780919809d5438ccb047db9a5b410a38451ad966b6ec28fe58e7d36ac14a23a",
+    "objects": "8e2b87cab0326d455745a2abc6d99a6a2a1cb0f8ecec9a8a35a60532a8dfe164",
+    "plain": "7a81f5572c95ca216e5a830ac80f8db9435f1c3e503be2f9b1accc4e3b964768"
+  },
+  "engine": "langgraph",
+  "events": [
+    {
+      "candidate": null,
+      "checked": [],
+      "number": 1,
+      "task": "ice44.compare"
+    },
+    {
+      "candidate": null,
+      "checked": [
+        "r3f/S44-R3.lht"
+      ],
+      "number": 2,
+      "task": "ice44.guided"
+    },
+    {
+      "candidate": null,
+      "checked": [],
+      "number": 3,
+      "task": "ice44.context"
+    },
+    {
+      "candidate": null,
+      "checked": [],
+      "number": 4,
+      "task": "ice44.continuity"
+    },
+    {
+      "candidate": null,
+      "checked": [],
+      "number": 5,
+      "task": "ice44.relief"
+    },
+    {
+      "candidate": null,
+      "checked": [],
+      "number": 6,
+      "task": "ice44.refined"
+    },
+    {
+      "candidate": 4,
+      "checked": [
+        "r4/S44-R4.lht",
+        "r4/native/roundtrip.lht",
+        "r4/native/nets.tdx",
+        "r4/native/stackup.tdx"
+      ],
+      "number": 7,
+      "task": "ice44.refined"
+    },
+    {
+      "candidate": 4,
+      "checked": [],
+      "number": 8,
+      "task": "ice44.revision"
+    },
+    {
+      "candidate": 4,
+      "checked": [],
+      "number": 9,
+      "task": "ice44.drillcheck"
+    },
+    {
+      "candidate": 4,
+      "checked": [],
+      "number": 10,
+      "task": "ice44.refined"
+    },
+    {
+      "candidate": 5,
+      "checked": [
+        "r5/S44-R5.lht",
+        "r5/native/roundtrip.lht",
+        "r5/native/nets.tdx",
+        "r5/native/stackup.tdx"
+      ],
+      "number": 11,
+      "task": "ice44.refined"
+    },
+    {
+      "candidate": 5,
+      "checked": [],
+      "number": 12,
+      "task": "ice44.separation"
+    },
+    {
+      "candidate": 5,
+      "checked": [],
+      "number": 13,
+      "task": "ice44.correct"
+    },
+    {
+      "candidate": 5,
+      "checked": [],
+      "number": 14,
+      "task": "ice44.refined"
+    },
+    {
+      "candidate": 6,
+      "checked": [
+        "r6/S44-R6.lht",
+        "r6/native/roundtrip.lht",
+        "r6/native/nets.tdx",
+        "r6/native/stackup.tdx"
+      ],
+      "number": 15,
+      "task": "ice44.refined"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 16,
+      "task": "ice44.separation"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 17,
+      "task": "ice44.margins"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 18,
+      "task": "ice44.atlas"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 19,
+      "task": "ice44.ledger"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 20,
+      "task": "ice44.ledger"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 21,
+      "task": "ice44.closure"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 22,
+      "task": "ice44.viafaces"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 23,
+      "task": "ice44.curves"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 24,
+      "task": "ice44.return_paths"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 25,
+      "task": "ice44.sheets"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 26,
+      "task": "ice44.pinmap"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 27,
+      "task": "ice44.clocks"
+    },
+    {
+      "candidate": 6,
+      "checked": [],
+      "number": 28,
+      "task": "ice44.inspection"
+    },
+    {
+      "candidate": 7,
+      "checked": [
+        "r7/S44-R7.lht"
+      ],
+      "number": 29,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 7,
+      "checked": [],
+      "number": 30,
+      "task": "ice44.necks"
+    },
+    {
+      "candidate": 7,
+      "checked": [],
+      "number": 31,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 7,
+      "checked": [],
+      "number": 32,
+      "task": "ice44.necks"
+    },
+    {
+      "candidate": 7,
+      "checked": [],
+      "number": 33,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 7,
+      "checked": [],
+      "number": 34,
+      "task": "ice44.lineage"
+    },
+    {
+      "candidate": 7,
+      "checked": [],
+      "number": 35,
+      "task": "ice44.lineage"
+    },
+    {
+      "candidate": 8,
+      "checked": [
+        "r8/S44-R8.lht"
+      ],
+      "number": 36,
+      "task": "ice44.pcie"
+    },
+    {
+      "candidate": 8,
+      "checked": [],
+      "number": 37,
+      "task": "ice44.launch"
+    },
+    {
+      "candidate": 8,
+      "checked": [],
+      "number": 38,
+      "task": "ice44.body"
+    },
+    {
+      "candidate": 8,
+      "checked": [],
+      "number": 39,
+      "task": "ice44.solid"
+    },
+    {
+      "candidate": 8,
+      "checked": [],
+      "number": 40,
+      "task": "ice44.solidview"
+    },
+    {
+      "candidate": 9,
+      "checked": [
+        "r9/S44-R9.lht"
+      ],
+      "number": 41,
+      "task": "ice44.widen"
+    },
+    {
+      "candidate": 10,
+      "checked": [
+        "r10/S44-R10.lht"
+      ],
+      "number": 42,
+      "task": "ice44.balance"
+    },
+    {
+      "candidate": 11,
+      "checked": [
+        "r11/S44-R11.lht"
+      ],
+      "number": 43,
+      "task": "ice44.islands"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 44,
+      "task": "ice44.padcase"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 45,
+      "task": "ice44.pcicheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 46,
+      "task": "ice44.wcheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 47,
+      "task": "ice44.wcheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 48,
+      "task": "ice44.finalcheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 49,
+      "task": "ice44.pcicheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 50,
+      "task": "ice44.wcheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 51,
+      "task": "ice44.wcheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 52,
+      "task": "ice44.finalcheck"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 53,
+      "task": "ice44.backdrill"
+    },
+    {
+      "candidate": 11,
+      "checked": [],
+      "number": 54,
+      "task": "ice44.sweep"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r12/S44-R12.lht"
+      ],
+      "number": 55,
+      "task": "ice44.masks"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 56,
+      "task": "ice44.sweep"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 57,
+      "task": "ice44.tandem"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 58,
+      "task": "ice44.fabrication"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 59,
+      "task": "ice44.density"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r7/native/roundtrip.lht",
+        "r7/native/nets.tdx",
+        "r7/native/stackup.tdx"
+      ],
+      "number": 60,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r8/native/roundtrip.lht",
+        "r8/native/nets.tdx",
+        "r8/native/stackup.tdx"
+      ],
+      "number": 61,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r9/native/roundtrip.lht",
+        "r9/native/nets.tdx",
+        "r9/native/stackup.tdx"
+      ],
+      "number": 62,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r10/native/roundtrip.lht",
+        "r10/native/nets.tdx",
+        "r10/native/stackup.tdx"
+      ],
+      "number": 63,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r11/native/roundtrip.lht",
+        "r11/native/nets.tdx",
+        "r11/native/stackup.tdx"
+      ],
+      "number": 64,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 12,
+      "checked": [
+        "r12/native/roundtrip.lht",
+        "r12/native/nets.tdx",
+        "r12/native/stackup.tdx"
+      ],
+      "number": 65,
+      "task": "ice44.stitch"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 66,
+      "task": "ice44.masks"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 67,
+      "task": "ice44.masks"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 68,
+      "task": "ice44.ringcheck"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 69,
+      "task": "ice44.core"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 70,
+      "task": "ice44.powerdraw"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 71,
+      "task": "ice44.webs"
+    },
+    {
+      "candidate": 12,
+      "checked": [],
+      "number": 72,
+      "task": "ice44.repeat"
+    }
+  ],
+  "full_board": "REBUILT",
+  "proof": "786aa05cb448f30a26908834c6a0a285f0eb18c9b2071fef7f3ff6c482a55c3a",
+  "release": "BLOCKED",
+  "repeat": "d95f45964330571691ad0bc008d9cfe9322d2b561b21010d98cfdd45b1e42282",
+  "signoff": false,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "status": "HOLD",
+  "verified": 297,
+  "verified_on_disk": [
+    "script",
+    "langgraph"
+  ],
+  "versions": {
+    "base": "3.14.7",
+    "kicad": "9.0.9",
+    "langgraph": "1.3.2",
+    "pcb_rnd": "This is pcb-rnd 3.0.3 (non-svn)",
+    "sql": "3.53.2"
+  },
+  "whole_drc": "HISTORICAL_MATCH_ONLY"
+}

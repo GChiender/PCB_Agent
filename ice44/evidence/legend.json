@@ -1,0 +1,58 @@
+{
+  "catalog": "c39eaccf58cc03a0c08e5feee7f7805ac98af5f64def7d61e826034191b8f7e1",
+  "checks": {
+    "alias": {
+      "code": 0,
+      "sha256": "ec75022968eae4507a1ff20a71ff80394cc18cf175d464d0d0d3fda1e55d0dbc",
+      "status": "EVIDENCE"
+    },
+    "damaged": {
+      "code": 2,
+      "sha256": "155863ee8165ded8dd50cd7dcaf39a50cc7e78e8b7eeb333f19fc45e0f85586e",
+      "status": "RETURN"
+    },
+    "empty": {
+      "code": 2,
+      "sha256": "25c265c17e991b7958130cbd192b33434a7be5841ac3f531e0625d9378ce5709",
+      "status": "RETURN"
+    },
+    "first": {
+      "code": 0,
+      "sha256": "5352bbc837dd6612e6fae82f0f967bb2816f6f2c23cff9c70d4508d90d73892e",
+      "status": "EVIDENCE"
+    },
+    "nc": {
+      "code": 0,
+      "sha256": "40198e40f9e612fd8908fb87b10d606c1d4c1b1fd9e5baa7e61df0fcc2e60437",
+      "status": "EVIDENCE"
+    },
+    "not_singleton": {
+      "code": 2,
+      "sha256": "25c265c17e991b7958130cbd192b33434a7be5841ac3f531e0625d9378ce5709",
+      "status": "RETURN"
+    },
+    "second": {
+      "code": 0,
+      "sha256": "5352bbc837dd6612e6fae82f0f967bb2816f6f2c23cff9c70d4508d90d73892e",
+      "status": "EVIDENCE"
+    },
+    "symbol": {
+      "code": 0,
+      "sha256": "ae109648f035a05674fcd88d0b07d6f3ae61ee7c3453463bb86497750f1556f8",
+      "status": "EVIDENCE"
+    },
+    "unknown": {
+      "code": 2,
+      "sha256": "25c265c17e991b7958130cbd192b33434a7be5841ac3f531e0625d9378ce5709",
+      "status": "RETURN"
+    }
+  },
+  "engines": [
+    "python",
+    "langgraph"
+  ],
+  "entries": 655,
+  "exact": 1310,
+  "release": "BLOCKED",
+  "source": "f65a972c08409d04564317e5209377896ae69fe48d55b0f2868bc5700f28ed8c"
+}

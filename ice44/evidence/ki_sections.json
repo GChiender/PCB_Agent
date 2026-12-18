@@ -1,0 +1,342 @@
+{
+  "converter": "37c67cd0ab79c707dee6245c78628b50a20f041e5d8e9a3eb0f2d069ab4280bd",
+  "layout": {
+    "release": "BLOCKED",
+    "sections": {
+      "L01-L26": {
+        "fingerprints": {
+          "edge": "5deb94651809529d910c7aabc87d80f37cd72b331c8f91ac93eaa2e2d6be1124",
+          "part": "01e943b24d6dc9ceac073de5d3ffb546225c129d1b75a49d4ae7158cff99da8c",
+          "pin": "535a4903cac9e1fa7ccc0e15ea8b472ab0907daf2cef1fe37a10f812e2263a93",
+          "track": "7341dfd6bfed2fd06c942d4e3214dfdf3a9479531ea3dc432736ec287d7262db",
+          "via": "1b2a0d3fd1600891382de70387705c2605561dd2f3f4ebba1a1eb7d485f2b197",
+          "zone": "6bd156ccf28d4719fb3ba66f7af4e7df34972cb8bb9a7f36dc7e19333ddd6413"
+        },
+        "layers": [
+          "Cu01_TOP",
+          "Cu02_L02_GND",
+          "Cu03_L03_SIG1",
+          "Cu04_L04_GND",
+          "Cu05_L05_SIG2",
+          "Cu06_L06_GND",
+          "Cu07_L07_SIG3",
+          "Cu08_L08_GND",
+          "Cu09_L09_SIG4",
+          "Cu10_L10_GND",
+          "Cu11_L11_SIG5",
+          "Cu12_L12_GND",
+          "Cu13_L13_VCC_GND",
+          "Cu14_L14_VCC_GND",
+          "Cu15_L15_GND",
+          "Cu16_L16_SIG6",
+          "Cu17_L17_GND",
+          "Cu18_L18_SIG7",
+          "Cu19_L19_GND",
+          "Cu20_L20_SIG8",
+          "Cu21_L21_GND",
+          "Cu22_L22_SIG9",
+          "Cu23_L23_GND",
+          "Cu24_L24_SIG10",
+          "Cu25_L25_GND",
+          "Cu26_L26_BOTTOM_N1"
+        ],
+        "line_count": [
+          16416,
+          0,
+          17234,
+          0,
+          86643,
+          0,
+          86320,
+          0,
+          78265,
+          0,
+          90269,
+          0,
+          0,
+          0,
+          0,
+          92545,
+          0,
+          102987,
+          0,
+          98617,
+          0,
+          101590,
+          0,
+          45197,
+          0,
+          0
+        ],
+        "objects": {
+          "edge": 294,
+          "part": 2524,
+          "pin": 19609,
+          "track": 816083,
+          "vertices": 11044005,
+          "via": 39047,
+          "windows": 146302,
+          "zone": 6691
+        },
+        "omitted": 94360,
+        "seam_pins": 247,
+        "seam_vias": 8488,
+        "shifted": 1
+      },
+      "L27-L44": {
+        "fingerprints": {
+          "edge": "5deb94651809529d910c7aabc87d80f37cd72b331c8f91ac93eaa2e2d6be1124",
+          "part": "591ce7a750912814ff3a8c09b56cd8b6a8112364fbc8e785a0aed3daad20d891",
+          "pin": "4dc99a85092a0254a61b8f85597dd563be1a6561597fb23b8db08df8a1b50ea5",
+          "track": "38ad9679af45cc1e0e9e922dadec5cff47cd11beccc87bfef5872165d7093843",
+          "via": "505d5cd61b0280e1013031b8ce5c74b72eb890e520a5b4fc36691b0bc02e01bb",
+          "zone": "3dedf085bf1aa2f813ed3dabbe79370c880ff25c58fd09ed5d1d5394534e13fa"
+        },
+        "layers": [
+          "Cu27_L27_TOP_GND",
+          "Cu28_L28_SIG11",
+          "Cu29_L29_GND",
+          "Cu30_L30_VCC_SIG",
+          "Cu31_L31_VCC_GND",
+          "Cu32_L32_GND",
+          "Cu33_L33_VCC_GND",
+          "Cu34_L34_VCC_SIG",
+          "Cu35_L35_GND",
+          "Cu36_L36_VCC_SIG",
+          "Cu37_L37_VCC_GND",
+          "Cu38_L38_VCC_SIG",
+          "Cu39_L39_GND",
+          "Cu40_L40_VCC_SIG",
+          "Cu41_L41_GND",
+          "Cu42_L42_SIG12",
+          "Cu43_L43_GND",
+          "Cu44_BOTTOM"
+        ],
+        "line_count": [
+          0,
+          6688,
+          0,
+          207,
+          161,
+          0,
+          135,
+          0,
+          0,
+          298,
+          0,
+          298,
+          0,
+          829,
+          0,
+          2817,
+          0,
+          8538
+        ],
+        "objects": {
+          "edge": 294,
+          "part": 5886,
+          "pin": 15019,
+          "track": 19971,
+          "vertices": 6276903,
+          "via": 25114,
+          "windows": 93923,
+          "zone": 1299
+        },
+        "seam_pins": 247,
+        "seam_vias": 8488,
+        "shifted": 78
+      }
+    },
+    "sha256": {
+      "S44-R12-L01-L26-REVIEW.kicad_pcb": "41566c9e132e6ee400e572aa4f7a295bf31f36b5015d9969cf18fc306ff14ff3",
+      "S44-R12-L27-L44-REVIEW.kicad_pcb": "3671fd470af22fa12290d01735eaa10882e8ae0119a2d9bc92b292588ff3c5d7",
+      "anchors.tsv": "4ba84b1fc9e2ea247b70cb98cb2728a9890643d14ea2d074707faa9887f2d6c6",
+      "interface.tsv": "fc1d22509eb745f95cd398845ae066f70aabfc498c4672cdd20372b238408abe"
+    },
+    "signoff": false,
+    "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+    "zones": "UNFILLED_LOCKED"
+  },
+  "native": {
+    "L01-L26": {
+      "fingerprints": {
+        "edge": "5deb94651809529d910c7aabc87d80f37cd72b331c8f91ac93eaa2e2d6be1124",
+        "part": "01e943b24d6dc9ceac073de5d3ffb546225c129d1b75a49d4ae7158cff99da8c",
+        "pin": "535a4903cac9e1fa7ccc0e15ea8b472ab0907daf2cef1fe37a10f812e2263a93",
+        "track": "7341dfd6bfed2fd06c942d4e3214dfdf3a9479531ea3dc432736ec287d7262db",
+        "via": "1b2a0d3fd1600891382de70387705c2605561dd2f3f4ebba1a1eb7d485f2b197",
+        "zone": "6bd156ccf28d4719fb3ba66f7af4e7df34972cb8bb9a7f36dc7e19333ddd6413"
+      },
+      "layers": [
+        "Cu01_TOP",
+        "Cu02_L02_GND",
+        "Cu03_L03_SIG1",
+        "Cu04_L04_GND",
+        "Cu05_L05_SIG2",
+        "Cu06_L06_GND",
+        "Cu07_L07_SIG3",
+        "Cu08_L08_GND",
+        "Cu09_L09_SIG4",
+        "Cu10_L10_GND",
+        "Cu11_L11_SIG5",
+        "Cu12_L12_GND",
+        "Cu13_L13_VCC_GND",
+        "Cu14_L14_VCC_GND",
+        "Cu15_L15_GND",
+        "Cu16_L16_SIG6",
+        "Cu17_L17_GND",
+        "Cu18_L18_SIG7",
+        "Cu19_L19_GND",
+        "Cu20_L20_SIG8",
+        "Cu21_L21_GND",
+        "Cu22_L22_SIG9",
+        "Cu23_L23_GND",
+        "Cu24_L24_SIG10",
+        "Cu25_L25_GND",
+        "Cu26_L26_BOTTOM_N1"
+      ],
+      "line_count": [
+        16416,
+        0,
+        17234,
+        0,
+        86643,
+        0,
+        86320,
+        0,
+        78265,
+        0,
+        90269,
+        0,
+        0,
+        0,
+        0,
+        92545,
+        0,
+        102987,
+        0,
+        98617,
+        0,
+        101590,
+        0,
+        45197,
+        0,
+        0
+      ],
+      "notes": 3,
+      "objects": {
+        "edge": 294,
+        "part": 2524,
+        "pin": 19609,
+        "track": 816083,
+        "vertices": 11044005,
+        "via": 39047,
+        "windows": 146302,
+        "zone": 6691
+      },
+      "release": "BLOCKED",
+      "signoff": false,
+      "source": "41566c9e132e6ee400e572aa4f7a295bf31f36b5015d9969cf18fc306ff14ff3",
+      "version": "9.0.9-9.0.9~ubuntu22.04.1"
+    },
+    "L27-L44": {
+      "fingerprints": {
+        "edge": "5deb94651809529d910c7aabc87d80f37cd72b331c8f91ac93eaa2e2d6be1124",
+        "part": "591ce7a750912814ff3a8c09b56cd8b6a8112364fbc8e785a0aed3daad20d891",
+        "pin": "4dc99a85092a0254a61b8f85597dd563be1a6561597fb23b8db08df8a1b50ea5",
+        "track": "38ad9679af45cc1e0e9e922dadec5cff47cd11beccc87bfef5872165d7093843",
+        "via": "505d5cd61b0280e1013031b8ce5c74b72eb890e520a5b4fc36691b0bc02e01bb",
+        "zone": "3dedf085bf1aa2f813ed3dabbe79370c880ff25c58fd09ed5d1d5394534e13fa"
+      },
+      "layers": [
+        "Cu27_L27_TOP_GND",
+        "Cu28_L28_SIG11",
+        "Cu29_L29_GND",
+        "Cu30_L30_VCC_SIG",
+        "Cu31_L31_VCC_GND",
+        "Cu32_L32_GND",
+        "Cu33_L33_VCC_GND",
+        "Cu34_L34_VCC_SIG",
+        "Cu35_L35_GND",
+        "Cu36_L36_VCC_SIG",
+        "Cu37_L37_VCC_GND",
+        "Cu38_L38_VCC_SIG",
+        "Cu39_L39_GND",
+        "Cu40_L40_VCC_SIG",
+        "Cu41_L41_GND",
+        "Cu42_L42_SIG12",
+        "Cu43_L43_GND",
+        "Cu44_BOTTOM"
+      ],
+      "line_count": [
+        0,
+        6688,
+        0,
+        207,
+        161,
+        0,
+        135,
+        0,
+        0,
+        298,
+        0,
+        298,
+        0,
+        829,
+        0,
+        2817,
+        0,
+        8538
+      ],
+      "notes": 3,
+      "objects": {
+        "edge": 294,
+        "part": 5886,
+        "pin": 15019,
+        "track": 19971,
+        "vertices": 6276903,
+        "via": 25114,
+        "windows": 93923,
+        "zone": 1299
+      },
+      "release": "BLOCKED",
+      "signoff": false,
+      "source": "3671fd470af22fa12290d01735eaa10882e8ae0119a2d9bc92b292588ff3c5d7",
+      "version": "9.0.9-9.0.9~ubuntu22.04.1"
+    }
+  },
+  "packet": {
+    "bytes": 134672714,
+    "entries": {
+      "README.md": {
+        "bytes": 3851,
+        "sha256": "860a1e5066f51796811c941070d47aab619e970b59507b55698abb47f8f0adb7"
+      },
+      "S44-R12-L01-L26-REVIEW.kicad_pcb": {
+        "bytes": 445513607,
+        "sha256": "41566c9e132e6ee400e572aa4f7a295bf31f36b5015d9969cf18fc306ff14ff3"
+      },
+      "S44-R12-L27-L44-REVIEW.kicad_pcb": {
+        "bytes": 178758764,
+        "sha256": "3671fd470af22fa12290d01735eaa10882e8ae0119a2d9bc92b292588ff3c5d7"
+      },
+      "anchors.tsv": {
+        "bytes": 4557,
+        "sha256": "4ba84b1fc9e2ea247b70cb98cb2728a9890643d14ea2d074707faa9887f2d6c6"
+      },
+      "interface.tsv": {
+        "bytes": 876531,
+        "sha256": "fc1d22509eb745f95cd398845ae066f70aabfc498c4672cdd20372b238408abe"
+      },
+      "sections.json": {
+        "bytes": 4078,
+        "sha256": "b193de65dc6d4b5962f111cfb384a042564dd71f0c08c517eb2fbaa8cf53ebd6"
+      }
+    },
+    "raw": 625161388,
+    "sha256": "0a83f76c5954c76f7bd00223482422b9bff28b018add52df98124ed650b3f926"
+  },
+  "reader": "e10a67d4edf302365b4cabd1c2345f116b53a61f9ca0853def0249f6da0df50d",
+  "release": "BLOCKED",
+  "signoff": false
+}

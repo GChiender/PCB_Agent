@@ -1,0 +1,122 @@
+{
+  "before": {
+    "decision": "MOVE_PAIR",
+    "digest": "d73b9353844537b6be9d8837aefa5466b659e7b318ec7391ae47333a2ada495a",
+    "faceted_mm": 0.0127101698,
+    "id": "C035",
+    "layer": 5,
+    "objects": [
+      "P1418288",
+      "W1625731"
+    ],
+    "pad": "ME99.3",
+    "release": "BLOCKED",
+    "revision": 5,
+    "signoff": false,
+    "source": "ffc79bec3f505263faba155e6aa9ca9dcf55923381bc2cbaec9c2a1c5fb94b26",
+    "stage": "after-submission"
+  },
+  "corrected": {
+    "action": "将 158 个镀孔或槽端子纳入绕障，重画受影响的一对。",
+    "id": "C035",
+    "matched_sha256": {
+      "geometry.json": "8e11b90a16481ec97214c52f92d2e41c120b52d638c6d3f3931d788577145698",
+      "rejects.json": "ecb123c70248dad4c15bca69297f54ff4d2b6efc24c98a15471eb59e68c77872",
+      "runs.json": "83308be20f1a468435bc8e2ac93fedb8ac532368ab15de8eac0352304c467f5d",
+      "trunks.json": "f3eb927aef242ba2bb2e3c4e9add7d59bfe6bc90fb8160422eb3b4fb0c213f18"
+    },
+    "minimum_mm": 0.10208338,
+    "other_pairs": 1023,
+    "other_reports": 6,
+    "post_mm": 0.582701969,
+    "pre_mm": 0.012565434,
+    "refitted": "TSC05_TD1",
+    "release": "BLOCKED",
+    "revision": 6,
+    "signoff": false,
+    "stage": "after-submission",
+    "status": "REVIEW",
+    "steps": [
+      "start",
+      "observe",
+      "wrong",
+      "repair",
+      "verify",
+      "correct",
+      "stop"
+    ]
+  },
+  "direct_measurement": true,
+  "error": {
+    "cause": "R5 的 TSC05_TD1N 在 L5 擦过 ME99.3，净距仅 0.012565 mm。",
+    "engine": "langgraph",
+    "failed_branch": "control",
+    "id": "C035",
+    "paths": [
+      [
+        "start",
+        "observe",
+        "wrong",
+        "repair",
+        "stop"
+      ],
+      [
+        "start",
+        "observe",
+        "wrong",
+        "repair",
+        "verify",
+        "stop"
+      ]
+    ],
+    "release": "BLOCKED",
+    "repair": "锁两端与线宽，按最近线心距离扣半线宽和盘半径，成对重算主干并检查两侧邻线。",
+    "signoff": false,
+    "stage": "after-submission",
+    "status": "REWORK",
+    "verify": "R6 此处变为 0.582702 mm。全组到这类端子下界为 0.102083 mm，另核 1,023 对未改。"
+  },
+  "final_revision": 12,
+  "id": "C035",
+  "queries": [
+    "FTS5",
+    "FTS5+E5"
+  ],
+  "release": "BLOCKED",
+  "remaining": 621,
+  "report_comparison": "R5/R6 historical screen, fresh paired reroute and geometry",
+  "reroute_files": {
+    "new/geometry.json": "8e11b90a16481ec97214c52f92d2e41c120b52d638c6d3f3931d788577145698",
+    "new/rejects.json": "ecb123c70248dad4c15bca69297f54ff4d2b6efc24c98a15471eb59e68c77872",
+    "new/repair.json": "d2a98d5e46f1929ad7bc2a148dbc37926b38b8b761e38fa4f4de02b7e9f642b8",
+    "new/runs.json": "83308be20f1a468435bc8e2ac93fedb8ac532368ab15de8eac0352304c467f5d",
+    "new/trunks.json": "f3eb927aef242ba2bb2e3c4e9add7d59bfe6bc90fb8160422eb3b4fb0c213f18"
+  },
+  "signoff": false,
+  "stage": "after-submission",
+  "stages": [
+    "observe",
+    "locate",
+    "diagnose",
+    "reroute",
+    "recheck",
+    "verify"
+  ],
+  "status": "HOLD",
+  "ui_replay": {
+    "branch_history": [
+      "REWORK",
+      "REWORK",
+      "REVIEW"
+    ],
+    "case_id": "C035",
+    "claim": "PRACTICE_ONLY",
+    "engine": "langgraph",
+    "observation": "self-reported",
+    "release": "BLOCKED",
+    "scope": "after-submission",
+    "sha256": "cd3c49a4ab924e7e3e72896c99bdb74c934bd1329c00589ad95e0e08b1fe48b8",
+    "signoff": false,
+    "status": "REVIEW"
+  }
+}

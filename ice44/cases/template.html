@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>IceCube · PCB 正误决策树</title>
+<style>%%STYLE%%</style>
+</head>
+<body>
+<header class="mast">
+ <div class="identity">
+  <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6">
+   <rect x="2" y="2" width="28" height="28" rx="5"/><path d="M2 22h5l4-4v-6m5-10v14l4 4h3m-6 10v-4l-4-4M30 13h-4l-4-4"/>
+   <circle cx="11" cy="10" r="2"/><circle cx="25" cy="20" r="2"/><circle cx="21" cy="8" r="1.6"/>
+  </svg>
+  <strong>IceCube</strong><span class="headLabel">44 层交换主板</span>
+ </div>
+ <nav aria-label="浏览模式">
+  <button data-mode="cases" aria-pressed="true">正误决策树</button>
+  <button data-mode="replay" aria-pressed="false">版本复盘</button>
+  <button data-mode="misses" aria-pressed="false">误检复盘</button>
+ </nav>
+ <div class="hold"><span></span>未放行<span class="wide"> · 仅供练习</span></div>
+</header>
+<div id="app">
+ <aside id="drawer" aria-label="案例目录">
+  <div class="tools">
+   <div class="side-heading"><h2 id="listTitle">案例目录</h2><button id="reset">重置</button></div>
+   <div class="search">
+    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="5.6"/><path d="m12 12 5 5"/></svg>
+    <input type="search" id="query" maxlength="250" aria-label="搜索编号、对象、故障或动作" placeholder="编号、对象、故障或动作" autocomplete="off">
+   </div>
+   <div id="filters">
+    <select id="stage" aria-label="工序"><option value="">全部工序</option></select>
+    <select id="kind" aria-label="案例类型"><option value="">全部类型</option></select>
+   </div>
+   <button id="toggle" aria-controls="list" aria-expanded="false"><span id="tally" aria-live="polite"></span><span id="fold">展开目录</span></button>
+  </div>
+  <div id="list" aria-label="可选择的记录"></div>
+ </aside>
+ <main id="content" aria-label="决策复核">
+  <article id="case"></article>
+  <noscript>请在支持 JavaScript 的浏览器打开。无脚本时可查看同目录的 scenarios.json。</noscript>
+ </main>
+</div>
+<script type="application/json" id="dataset">%%BANK%%</script>
+<script>%%CODE%%
+</script>
+</body>
+</html>

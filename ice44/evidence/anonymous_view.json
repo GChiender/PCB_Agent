@@ -1,0 +1,13 @@
+{
+  "bytes": 5182954,
+  "index": "7acaad0a029ba09aa6f4496d9483e16957cdb8c9d14669c84221bd4b301c8205",
+  "index_keys": 3276,
+  "pads": 655,
+  "polygons": 845,
+  "release": "BLOCKED",
+  "sha256": "74e1e5b42106cf820e962e15fb27739e8282d1420e4563b00278ffbedde04dc5",
+  "shapes": "9382bfa9cfd6d125d34d18a113427567f91cf4c1a8343c18710a451c5ce197ff",
+  "signoff": false,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "vias": 356
+}

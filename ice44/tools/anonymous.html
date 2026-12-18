@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>IceCube R12 · 匿名网络审图</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142f35;--muted:#50686b;--line:#d5dfdd;--green:#09675d;--mono:"Consolas","Liberation Mono",monospace}
+body{color:var(--ink);margin:0;background:#f1f4f3;font:15px/1.62 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+button,input,select{font:inherit;color:inherit;background:white;padding:7px 12px;min-width:0;border:1px solid #bfcfcb;border-radius:5px}
+button,select{cursor:pointer}
+button:hover{border-color:#0d776c;color:var(--green)}
+button[aria-pressed=true]{background:#dcefe9;color:#105f59;border-color:#83b9b0}
+button:disabled{pointer-events:none;color:#839392;background:#f8f9f8}
+button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid #488cf1;outline-offset:1px}
+[hidden]{display:none!important}
+header,.row,.controls,.move,form,.legend,.head,.plots nav{display:flex;align-items:center}
+header{min-height:62px;background:var(--ink);color:white;padding:12px max(calc((100% - 1390px)/2),3.2%);gap:14px}
+header strong{font-size:19px;letter-spacing:-.02em}
+header code{color:#92d9c3;font-size:14px}
+header span{color:#ffdaa8;margin-left:auto;font-size:14px}
+main{max-width:1480px;padding:26px 3.2%;margin:auto}
+h1,h2,p{margin:0}
+h1{font-size:24px;line-height:1.4;letter-spacing:-.02em}
+.head{justify-content:space-between;gap:13px;flex-wrap:wrap}
+.head p{color:var(--muted);font-size:14px;margin-top:7px}
+form{gap:6px;min-width:min(440px,100%)}
+input{flex:auto}
+form button{color:white;background:var(--green);border-color:var(--green)}
+form button:hover{background:#02564e;color:white}
+.controls{gap:10px;margin:20px 0 14px;font-size:14px;flex-wrap:wrap}
+.move{gap:7px;margin-left:auto;letter-spacing:0}
+.move output{font-family:var(--mono);min-width:85px;text-align:center;font-size:13px}
+#wipe{background:none;border-color:transparent;color:var(--green)}
+#result{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(338px,1fr);gap:19px;align-items:start}
+.plots,#record,#empty{background:#fff;border-radius:8px;border:1px solid var(--line);overflow:hidden}
+.plots nav{padding:10px 13px;gap:7px;flex-wrap:wrap;font-size:13px}
+.plots nav strong{margin-right:auto;font-family:var(--mono);color:var(--green);font-size:14px}
+.plots nav button{padding:5px 10px}
+.field{position:relative;background:#10292e}
+#board{display:block;width:100%;height:clamp(355px,49vh,590px);touch-action:none;cursor:grab}
+#board:active{cursor:grabbing}
+.legend{gap:15px;color:#425c5f;font-size:13px;padding:12px 15px;flex-wrap:wrap}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px}
+.legend small{margin-left:auto;font-size:12px}
+.under{border-top:1px solid var(--line);padding:12px 15px 15px;display:grid;gap:14px;grid-template-columns:minmax(100px,144px) minmax(0,1fr);align-items:center;font-size:13px;color:var(--muted)}
+#map{width:100%;aspect-ratio:370/265;border-radius:4px;display:block}
+.under strong{display:block;color:var(--ink);margin-bottom:5px}
+#record{padding:21px clamp(15px,1.7vw,30px);overflow-wrap:anywhere}
+#record small{font-size:13px;color:var(--green);font-weight:620}
+#record h2{font:600 clamp(21px,1.9vw,29px)/1.4 var(--mono);margin:7px 0}
+#record h3{font-size:14px;margin:18px 0 8px}
+#record .caption{font-size:14px;color:var(--muted);margin:4px 0 14px}
+dl{display:grid;grid-template-columns:minmax(84px,31%) 1fr;gap:9px 11px;font-size:14px;margin:0;padding:15px 0;border-block:1px solid var(--line)}
+dt{color:var(--muted)}
+dd{margin:0;overflow-wrap:anywhere}
+code,dd{font-family:var(--mono),"Microsoft YaHei",sans-serif}
+#edges{font-size:13px}
+#edges p{margin-top:6px}
+details{margin-top:17px;border-top:1px solid var(--line);padding-top:13px;font-size:14px}
+summary{cursor:pointer;color:var(--green);font-weight:620}
+details p{margin-top:8px}
+details strong{margin-right:9px}
+details p:first-of-type strong{color:#a34227}
+details p:nth-of-type(2) strong{color:var(--green)}
+.notice{color:#714624;font-size:14px;background:#ffefdc;padding:11px 14px;margin-top:18px;border-radius:5px}
+#empty{padding:40px}
+footer{margin-top:19px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+footer code{font-size:12px;word-break:break-all}
+@media(max-width:1050px){.head>form{width:100%}.move{margin-left:0}#result{grid-template-columns:minmax(0,1.25fr) minmax(310px,1fr)}}
+@media(max-width:795px){#result{grid-template-columns:1fr}.head p{font-size:13px}#board{height:394px}.move{margin-left:auto}.under{grid-template-columns:104px minmax(0,1fr)}}
+@media(max-width:560px){
+ main{padding:18px 14px}
+ header{gap:10px;min-height:52px}
+ header strong{font-size:16px}
+ header span{font-size:12px}
+ h1{font-size:21px}
+ input{font-size:16px;width:80px}
+ .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;margin:13px 0}
+ .controls>button,.controls>select{padding:7px 5px}
+ .move{grid-column:1/-1;width:100%;justify-content:space-between}
+ .move button,#wipe{padding:6px 9px}
+ .move output{min-width:64px}
+ .plots nav{padding:9px;gap:5px}
+ .plots nav strong{width:100%}
+ .plots nav button{flex:auto}
+ #board{height:305px}
+ .legend{gap:9px;padding:9px 10px;font-size:12px}
+ .legend small{margin-left:0}
+ .under{grid-template-columns:86px minmax(0,1fr);font-size:12px;padding:10px;gap:10px}
+}
+@media(max-width:365px){header code{display:none}.move button,#wipe{padding:6px}.move{gap:4px}#board{height:265px}}
+</style>
+</head>
+<body>
+<header><strong>IceCube</strong><code>SMB / R12</code><span>44 层 · 待复核</span></header>
+<main>
+ <div class="head">
+  <div><h1>匿名网络审图</h1><p>655 个单脚网　·　13 个无端子网络　·　845 个独立铜区</p></div>
+  <form id="find"><input id="query" type="search" maxlength="100" placeholder="输入脚号、网络或对象编号" aria-label="精确检索"><button>定位</button></form>
+ </div>
+ <div class="controls">
+  <button id="pins" aria-pressed="true">单脚网　655</button>
+  <button id="zones" aria-pressed="false">无端子铜区　845</button>
+  <select id="filter" aria-label="按连接或图层筛选"></select>
+  <select id="legendFilter" aria-label="原图标注"></select>
+  <div class="move"><button id="wipe">全部</button><button id="prev">上一项</button>
+   <output id="count" aria-live="polite"></output><button id="next">下一项</button></div>
+ </div>
+ <div id="empty" hidden>未找到匹配对象。请按完整编号查找，例如 U1.DL101、ANON_72407、V1311552 或 A1328295。</div>
+ <div id="result">
+  <section class="plots">
+   <nav aria-label="图形操作"><strong id="coord"></strong>
+    <button id="zoomOut" aria-label="缩小">−</button><button id="zoomIn" aria-label="放大">＋</button>
+    <button id="ghost" aria-pressed="false">透视</button><button id="fit">适合窗口</button><button id="whole">整板位置</button>
+   </nav>
+   <div class="field"><canvas tabindex="0" id="board" aria-label="几何细节，拖动平移，使用加减键缩放"></canvas></div>
+   <div id="legend" class="legend"></div>
+   <div class="under"><canvas id="map" aria-label="正面位置示意"></canvas>
+    <div><strong>BRD 正视　370 × 265 mm</strong><p>左下为坐标原点，X 向右，Y 向上。背面同向投影。只显示当前对象组，邻近网络未绘入。</p></div>
+   </div>
+  </section>
+  <article id="record" aria-live="polite"></article>
+ </div>
+ <footer><p>使用滚轮缩放、拖动平移或用方向键逐项查看。此页保留匿名标记。符号文字和几何接触不能单独证明电气功能，严禁据此投产。</p><p>R12 主文件　<code id="hash"></code></p></footer>
+</main>
+<script id="objects" type="application/json">%%DATA%%</script>
+<script>%%CODE%%
+</script>
+</body>
+</html>

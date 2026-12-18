@@ -115,3 +115,40 @@ python3 -m ice44.grading
 ```
 
 已从受控归档按 [kit.json](evidence/kit.json) 的相对路径恢复 16 项时，可用 `python3 -m ice44.portable "$RECOVERED" "$D/Review"` 将它们复制到一个新目录。每个成员须通过摘要核对。另可在解压目录用 `sha256sum -c SHA256SUMS` 核对，或在配置好 Playwright 时运行 `node ice44/tools/check-start.cjs "$D/Review"` 检查所有本地链接和 9 种屏幕宽度。压缩实现的版本可能影响整包摘要，请分别比较成员和原版密封包。
+
+## 实机交接与匿名网
+
+交卷后的 [Windows 交接](station.md)用 19 个输入重建主板和四套原理图。[实机回传](windows-study.md)与 [KiCad 分层视图](sections.md)各有独立清单。Windows 的主文件由绘制程序生成。请在支持全部 44 个铜层的环境单独运行原生编辑器复核。两段视图不能代替这一步。
+
+若需要在原工作站重新封装输入，以下命令从前面的重建目录读取。对照 `station-inputs.json` 同时核对整包与成员。压缩实现不同可能产生另一份文件，这时先保留新结果，使用已登记的原包重试。不要把新摘要写回发布清单。
+
+```bash
+"$PY" -c 'from ice44.station import prepare; from pathlib import Path; import sys; print(prepare(*map(Path,sys.argv[1:]))["sha256"])' "$B" "$D/inputs"
+./pcb ice --engine python station "$D/inputs/S44-geometry.zip" "$D/station" --kicad "$K"
+```
+
+有受控回传包时，将 `PACKAGES` 指向同时包含 `S44-Windows-run.zip` 与 `S44-KiCad-sections.zip` 的目录。工具只在新目录解压，核对主图、各工程页、符号库、网表、报告及层分界。以下命令从原图和已核对的 Windows 回传建立 655 项单脚网与 845 个无端子铜区的定位索引。原图文字提取用 Poppler，坐标按 BRD 正面记录，几何单位为纳米。
+
+```bash
+python3 -m ice44.tools.audit_station "$PACKAGES" --extract "$D/handoff"
+python3 -m ice44.pinlegend "$D/ref/icesmb.pdf" "$B/SMB-R6.sqlite" "$D/S44-PinMap-labels.json"
+./pcb ice legend "$D/S44-PinMap-labels.json" U1.A151
+python3 -m ice44.tools.anonymous build "$B/catalog12/SMB-R12.sqlite" "$B/strict12/contacts.sqlite" \
+  "$B/SMB-R6.sqlite" "$D/S44-PinMap-labels.json" "$D/handoff/Windows" "$D/S44-anonymous.json"
+python3 -m ice44.tools.anonymous find "$D/S44-anonymous.json" U1.DL101
+python3 -m ice44.tools.anonymous find "$D/S44-anonymous.json" A1328295
+"$PY" -m ice44.tools.anonymous_view "$D/S44-anonymous.json" "$D/S44-anonymous.html" \
+  --master "$D/handoff/Windows/S44-R12.lht" --check-copper
+```
+
+## 核对案例分支
+
+[正误决策树](cases/README.md)列出检索、返修和复测步骤。只需 Python 标准库与 SQLite FTS5 即可查看两侧。另装 LangGraph 后可以复算相同判断。浏览器检查需本机 Node.js、Playwright 和 Chromium，按需用 `CHROME` 指定浏览器路径。检查脚本以离线无界面方式运行。
+
+```bash
+./pcb ice cases replay
+python3 -m ice44.cases.assess --engine python
+python3 -m ice44.cases.assess --engine langgraph
+python3 -m ice44.cases.booklet "$D/S44-decisions.zip"
+node ice44/cases/check.cjs
+```

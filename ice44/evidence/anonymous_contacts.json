@@ -1,0 +1,18 @@
+{
+  "edges": 464,
+  "maximum_area_error_mm2": 4.99e-10,
+  "quadrant_segments": 96,
+  "regions": 845,
+  "release": "BLOCKED",
+  "signoff": false,
+  "smallest": {
+    "layer": 44,
+    "objects": [
+      "V1081433",
+      "W1410991"
+    ],
+    "overlap_mm2": 0.01677975,
+    "wire": "ANON_77489"
+  },
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4"
+}

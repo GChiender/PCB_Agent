@@ -1,0 +1,74 @@
+{
+  "gate": "HOLD",
+  "probes": {
+    "CAD_project_files": 78,
+    "branch_passages": 200,
+    "cards": {
+      "blind": 15,
+      "cards": 202,
+      "studied": 89
+    },
+    "case_zip_entries": 145,
+    "drawn_copper_layers": 44,
+    "exact_lookups": {
+      "card": 89,
+      "case_code": 300,
+      "repair": 100,
+      "right": 100,
+      "test": 100,
+      "wrong": 100
+    },
+    "hole_projections": 621,
+    "positions": "3333cfbd739b7c0d3ef75e9d511e9853576062e6e1dd32497021f7bcb3b56a29",
+    "post_evaluation_retries": {
+      "changed_original_scores": false,
+      "fts_first": 13,
+      "hybrid_first": 13,
+      "queries": 13
+    },
+    "projection_links": 8735,
+    "review_objects": 3276,
+    "terminal_labels": 655
+  },
+  "readback": {
+    "all_digests_match": true,
+    "confirmed_objects": 127,
+    "detached": true,
+    "fresh_cli_mounts": 6,
+    "independent_repeat": {
+      "bytes": 19771496743,
+      "count": 297,
+      "keys": 30,
+      "metadata_only_variant": 1
+    },
+    "invalid_or_isolated_requests_without_mount": 5,
+    "local_concurrent_mounts": 2,
+    "local_copy_and_recovery_probes_match": true,
+    "local_fault_isolation": true,
+    "mount": "on demand, read only",
+    "offline_after_unmount": {
+      "errors": 0,
+      "links": 100,
+      "network_requests": 0,
+      "states": 500
+    },
+    "restored_files": 585,
+    "selective_probes": 7,
+    "temporary_cache_removed": true
+  },
+  "release": "BLOCKED",
+  "retained": {
+    "bytes": 8411122948,
+    "catalogues": 1,
+    "excluded": "private paths, account details and original design files omitted from Git",
+    "files": 585,
+    "grouped_members": 915,
+    "grouped_uncompressed_bytes": 36121338537,
+    "shards": 126,
+    "zip_groups": 49
+  },
+  "scope": "S44 after submission, separate private archive",
+  "signoff": false,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "study": "IceCube SMB"
+}

@@ -1,0 +1,34 @@
+{
+  "matched": 621,
+  "objects": 1242,
+  "plain": "32d6574cbb4b9cdd1709a9a77ee3d6786a2836387721d35dd0f34a256980500e",
+  "positions": "3333cfbd739b7c0d3ef75e9d511e9853576062e6e1dd32497021f7bcb3b56a29",
+  "rebuilt": {
+    "clear": false,
+    "editor_input": "60dffe3986656644c4ecbfc6a51e607f345e94339dc307ed5364da67c78c5c7a",
+    "log_sha256": "dc76c859aee34cd9ec4ef2dd4b852f4bad5cd2b290d538c928b09c08b2b47bfc",
+    "native_connected": true,
+    "progress_nets": 0,
+    "rats": 0,
+    "rats_sha256": "ba0beca1c912a5cca185be94b2529563a10c10fb69df86c7058c594b704d64e3",
+    "release": "BLOCKED",
+    "revision": "S44-R12",
+    "rules_mm": {
+      "bloat": 0.0762,
+      "min_drill": 0.12,
+      "min_ring": 0.115,
+      "min_wid": 0.11,
+      "shrink": 0.0254
+    },
+    "shorted_pairs": [],
+    "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+    "total": 621,
+    "violations": {
+      "pair hole": 621
+    },
+    "warnings": 0
+  },
+  "release": "BLOCKED",
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "tagged": "c2b07a946725e3da6d0ee639ccb401898069a5f909480c94e64b1fe2f21e9fb3"
+}

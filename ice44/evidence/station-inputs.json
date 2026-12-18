@@ -1,0 +1,83 @@
+{
+  "bytes": 171557624,
+  "entries": {
+    "check/tables/components.tsv": {
+      "bytes": 462839,
+      "sha256": "222cdc5a0b33af7ea80dbf770d1d27195ef533c67b712e0ad9d787192f1f28cc"
+    },
+    "check/tables/layers.tsv": {
+      "bytes": 534,
+      "sha256": "c3dea15c51c369a1815aad0916bcb9db172220eda0dfce3e7cef8238a48c2682"
+    },
+    "check/tables/nets.tsv": {
+      "bytes": 127953,
+      "sha256": "71ac7bc0d2eb316215428844be2e6e7e7c2484bfd7a78bd186c35ba419cd6fb4"
+    },
+    "check/tables/pads.tsv": {
+      "bytes": 2412409,
+      "sha256": "e00e199012c4d1d1d49346294d71023d5cfc059fd0b3c1250cad6cc919973494"
+    },
+    "check/tables/pins.tsv": {
+      "bytes": 1982293,
+      "sha256": "aec4eae93447d2e14ea06c4f336025e6ca280396a8f22359a50cda3312ec0862"
+    },
+    "check/tables/poses.tsv": {
+      "bytes": 878760,
+      "sha256": "363077f199ef648816963e98c6e42db516c379f9bb9ca02f72774188aa783e83"
+    },
+    "check/tables/traces.tsv": {
+      "bytes": 12787996,
+      "sha256": "3a1e0f99108e106879b36fe72c69fd78cc455963ba47135e8ea1b65f75a8f315"
+    },
+    "check/tables/vias.tsv": {
+      "bytes": 4372715,
+      "sha256": "1ec75cb634bb57120bce029a5363e12dfe5609134c4f68f2cd1e54f3ee33c7c7"
+    },
+    "core/detail.json": {
+      "bytes": 470025,
+      "sha256": "c7cf7400e2e1647d0729e995166a0f9692fa7e3f9be47f1921cba98e29b47d71"
+    },
+    "faces5/surfaces.tsv": {
+      "bytes": 564699155,
+      "sha256": "9f6231bb6dfd7c401014fcc1efb732cbfbd9023ccd4d2487e6a335e47a1aee74"
+    },
+    "fix/trunks.json": {
+      "bytes": 18606226,
+      "sha256": "f3eb927aef242ba2bb2e3c4e9add7d59bfe6bc90fb8160422eb3b4fb0c213f18"
+    },
+    "layers/via_faces.tsv": {
+      "bytes": 3926247,
+      "sha256": "695d2c5e87258fd96ea89e961524ffe40e578182020dea4c79da92da69713b61"
+    },
+    "lines7/parents.tsv": {
+      "bytes": 10146637,
+      "sha256": "e5d20b47907cbc7064a3b12ee56cf9263254858c078705ab6f39e6222d8401b7"
+    },
+    "pad_profiles.json": {
+      "bytes": 275768,
+      "sha256": "173044dbcd9dbfdafedfbf1adac02d479d81be82473f0231f19a193d7706f5ec"
+    },
+    "pll/witness.json": {
+      "bytes": 50610,
+      "sha256": "63e08e15ed37e91343a6476afb1b8ae158a3a6926776ed4e81d73f4e47e1e0f0"
+    },
+    "r10/balance.json": {
+      "bytes": 1915,
+      "sha256": "08ef6e11cdcf60f23f4f79cb4cf7319f886a7da404ac14e68ae0a6a5cb531b8a"
+    },
+    "r11/points.json": {
+      "bytes": 65887,
+      "sha256": "4653476973b674bfd4d75cb6252ec4d3db3e20339449bcaeaa3e763bb3d230a7"
+    },
+    "r8/adjustment.json": {
+      "bytes": 2724433,
+      "sha256": "a3aa923a8a8c428cffcaaf1f447c02686d989ce763bfecb9c95fcf4712b3236f"
+    },
+    "signals.json": {
+      "bytes": 1003777,
+      "sha256": "fad1f8336bc14d75c56cdd054f0580e0cd7d6f9f670567a2d7dfdf28ebe4dd5a"
+    }
+  },
+  "raw": 624996179,
+  "sha256": "d2a86232a8bc449eb1523cec74f0ae42d594cb8e18d577548fecb89aab6599fe"
+}

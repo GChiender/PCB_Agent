@@ -23,7 +23,7 @@ EDGES = {
     "grade": ("lookup",),
     "lookup": (),
 }
-ACTIONS = {"prompt", "check", "draw", "find", "lookup", "net", "trace"}
+ACTIONS = {"prompt", "check", "draw", "find", "lookup", "net", "trace", "legend"}
 
 
 @dataclass(frozen=True)
@@ -40,7 +40,7 @@ class Request:
     def make(cls, action, root, file, term, end, out, through):
         require(action in ACTIONS, "unsupported action")
         for name, val, required in [
-            ("term", term, action in {"find", "lookup", "net", "trace"}),
+            ("term", term, action in {"find", "lookup", "net", "trace", "legend"}),
             ("end", end, action == "trace"),
         ]:
             require(
@@ -51,7 +51,7 @@ class Request:
             )
         if action not in ("check", "find"):
             require(
-                (file is not None) == (action in ("trace", "lookup", "net")),
+                (file is not None) == (action in ("trace", "lookup", "net", "legend")),
                 "unexpected or missing file",
             )
         require(
@@ -97,6 +97,11 @@ def retrieve(request):
         result = catalog.lookup(path, q)
         require(result["revision"] == "S44-R12", "require a registered R12 object index")
         version = "S44-R12"
+    elif action == "legend":
+        from . import pinlegend
+
+        result = pinlegend.lookup(path, q, request.root)
+        version = "G0001-08-SC"
     elif action == "trace":
         result = trace.find(path, q, request.end)
         require(result["model"] == "S44-R12", "require the R12 contact graph")

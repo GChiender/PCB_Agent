@@ -1,0 +1,70 @@
+{
+  "bytes": 5109565,
+  "release": "BLOCKED",
+  "sha256": "7acaad0a029ba09aa6f4496d9483e16957cdb8c9d14669c84221bd4b301c8205",
+  "signoff": false,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "summary": {
+    "by_symbol": {
+      "explicit": {
+        "P": 11
+      },
+      "legend": {
+        "P": 195,
+        "PV": 322,
+        "PVW": 12,
+        "PW": 69
+      },
+      "number": {
+        "P": 11,
+        "PV": 6,
+        "PVW": 16
+      },
+      "placeholder": {
+        "P": 10
+      },
+      "symbol": {
+        "P": 3
+      }
+    },
+    "chord_delta_mm2": 1.367003,
+    "contacts": 464,
+    "copper_mm2": 2776.575332,
+    "corners": 211587,
+    "forms": {
+      "P": 230,
+      "PV": 328,
+      "PVW": 28,
+      "PW": 69
+    },
+    "holes": 544,
+    "index_keys": 3276,
+    "max_sagitta_nm": 500,
+    "pin_by_side": {
+      "1": 523,
+      "44": 132
+    },
+    "raw_mm2": 2807.423132,
+    "region_by_layer": {
+      "11": 106,
+      "16": 93,
+      "18": 78,
+      "20": 81,
+      "22": 77,
+      "24": 100,
+      "28": 22,
+      "3": 96,
+      "44": 3,
+      "5": 67,
+      "7": 62,
+      "9": 60
+    },
+    "region_networks": 13,
+    "regions": 845,
+    "segments": 98,
+    "slot_mm2": 32.214804,
+    "source_windows": 543,
+    "terminals": 655,
+    "vias": 356
+  }
+}

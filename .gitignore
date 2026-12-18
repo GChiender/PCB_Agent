@@ -31,3 +31,11 @@ S44-R[0-9]*.step
 S44-R[0-9]*.glb
 icesmb.brd
 Meta_IceCube_design_package_*.zip
+S44-*.zip
+S44-*.xlsx
+S44-*-REVIEW.kicad_pcb
+S44-PinMap-labels.json
+S44-anonymous.json
+S44-anonymous.html
+S44-C[0-9][0-9][0-9]-review.json
+ice44-*-20??-??-??-????????????????.json

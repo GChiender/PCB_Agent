@@ -4,8 +4,16 @@
 
 - 查看[出题原文](PROMPT.md)、[冻结答卷](attempt/)、[可编辑练习版](output/S44.lht)和[离线审图页](index.html)。下载后用现代浏览器打开 HTML，无需联网。公开图展示 R2 的逻辑边界。
 - 交卷后可复查 [R3F 主干](evidence/guided.json)、[R12 全板回读](evidence/model12.json)、[逐层孔盘](evidence/runtime12.json)、[严格接触图](evidence/ringcheck.json)和[逐版整板检查](evidence/whole.json)。含真实端子及铜区的衍生版图、原理图、审图册与可查坐标的离线页保存在受控归档。[复跑流程](reproduce.md)可以从指定版本原件重建。
-- 查[知识卡片](notes.json)和[检索记录](evidence/retrieval.json)。学习内容来自下文的工程资料和实测。没有做模型微调。操作系统为 Linux，本板没有 Windows 端回执。
+- 查[知识卡片](notes.json)和[检索记录](evidence/retrieval.json)。学习内容来自下文的工程资料和实测。没有做模型微调。[Windows 实机回传](windows-study.md)和 Linux 全板检查分别记录。
 - 运行[决策树和步骤树](guide.md)，复查[命令行结果](evidence/cli.json)。交卷前只允许隔离的题面输出。
+
+## 从错误追到改图
+
+用[文字索引](cases/CATALOG.md)或[正误决策树](cases/index.html)按工序或位号检索。先试 `ME99.3`，看一处镀孔或槽端子怎样改变高速线绕障。再试 `U1.E99`，看名义接触在收缩试验中如何断开。也可查 `C099`，了解挂载缺失时如何核验云端身份、读回并卸载。
+
+- [案例说明](cases/README.md)保留 21 组实测问题、9 组对照试验和 70 组易错推断。每组都有正误、成因、修复、复验、适用范围及证据。
+- [复算](evidence/cases.json)对照两套执行器的 500 条路径。另留 24 道检索题，全文命中首位 14、前三 17，工作站混合检索命中首位 15、前三 19。与文末学习卡的题目和分数分开。两组题中任一检索入口首位排错的共 13 道，`./pcb ice cases misses` 逐一列出原误命中项及重查词。
+- [离线页检查](evidence/case_reader.json)和[离线包清单](evidence/casebook.json)分别覆盖交互与材料范围。导出的观察记录可经命令行复算。自报数据不具备签核效力。
 
 ## 先看一条线
 
@@ -132,6 +140,37 @@
 工作站也提供 `./pcb-rag --scope ice44 search 'IceCube 09:55'`。指定范围时，只让本板卡片参与排序。[原知识范围](evidence/sections.json)单独检索在旧的 20 道迁移题上为 14 / 18，合库为 12 / 18。这项检查只衡量索引变化。独立考试库仍为 15 张资料卡，IceCube 为 0。盲画阶段连学习检索入口也不调用。
 
 [逐键复查](evidence/objects12.json)遍历了 433,789 个查询入口。同一对象可能有多个入口。若要判断某个物件，先从当前图件取得精确标识。受控索引里的 `SEG-1875495` 对应 L9 的 64 个编辑器线段，不能只审前 50 个。`SEG-` 必须回传完整序列，`ID-` 对应单个原生对象。大网络的接点和告警默认给出少量样例，`contacts_omitted` 与 `examples_omitted` 分别列出未展开的数量。任何返回结果都不能解除投产阻断。
+
+[ME99.3 返修记录](evidence/rework35.json)串起检索、定位、返修、复测和最终阻断。工作站用 R5 初筛对象重新求解 `TSC05_TD1`，逐字节核对五份输出。另外 1,023 对不变。R5 的 7 条邻近项中，1 条涉及这根高速导线，R6 仍有 6 条其他导线记录。手动选择一次“仍不符合”用于验证退回路径。复核时把这次对照与实际几何量测分开。
+
+```bash
+# 交卷后，B 和 PY 见复跑说明。me99-repeat 必须是新的输出目录。
+"$PY" -m ice44.correct "$B/check" "$B/r3f" "$B/gaps5" "$B/me99-repeat"
+cmp "$B/me99-repeat/repair.json" ice44/evidence/repair.json
+```
+
+## 从工作站到回传文件
+
+[完整重建记录](evidence/agent.json)对照 Python 和 LangGraph 两次独立运行。按 72 个步骤执行，在 37 处核验新生成的证据，最后比对 297 份输出，共 19,771,496,743 字节。重建会复用经检查的历史整板 DRC，详见[报告与版图绑定](evidence/association.json)和[另一次完整重跑](evidence/third12.json)。原答卷、后续改稿与生成工具均单独保存。[隔离记录](evidence/isolation.json)核对学习资料变化与盲测库的区别。
+
+| 在哪一步 | 查看什么 | 能确认的范围 |
+| --- | --- | --- |
+| 准备 | [工作站操作](station.md)、[输入](evidence/station-inputs.json)、[工具](evidence/runner.json) | 19 个已核对的几何资料条目与 239 个工具条目。未把已完成的 R12 和四套原理图当作待绘输入。 |
+| 工作站重绘 | [Linux](evidence/station.json)、[Windows](evidence/win_station.json)、[实机说明](windows-study.md) | Windows 11 逐版生成 R6 到 R12，用 KiCad 9.0.9 重导四套分图。回收 92 项。R12 主文件和 78 份可编辑 KiCad 文件与 Linux 结果逐字节相同。远端 Codex 首次复核中出现误判，澄清范围后停在 HOLD。 |
+| 在 KiCad 中看铜层 | [分层限制](sections.md)与[导入记录](evidence/ki_sections.json) | L01–26 与 L27–44 两段联查，共 8,735 条分界记录。仅用于审图。完整 44 层可编辑主图为 `S44-R12.lht`。 |
+| 工程师复核 | [工作表](evidence/checklist.json)和[标签索引](evidence/legend.json) | 716 对投影中 621 对按原孔径报告，95 对为扩径后新增。655 条匿名标签逐项保留。九个问题等待复核。工作表的状态栏不能改变发布阻断。 |
+
+[回传主图的两次独立检查](evidence/returned_drc.json)使用同一次 Windows 回传，在 Linux 上重新导入、另存，再分别运行标准和带对象标记的完整 DRC。两次分别用时约 98 和 98.5 分钟，均无飞线、无短接组合，仍报 621 对孔投影。1,242 个对象全部定位，72 对涉及 TSC。坐标表与原始记录逐字节相同。两份编辑器统计的日期不同，核验时只允许这一项差异。受控的 `S44-return-drc.zip` 含主文件、回读、原始日志、两次另存和定位表。用 [returned.py](tools/returned.py) 复查。
+
+Windows 端没有运行完整主图的 pcb-rnd 检查。使用 [Windows 脚本输出](windows-study.md)核对版本时，先核回执、完整主图与各分图，再看 `S44-KiCad-sections.zip` 中的两个层段。如需复核投影，请保留分界表。两段不能拼接成生产文件。
+
+### 匿名网和无端子铜区
+
+在私有审图目录打开 `S44-anonymous.html`，按 `U1.DL101` 或 `V1311552` 找到 `ANON_72407`，再核 `PinMap` 和原理图页。单脚网仍可能连接过孔和线段。655 个焊盘中，230 个只有焊盘，328 个另有过孔，69 个另有走线，28 个两者都有。[实物件索引统计](evidence/anonymous.json)含 3,276 个查询键、356 个过孔和 98 条线段。[独立几何核算](evidence/anonymous_contacts.json)逐条比对 464 个接触关系。
+
+845 个无端子铜区属于 13 个原始网络。铜区开窗数由 543 变为 544，新增一处在 L44 的 `A1328295`。面积由 2,807.423132 mm² 变为 2,776.575332 mm²。槽边回退减少 32.214804 mm²，曲线折线化差值合计增加 1.367003 mm²。几何变化有对应轮廓，不能据此删除铜区、认定单脚网有功能或免除电气审查。见[页面核验](evidence/anonymous_view.json)和[离线测试](evidence/anonymous_screen.json)。
+
+[标签对照](evidence/checklist.json)中 645 个端子能在原始原理图上定位。598 个有对应功能描述，11 个明确标记 NC 或 DNU，33 个仅见编号，3 个只能核到符号单元。余下 10 个保留占位。约束或图纸不充分时保持未确认。
 
 ## 离线资料和机械边界
 

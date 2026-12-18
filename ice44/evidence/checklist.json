@@ -1,0 +1,66 @@
+{
+  "all": [
+    716,
+    419,
+    167,
+    551,
+    330
+  ],
+  "bytes": 168173,
+  "catalog": "c39eaccf58cc03a0c08e5feee7f7805ac98af5f64def7d61e826034191b8f7e1",
+  "check": "artifact-tool and LibreOffice 7.3.7.2",
+  "columns": [
+    "pairs",
+    "foreign",
+    "tsc",
+    "interface",
+    "interface_foreign"
+  ],
+  "detail_cells_without_formulas": 26354,
+  "extra": [
+    95,
+    95,
+    95,
+    78,
+    78
+  ],
+  "filename": "S44-R12-review.xlsx",
+  "filters": 2,
+  "formulas": 1404,
+  "items": 9,
+  "labels": 655,
+  "nominal": [
+    621,
+    324,
+    72,
+    473,
+    252
+  ],
+  "pinmap_pages": 16,
+  "release": "BLOCKED",
+  "reviewed": false,
+  "sha256": "3433c7e5dce8f2e1b5e634a7741845cad0b733029dfd91774d2555faa36e72da",
+  "sheets": 3,
+  "source": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "surveyed": {
+    "counts": {
+      "explicit": 11,
+      "legend": 598,
+      "number": 33,
+      "placeholder": 10,
+      "symbol": 3
+    },
+    "extractor": "20251230",
+    "inside_checked": 642,
+    "labels_sha256": "f65a972c08409d04564317e5209377896ae69fe48d55b0f2868bc5700f28ed8c",
+    "ledger": "5360776b9e88a54339817f03f6fd6759938f8c9a00840a6de51782086f9a524c",
+    "method": "Poppler bbox + PDFMiner text positions",
+    "pages": 66,
+    "pdfplumber": "0.11.9",
+    "positions": 645,
+    "release": "BLOCKED",
+    "source": "fbaa563636fc12615af34b50a86778a640c3a0032ce1d79a6336a452398bb116",
+    "unit_only": 3
+  },
+  "validations": 3
+}

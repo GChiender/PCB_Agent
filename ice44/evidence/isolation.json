@@ -1,0 +1,15 @@
+{
+  "before": "d5595ad6efe8051ef763c3a37939333aa3597d5c9c7d137a94c016a7956d2c7d",
+  "current": "12e31fbc1154d695ad64e4fc966cad01ebcef996cf10d859264bab0eb54d6ba5",
+  "source": "7ad5711a1df83b4191b1be9fc13d7e88204942b8a571b948f00e0459e99eb90b",
+  "verified_prior": true,
+  "cards_equal": 15,
+  "vectors_byte_identical": 15,
+  "fts_rows": 15,
+  "fts_shadow_tables_equal": 5,
+  "only_difference": {
+    "retrieval_from": "FTS5/BM25 + E5 cosine + RRF(60)",
+    "retrieval_to": "FTS5/BM25 + E5 cosine + RRF(60) + numeric token bonus"
+  },
+  "release": "BLOCKED"
+}

@@ -1,0 +1,25 @@
+{
+  "browser": "159.0.8154.6",
+  "widths": [
+    1440,
+    1280,
+    1100,
+    972,
+    920,
+    820,
+    768,
+    760,
+    520,
+    420,
+    390,
+    320
+  ],
+  "cases": 100,
+  "choices": 500,
+  "fields": 400,
+  "localFiles": 118,
+  "revisions": 9,
+  "misses": 13,
+  "requestedOutside": [],
+  "errors": []
+}

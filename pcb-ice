@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 for key in ("LANGSMITH_API_KEY", "LANGCHAIN_API_KEY"):
     os.environ.pop(key, None)
 os.environ.update(LANGSMITH_TRACING="false", LANGCHAIN_TRACING_V2="false")
-from ice44 import flow, buildflow  # noqa: E402
+from ice44 import flow, buildflow, station  # noqa: E402
 
 
 def main():
@@ -36,6 +36,7 @@ def main():
     find.add_argument("--index", type=Path, dest="file", help="可选的本机 FTS5 副本")
     for cmd, db, help_text in [
         ("lookup", "SMB-R12.sqlite", "按 R12 精确对象编号查原生告警和关联记录"),
+        ("legend", "S44-PinMap-labels.json", "按单脚标签或端子查原图页码、脚号位置与符号内文字"),
         ("net", "SMB-R6.sqlite", "在 R6 原件对照库查高速线和原理图页"),
         ("trace", "contacts.sqlite", "在 R12 严格接触图上追踪两端子之间的几何连接"),
     ]:
@@ -45,9 +46,17 @@ def main():
         if cmd == "trace":
             item.add_argument("end", metavar="终点")
     buildflow.options(sub)
+    station.options(sub)
     args = p.parse_args()
     try:
-        result = buildflow.dispatch(args) if args.action == "rebuild" else flow.execute(**vars(args))
+        if args.action == "station":
+            result = station.draw(
+                args.bundle, args.dest, kicad=args.kicad, eda=args.eda, engine=args.engine
+            )
+        elif args.action == "rebuild":
+            result = buildflow.dispatch(args)
+        else:
+            result = flow.execute(**vars(args))
     except (ImportError, ValueError, OSError) as exc:
         p.error(str(exc))
     if result["status"] == "PROMPT":

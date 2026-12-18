@@ -2,11 +2,26 @@
 
 ## 44 层交换主板练习
 
+[100 组正误与返修索引](ice44/cases/CATALOG.md) · [离线决策树](ice44/cases/index.html) · [修复与复测示例](ice44/cases/README.md) · [Windows 实机交接](ice44/windows-study.md) · [KiCad 分层审图](ice44/sections.md)
+
 [学习与版本对照](ice44/README.md) · [决策树、出题和重建](ice44/guide.md) · [公开练习稿](ice44/output/S44.lht) · [离线审图页](ice44/index.html)
 
 本轮只练习 Meta IceCube 交换主板。独立会话依据题面绘制，R2 采用逻辑接口边界。对照原件后，在 R12 整板上验证了 1,024 对高速线的连接和 44 个铜层。保留 621 条孔投影报告、655 条引脚连接表警告及未签核事项。禁止投产。原厂工程和全板衍生图留在受控资料库。
 
-从仓库根运行 `./pcb ice check` 核对证据，`./pcb ice find 'IceCube 09:55'` 定位讲解画面。已有的目标文件不会被重画命令覆盖。正式出题只传 `./pcb ice prompt` 的标准输出。
+**独立答题只转交 `./pcb ice prompt` 的标准输出。** 下面的内容留到交卷后。用 `./pcb ice check` 核对证据，`./pcb ice find 'IceCube 09:55'` 定位讲解画面。
+
+在仓库根目录运行下列命令。先看 C035 遗漏镀孔和长槽的错误，再看改线、复测和退回条件。共 100 组正误情景，每组都保留两条分支、解决办法与出处。离线页下载后用浏览器打开，引用本地证据时保留仓库目录结构。
+
+```bash
+./pcb ice cases find 'ME99.3'
+./pcb ice cases walk C035 wrong --retest failed
+./pcb ice cases walk C035 wrong --retest matched
+./pcb ice cases replay
+```
+
+[归档与取回复核](ice44/evidence/delivery.json)记录了受控工作站的结果。独立恢复 585 份文件后，从中复原了重建流程核对的全部 297 份输出。工作站缺少默认学习或案例索引时，按批次临时只读挂载，核验后卸载。公开仓库可以离线查阅案例，不需要工作站或 NAS 账户。
+
+用 `./pcb ice cases misses` 查看 13 道误检的原排名、原因和补充检索词。使用这些提示词复查时，两种检索都能在首位找回目标。另留 24 道题的原始混合检索成绩仍为首位 15 道、前三 19 道。所有判断都保留生产阻断。
 
 ## 使用中文设计基础电路
 

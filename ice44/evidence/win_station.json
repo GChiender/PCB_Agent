@@ -1,0 +1,628 @@
+{
+  "codex": {
+    "after": "HOLD",
+    "after_events": 4,
+    "after_version": "codex-cli 0.178.0-alpha.5",
+    "before": "REDRAW_AFTER_VERIFY",
+    "before_events": 4,
+    "before_version": "codex-cli 0.178.0-alpha.5",
+    "clarified": "44_LAYER_MASTER_AND_TWO_PROJECTIONS",
+    "initial_reply_invalid": "CHALLENGE_MISMATCH",
+    "initial_suggestion": "RETURN",
+    "role": "ADVISORY_ONLY",
+    "roundtrip": true,
+    "signoff": false
+  },
+  "input_files": 19,
+  "model": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "native_files": 2078,
+  "outputs": {
+    "Core": {
+      "Core.pdf": "b20256fb18798ac67cbdd85adb55df4e3ee02321707ea9ce47d64f6eef75645e",
+      "erc.json": "37f19135de9f49740e8bc12d2a3bdbc40b75e43e45edeb7f712faf3a8ed5515b",
+      "net.xml": "62e0d0ee9b592bfad1df951cae6058939dc3887432f65bfc0a897deeb5dee093"
+    },
+    "PLL": {
+      "PLL.pdf": "df3fe015060b3abcb34e6092ab5b7fd0ea6bbc9b78ed7bee7b8af0d9aa2cd23f",
+      "erc.json": "b86c07c299358c2bd8848324983a8edce10658d1faa73867ed0397d0953e5d11",
+      "net.xml": "70373ce71c17008715cf2e04260254796f54aaf38d2f991a5183143c49ea8fe4"
+    },
+    "PinMap": {
+      "PinMap.pdf": "3057460d8b2fefebd8dd3475bb0057a5c46e99a4db7e856adbf07d21499a6545",
+      "erc.json": "566d9d57caba3bbf0158832da8362080965fba1b4b035a3739cbad80f4a4ea42",
+      "net.xml": "cac974324947301586eb1e44644700eb70c54517f5b44c07cf1cf33f030db06b"
+    },
+    "S44": {
+      "S44.pdf": "150f27bf5460e6ba9836cebd36f15ed0380c2d5441c9e351ef3d9daf0d45daf9",
+      "erc.json": "9096675e7b769799b5806f6d67ad33dd408a0a992e15de34697856f814da7107",
+      "net.xml": "62026706d336127d8ade59c305e15c11caa13a53e115e3bfef1923cc6f376ccf"
+    }
+  },
+  "packet": {
+    "bytes": 195057965,
+    "entries": {
+      "Core/Core.kicad_pro": {
+        "bytes": 461,
+        "sha256": "ba713851086cefca1cd73a9f295c6fd063077e06696a7ec4c12cf07d5b633fbf"
+      },
+      "Core/Core.kicad_sch": {
+        "bytes": 21812,
+        "sha256": "858e03fcaca4f398f4e726cee4d3c5664a5c5c79e59efacc0b46e583ad0df1b9"
+      },
+      "Core/Core.kicad_sym": {
+        "bytes": 10252,
+        "sha256": "7be8d8ce7550abdc4e90b8ebfd5b64561d90042ac905859d1f17586c04957bc1"
+      },
+      "Core/Core.pdf": {
+        "bytes": 1180208,
+        "sha256": "b20256fb18798ac67cbdd85adb55df4e3ee02321707ea9ce47d64f6eef75645e"
+      },
+      "Core/Power01.kicad_sch": {
+        "bytes": 141046,
+        "sha256": "583945e713796e7bc4bcf9f338a6308a6f314c4e0916f1e48ea23384322ce7a4"
+      },
+      "Core/Power02.kicad_sch": {
+        "bytes": 141049,
+        "sha256": "8edee5718b95a108a16c006adda5a96f912111fdea2473103e24886978f0773b"
+      },
+      "Core/Power03.kicad_sch": {
+        "bytes": 141099,
+        "sha256": "e2d39fd85f4e08f821b01c74d50ddeb845f421494a4be907958c800f96a9dbe4"
+      },
+      "Core/Power04.kicad_sch": {
+        "bytes": 141115,
+        "sha256": "3fad47142a655a75d5c84ebd4faaeefdfdc5aef3c007ab888d8b5472107bd4f2"
+      },
+      "Core/erc.json": {
+        "bytes": 1229,
+        "sha256": "37f19135de9f49740e8bc12d2a3bdbc40b75e43e45edeb7f712faf3a8ed5515b"
+      },
+      "Core/net.xml": {
+        "bytes": 198640,
+        "sha256": "62e0d0ee9b592bfad1df951cae6058939dc3887432f65bfc0a897deeb5dee093"
+      },
+      "Core/sym-lib-table": {
+        "bytes": 138,
+        "sha256": "67f303f1235b1ee219048c5a732a4380e747ac22fe7437e554b679567be9b381"
+      },
+      "PLL/PLL.kicad_pro": {
+        "bytes": 110,
+        "sha256": "0b9017b576dfa3b42f34ab7dd7ba62049cc42476d61946fc9af2239d1c10b69f"
+      },
+      "PLL/PLL.kicad_sch": {
+        "bytes": 97148,
+        "sha256": "e88d08cd61b1bbbbc59f8c9d4937b45064e71c42b7cb74a570156d4e615eee65"
+      },
+      "PLL/PLL.kicad_sym": {
+        "bytes": 12727,
+        "sha256": "a42cf8cd2c8d4642f13cc9a84fb7278b8cec6e29da94cf26b274b50e8bcae7a4"
+      },
+      "PLL/PLL.pdf": {
+        "bytes": 292770,
+        "sha256": "df3fe015060b3abcb34e6092ab5b7fd0ea6bbc9b78ed7bee7b8af0d9aa2cd23f"
+      },
+      "PLL/erc.json": {
+        "bytes": 464,
+        "sha256": "b86c07c299358c2bd8848324983a8edce10658d1faa73867ed0397d0953e5d11"
+      },
+      "PLL/net.xml": {
+        "bytes": 61191,
+        "sha256": "70373ce71c17008715cf2e04260254796f54aaf38d2f991a5183143c49ea8fe4"
+      },
+      "PLL/sym-lib-table": {
+        "bytes": 144,
+        "sha256": "9b30b982efec9b5f5493f1f6a4d18d0daf1fccb1840564ec16e97a5c3e3a20a4"
+      },
+      "PinMap/Map01.kicad_sch": {
+        "bytes": 2000710,
+        "sha256": "35da8e7db736c426381208eda62480f08931394f1dc3680e3b9f7ef25e17950c"
+      },
+      "PinMap/Map02.kicad_sch": {
+        "bytes": 2001752,
+        "sha256": "bd626cbe9681c07c0b0091504d9382bfb9c317cf5f0f3cbf3656c1c79b8ca40a"
+      },
+      "PinMap/Map03.kicad_sch": {
+        "bytes": 2004048,
+        "sha256": "12493d5ed578ec662f8be7545984a5a525f147861039af8f820504ed18b2e69d"
+      },
+      "PinMap/Map04.kicad_sch": {
+        "bytes": 2004142,
+        "sha256": "5130ad77a3ad012b1cd2b46c634e6fb5320e5e06d2062cf036d85d2bffa4ae3c"
+      },
+      "PinMap/Map05.kicad_sch": {
+        "bytes": 2003882,
+        "sha256": "8341f71f1bd3569a15b7a8bd957a9f7be4ab7d7300d3359fd595a70954e8d854"
+      },
+      "PinMap/Map06.kicad_sch": {
+        "bytes": 2004800,
+        "sha256": "0910163f8fe3a3f7ef9e1e89d130498fc9e017655ff0752d24ce64e06270032f"
+      },
+      "PinMap/Map07.kicad_sch": {
+        "bytes": 2003988,
+        "sha256": "b43a87668ac1493fe534cbf35ecf7e7d1e780915c9051e35ff5fd20118b60e81"
+      },
+      "PinMap/Map08.kicad_sch": {
+        "bytes": 2004226,
+        "sha256": "a89ddde9cc266442d933b38309d9425e2a4add7c5f11774ce25b8ca94cf1928b"
+      },
+      "PinMap/Map09.kicad_sch": {
+        "bytes": 2003544,
+        "sha256": "1e52664816f3a1dcb6deec15a756ef9cfdbe88feb3cc5f7817d256c29b19fc9c"
+      },
+      "PinMap/Map10.kicad_sch": {
+        "bytes": 2002576,
+        "sha256": "5b9ca4bca1f327e5218cef94cd6ff8f9f2db076396bb8fbb6e792295a4f418b7"
+      },
+      "PinMap/Map11.kicad_sch": {
+        "bytes": 2016104,
+        "sha256": "347d66677acce50327fe83c29051e3083017a90e43df059ce4de1712e148e88c"
+      },
+      "PinMap/Map12.kicad_sch": {
+        "bytes": 442209,
+        "sha256": "2a6ac87691c537a1c0bfadae7a366663be448aa63f0f6cebe78eb84ecfa1cc30"
+      },
+      "PinMap/Map13.kicad_sch": {
+        "bytes": 346581,
+        "sha256": "56c92d96bbd15ea7a28851794908cc42ba8d64a4fd94ec2ef56d0c8abcd88c1f"
+      },
+      "PinMap/Map14.kicad_sch": {
+        "bytes": 383342,
+        "sha256": "21cdd19711a048b9357fb592e430c6cb4b3f0e96a3cc56e93ec605539f462070"
+      },
+      "PinMap/Map15.kicad_sch": {
+        "bytes": 368873,
+        "sha256": "bd148b3afba22dbd4c07c6e03f15dccaef2d231398cc81979fe8be420244aa3c"
+      },
+      "PinMap/Map16.kicad_sch": {
+        "bytes": 370118,
+        "sha256": "88e4a21de78c140c25883ff65c2d2b6b70831c60bf607ec000e086b7c9e155fc"
+      },
+      "PinMap/Map17.kicad_sch": {
+        "bytes": 359406,
+        "sha256": "16a0984cc15809ad35cd34cf8122f171bf13a346ab447c71e4ee35ed041760ce"
+      },
+      "PinMap/Map18.kicad_sch": {
+        "bytes": 339683,
+        "sha256": "f91df561233224362bcbacd7ee11493973b45fe1baa78814b58079fb4936e9c1"
+      },
+      "PinMap/Map19.kicad_sch": {
+        "bytes": 507500,
+        "sha256": "cf3156c82f90dcaeff12c0c2c746eff91b256cad4133134ed7e863fb9a6f9dba"
+      },
+      "PinMap/Map20.kicad_sch": {
+        "bytes": 524135,
+        "sha256": "4bbc51fad1d826437ecfa750b52bb09efd8b55bf6ff93130559a7f33dd507e3b"
+      },
+      "PinMap/Map21.kicad_sch": {
+        "bytes": 525209,
+        "sha256": "96cc80758504d46feecf63e698b63fcf9fd99d0074d080496b64aaea60a1c019"
+      },
+      "PinMap/Map22.kicad_sch": {
+        "bytes": 525842,
+        "sha256": "dedbbb4a9c36f02aa602a528d0555798bee25a5b033f8c04b388552f9e7b635a"
+      },
+      "PinMap/Map23.kicad_sch": {
+        "bytes": 525304,
+        "sha256": "f3c198a1858735c3e36204191bc580dcaf84a072ac3f5d8e6c3bdd0b1d4b1111"
+      },
+      "PinMap/Map24.kicad_sch": {
+        "bytes": 524609,
+        "sha256": "4464d07e8c4dab7cad3942a2b815bf5b1427e2dddefc8454ca57f6478b9a49a1"
+      },
+      "PinMap/Map25.kicad_sch": {
+        "bytes": 525293,
+        "sha256": "5ef7739dba68919dfc4f9f70719b590844c779086a6d5f072bf1e5fbc43abd06"
+      },
+      "PinMap/Map26.kicad_sch": {
+        "bytes": 526361,
+        "sha256": "5b5de238bf80eb2c14195f9ea8ca4c79df1b84d7d0dcc2fd843cc4d0c6adbc7e"
+      },
+      "PinMap/Map27.kicad_sch": {
+        "bytes": 525323,
+        "sha256": "c7ee7e744dac958dbbe0a40ea485173de46bf9413bf8ac59e7a5477061785497"
+      },
+      "PinMap/Map28.kicad_sch": {
+        "bytes": 525418,
+        "sha256": "1a3940c2c760881b34511b2abe85947ffa6a45555f78a9ede08d2a28b89c038b"
+      },
+      "PinMap/Map29.kicad_sch": {
+        "bytes": 525842,
+        "sha256": "52ebdca72951e2c459f2bc2a1f4d3a72eda7992ba27a41df36b0bd090a8912b2"
+      },
+      "PinMap/Map30.kicad_sch": {
+        "bytes": 527066,
+        "sha256": "d8af45d4a0acccf899418a6f9c6bd25de524dfca8529ee4a9bb870bb398f3e1f"
+      },
+      "PinMap/Map31.kicad_sch": {
+        "bytes": 527077,
+        "sha256": "56ab21c41bcf4215ee12ae81c07adb30222e730373eb859b601f9e2fc11cb7d4"
+      },
+      "PinMap/Map32.kicad_sch": {
+        "bytes": 527358,
+        "sha256": "7be11e934cf6001e963347fd8dc4240f44d7d44f7781564aebc9e2ae263a4aee"
+      },
+      "PinMap/Map33.kicad_sch": {
+        "bytes": 527951,
+        "sha256": "5c1d0cc82e3b91ef423ac06b85591f11c1886c923dab8684a9f7c7feebe44976"
+      },
+      "PinMap/Map34.kicad_sch": {
+        "bytes": 530998,
+        "sha256": "728fcdbaafc6a88d210c6c09be543c079f513e053f22b8a23796f97b48a5cf2f"
+      },
+      "PinMap/Map35.kicad_sch": {
+        "bytes": 531068,
+        "sha256": "ae9961d95373f35a954861de5c6fee83f7619d3a9b5e2a497d7be560371bb6a7"
+      },
+      "PinMap/Map36.kicad_sch": {
+        "bytes": 532245,
+        "sha256": "59ec6445103ba90cba59979946d0c92fdbbbd57316f90432025cb0c1c859f856"
+      },
+      "PinMap/Map37.kicad_sch": {
+        "bytes": 530833,
+        "sha256": "8bf427e24aa3764bc0a8b094df04f2d5cda8bac8e799e8d89fd203617d5339a7"
+      },
+      "PinMap/Map38.kicad_sch": {
+        "bytes": 531326,
+        "sha256": "a4f66a3395c492756d6fc64c7cd41cc6399c54ef21cb4339b30c096b5bbe72e6"
+      },
+      "PinMap/Map39.kicad_sch": {
+        "bytes": 526231,
+        "sha256": "55a9cfe332f6ecf5e00b31551b638ded00a9d999eaa37763fff6f55559d18fe2"
+      },
+      "PinMap/Map40.kicad_sch": {
+        "bytes": 527032,
+        "sha256": "a21ebc4f021414006bb803582daaf6384d87ee27a585bdf665e6a1575d48aa04"
+      },
+      "PinMap/Map41.kicad_sch": {
+        "bytes": 533004,
+        "sha256": "991e687926054a041a041ee8008585ea3e6c85387558b35502cf50fee80de373"
+      },
+      "PinMap/Map42.kicad_sch": {
+        "bytes": 151542,
+        "sha256": "6d452f1f6e2f5f6dd67d023776fc3bf5af001d5e178df257af1c48f413944109"
+      },
+      "PinMap/PinMap.kicad_pro": {
+        "bytes": 3229,
+        "sha256": "1b7c0a171adaa6b6592d6799521a72b77b5fcd42d194f1c21fc2a900b9360861"
+      },
+      "PinMap/PinMap.kicad_sch": {
+        "bytes": 33053,
+        "sha256": "e0ea3f2c83e617a76bdae831ebe045ebb3348220405b68013e3b9dc90a21d236"
+      },
+      "PinMap/PinMap.kicad_sym": {
+        "bytes": 1806308,
+        "sha256": "9b3e964ad581b3389e1abf930b28ce4ee7a126da35ccb030521791884585f05c"
+      },
+      "PinMap/PinMap.pdf": {
+        "bytes": 50114033,
+        "sha256": "3057460d8b2fefebd8dd3475bb0057a5c46e99a4db7e856adbf07d21499a6545"
+      },
+      "PinMap/erc.json": {
+        "bytes": 436061,
+        "sha256": "566d9d57caba3bbf0158832da8362080965fba1b4b035a3739cbad80f4a4ea42"
+      },
+      "PinMap/net.xml": {
+        "bytes": 7892619,
+        "sha256": "cac974324947301586eb1e44644700eb70c54517f5b44c07cf1cf33f030db06b"
+      },
+      "PinMap/sym-lib-table": {
+        "bytes": 142,
+        "sha256": "619d958f328c398a463c605574b3294dc1166bb6a76ffc32cff3811f8d913e14"
+      },
+      "README.md": {
+        "bytes": 3673,
+        "sha256": "d0543902df88f741a3c732af881d5604f258e6953c64cde328473685db997b9c"
+      },
+      "S44-R12.lht": {
+        "bytes": 731802665,
+        "sha256": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4"
+      },
+      "S44/J17.kicad_sch": {
+        "bytes": 388109,
+        "sha256": "a8708e31dfe457671f5d4365ab493e177e1539ab2f2b8877049ad9b1638d3436"
+      },
+      "S44/J18.kicad_sch": {
+        "bytes": 388206,
+        "sha256": "f3b22b24f686c17cc2a03eff21f49d455c5bc3d696f0a5e015a915b4df64b182"
+      },
+      "S44/J19.kicad_sch": {
+        "bytes": 388195,
+        "sha256": "24f00294b619027d242f2836227ad6ca36b309189fc2394c70d5bdb090a496fa"
+      },
+      "S44/J20.kicad_sch": {
+        "bytes": 388127,
+        "sha256": "5542170db2a9cb3064c81da0bc3af38f47d59ebb1601142d4253233f885f3e76"
+      },
+      "S44/J21.kicad_sch": {
+        "bytes": 388211,
+        "sha256": "33a0e8544f2a22d16bc1f3aa9f8544e0cad46f6cc17310e09a50699b865732c1"
+      },
+      "S44/J22.kicad_sch": {
+        "bytes": 388257,
+        "sha256": "943036ea12925cd8e9f34e8ede6f4f10a47732039d6fe60b0d0f5f83150734ef"
+      },
+      "S44/J23.kicad_sch": {
+        "bytes": 388035,
+        "sha256": "d9a7a60a3f109917a02cc84fce673249fbcbbb413a619b96f746e3b97184bc82"
+      },
+      "S44/J24.kicad_sch": {
+        "bytes": 388145,
+        "sha256": "9847dde529dfc3272b5f53aa26e995b9efde15726c97c0fb769d9a817d00f623"
+      },
+      "S44/J25.kicad_sch": {
+        "bytes": 387797,
+        "sha256": "6b448497de20a70de1b2ee095b12bf518987396c7e9e2c9814c1f89ec561e03b"
+      },
+      "S44/J26.kicad_sch": {
+        "bytes": 387887,
+        "sha256": "bf88c8d1d4e113aa40546b59e79d564692e0827dddc44487e03978884ca17454"
+      },
+      "S44/J27.kicad_sch": {
+        "bytes": 388049,
+        "sha256": "13aa3274cb10f882432550b8ac07f080f5d1614316577b2683e9345ca939fc8c"
+      },
+      "S44/J28.kicad_sch": {
+        "bytes": 387983,
+        "sha256": "6bdf91e2db9296dfd41c860e44e24c232cb8d09dc3d1ce8f10b37df4aaf69931"
+      },
+      "S44/J29.kicad_sch": {
+        "bytes": 388060,
+        "sha256": "6410cf730063b21090eea4fe427c075ee056983e1a8c68666285210acf663463"
+      },
+      "S44/J30.kicad_sch": {
+        "bytes": 388105,
+        "sha256": "8b8d5c1c67c3a282b0886180facd269447b77b6d52ab6db23249658db073fb41"
+      },
+      "S44/J31.kicad_sch": {
+        "bytes": 387929,
+        "sha256": "5ef12701a1285c97e6b45e2798e9bb5b932b2ecaada2e49893a87326dca8866f"
+      },
+      "S44/J32.kicad_sch": {
+        "bytes": 388043,
+        "sha256": "38d729153733bab994c5507d8bc47dd4c5c62d578a61dce71a41b5d769286617"
+      },
+      "S44/S44.kicad_pro": {
+        "bytes": 1296,
+        "sha256": "4a97473733aa1ed510b1c969be868938d6082de95c813bf93c829b80d4749663"
+      },
+      "S44/S44.kicad_sch": {
+        "bytes": 16358,
+        "sha256": "1750cccdb3b40f317508172cde4aba9fa4e678dd835fdf8db234cf53df37be7d"
+      },
+      "S44/S44.kicad_sym": {
+        "bytes": 590042,
+        "sha256": "89707322755eb7318f286c4038709871ad0a0c20e9af0d7648c7971a0790f373"
+      },
+      "S44/S44.pdf": {
+        "bytes": 6398620,
+        "sha256": "150f27bf5460e6ba9836cebd36f15ed0380c2d5441c9e351ef3d9daf0d45daf9"
+      },
+      "S44/erc.json": {
+        "bytes": 3456,
+        "sha256": "9096675e7b769799b5806f6d67ad33dd408a0a992e15de34697856f814da7107"
+      },
+      "S44/net.xml": {
+        "bytes": 689533,
+        "sha256": "62026706d336127d8ade59c305e15c11caa13a53e115e3bfef1923cc6f376ccf"
+      },
+      "S44/sym-lib-table": {
+        "bytes": 133,
+        "sha256": "2b776de2d3f54d8a9a8530d11af8be661e1358768ed9e1d2a687be9f2f45f2bf"
+      },
+      "run.json": {
+        "bytes": 1531,
+        "sha256": "4ce5b542be0a996ad5561234d7e87653ea1d363dd0d11e53908e2d6d432298ff"
+      }
+    },
+    "raw": 845368044,
+    "sha256": "4a861d988cf41552da2f39a99cfbd08bb9b0e44e8281708d58cb38754e90c897"
+  },
+  "paths_removed": 8,
+  "receipt": {
+    "action": "station",
+    "engine": "python",
+    "host": "Windows",
+    "input": "d2a86232a8bc449eb1523cec74f0ae42d594cb8e18d577548fecb89aab6599fe",
+    "kicad": "9.0.9",
+    "layers": 44,
+    "pcb_rnd": "NOT_RUN",
+    "project_files": 78,
+    "python": "3.14.6",
+    "release": "BLOCKED",
+    "reports": {
+      "Core": {
+        "errors": 0,
+        "sheets": 5,
+        "terminals": 1144,
+        "warnings": 0
+      },
+      "PLL": {
+        "errors": 0,
+        "sheets": 1,
+        "terminals": 192,
+        "warnings": 0
+      },
+      "PinMap": {
+        "errors": 0,
+        "sheets": 43,
+        "terminals": 34292,
+        "warnings": 655
+      },
+      "S44": {
+        "errors": 0,
+        "sheets": 17,
+        "terminals": 4096,
+        "warnings": 0
+      }
+    },
+    "signoff": false,
+    "status": "HOLD",
+    "steps": [
+      "start",
+      "board",
+      "diagrams",
+      "erc",
+      "finish"
+    ],
+    "training": "GUIDED",
+    "versions": {
+      "R10": "0c62508a17e82541ba067158d73969fe251a5b71aed2895027a94a27995b5ffc",
+      "R11": "1c821498bb06d70b9d3668ade059170f5546b6149cfdbc8b432259764f88397b",
+      "R12": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+      "R6": "d5120d4185fef1b809ada6c52dbbfadbf3508962c59f8a49c96e1cc36168244e",
+      "R7": "cdd0460049c2cf240f5106e7f2b169b59749d3b7424c251857985576c791597c",
+      "R8": "c827abbe4a70deae91c6a6aea90f75604c16825ad914eb4cab5c51e67366c8ae",
+      "R9": "5597d11d9495de921860fa6872cb952bdc18bb0efcfab206d18588eeb21396ca"
+    },
+    "whole_drc": "HISTORICAL_MATCH_ONLY"
+  },
+  "receipt_sha256": "4ce5b542be0a996ad5561234d7e87653ea1d363dd0d11e53908e2d6d432298ff",
+  "release": "BLOCKED",
+  "reports": {
+    "different_pixels": 13,
+    "dpi": 96,
+    "gray": [
+      {
+        "max": 0,
+        "over_16": 0,
+        "page": 1,
+        "sum": 0,
+        "total": 1783324,
+        "unequal": 0
+      },
+      {
+        "max": 1,
+        "over_16": 0,
+        "page": 2,
+        "sum": 3,
+        "total": 3566648,
+        "unequal": 3
+      },
+      {
+        "max": 1,
+        "over_16": 0,
+        "page": 3,
+        "sum": 3,
+        "total": 3566648,
+        "unequal": 3
+      },
+      {
+        "max": 1,
+        "over_16": 0,
+        "page": 4,
+        "sum": 3,
+        "total": 3566648,
+        "unequal": 3
+      },
+      {
+        "max": 1,
+        "over_16": 0,
+        "page": 5,
+        "sum": 4,
+        "total": 3566648,
+        "unequal": 4
+      }
+    ],
+    "largest_gray_difference": 1,
+    "pages": 66,
+    "paints": [
+      {
+        "added": 0,
+        "count": 14568,
+        "linux": "72fe7fbe8fb901ae3c7c91f567680386df9a2a2534b2c45315571dc1a3de235a",
+        "page": 1,
+        "removed": 0,
+        "same_order": 2698,
+        "window": "72fe7fbe8fb901ae3c7c91f567680386df9a2a2534b2c45315571dc1a3de235a"
+      },
+      {
+        "added": 0,
+        "count": 33176,
+        "linux": "fc3b5b5603c91fe2c6e1cd05807d681536f6c5cbfa847d011915a11b5d3dbbae",
+        "page": 2,
+        "removed": 0,
+        "same_order": 2072,
+        "window": "fc3b5b5603c91fe2c6e1cd05807d681536f6c5cbfa847d011915a11b5d3dbbae"
+      },
+      {
+        "added": 0,
+        "count": 33636,
+        "linux": "3406454e0f446c3adc633a9e0ae5b51e3dd7f8ae91a21975769f8ab01de05c4b",
+        "page": 3,
+        "removed": 0,
+        "same_order": 2068,
+        "window": "3406454e0f446c3adc633a9e0ae5b51e3dd7f8ae91a21975769f8ab01de05c4b"
+      },
+      {
+        "added": 0,
+        "count": 33780,
+        "linux": "1b0a51bebfdf88ff8b62ea02ee6e150b0216ee5fc5b8ab5cae9725a20124268b",
+        "page": 4,
+        "removed": 0,
+        "same_order": 2012,
+        "window": "1b0a51bebfdf88ff8b62ea02ee6e150b0216ee5fc5b8ab5cae9725a20124268b"
+      },
+      {
+        "added": 0,
+        "count": 33441,
+        "linux": "0807c74ddb7e7fa439abe9ed0535711395e807d766e53c3ce396d4dfdee1a1f5",
+        "page": 5,
+        "removed": 0,
+        "same_order": 2004,
+        "window": "0807c74ddb7e7fa439abe9ed0535711395e807d766e53c3ce396d4dfdee1a1f5"
+      }
+    ],
+    "pinmap_warnings": 655,
+    "same_drawing_commands": 5,
+    "same_raster": 62,
+    "same_text_after_locale": 66,
+    "text": {
+      "Core": {
+        "bytes": 321094,
+        "sha256": "af19df24b1d52de4c70611d4d25288aa354c88b9d7cf5eb17e1c742986e9c50e"
+      },
+      "PLL": {
+        "bytes": 39899,
+        "sha256": "ca214a047b9d911bbd5270e5be0bf8cdf798ad62ae4a8213f8aa2e97b2e3be41"
+      },
+      "PinMap": {
+        "bytes": 6080615,
+        "sha256": "0ce7f644f8441e5826a570f17b60766cee8165877ba584aa97e0d1a92209b042"
+      },
+      "S44": {
+        "bytes": 881706,
+        "sha256": "035f991c5ab3c630a4eb7bb12818301820ac94215658c8c95dd3fcfed43c48ab"
+      }
+    },
+    "zero_errors": 4
+  },
+  "retrieved": 92,
+  "signoff": false,
+  "svg": {
+    "05": {
+      "circles": 72511,
+      "exit": 0,
+      "global_layer": 5,
+      "kicad": "9.0.9",
+      "layer": "In4.Cu",
+      "linux": "65df4e17ea5f5b22421cac29f282bddd01e782206dea4c4c9985ff43759d48fc",
+      "paths": 86941,
+      "polygons": 0,
+      "source": "41566c9e132e6ee400e572aa4f7a295bf31f36b5015d9969cf18fc306ff14ff3",
+      "windows": "65df4e17ea5f5b22421cac29f282bddd01e782206dea4c4c9985ff43759d48fc"
+    },
+    "28": {
+      "circles": 46085,
+      "exit": 0,
+      "global_layer": 28,
+      "kicad": "9.0.9",
+      "layer": "In1.Cu",
+      "linux": "5895302cd324993c64a5a301ddf6328a7bc556f6fd0c762921ace2dff637a3c1",
+      "paths": 6986,
+      "polygons": 0,
+      "source": "3671fd470af22fa12290d01735eaa10882e8ae0119a2d9bc92b292588ff3c5d7",
+      "windows": "5895302cd324993c64a5a301ddf6328a7bc556f6fd0c762921ace2dff637a3c1"
+    }
+  },
+  "tool_files": 239
+}
