@@ -221,7 +221,7 @@ def run(model, plain, tagged, graph, drill, out, revision=6, points=None):
     before = after if single else whole.evaluate(model, revision, plain)
 
     def content(data):
-        return {k: v for k, v in data.items() if k not in ("rats_sha256", "log_sha256")}
+        return {k: v for k, v in data.items() if k != "log_sha256"}
 
     require(content(before) == content(after), "native verdict changed")
     with closing(sqlite3.connect(trace.checked(graph, revision), uri=True)) as db:

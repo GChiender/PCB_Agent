@@ -1,5 +1,15 @@
 # PCB Agent
 
+## 44 层交换主板练习
+
+[学习与版本对照](ice44/README.md) · [决策树、出题和重建](ice44/guide.md) · [公开练习稿](ice44/output/S44.lht) · [离线审图页](ice44/index.html)
+
+本轮只练习 Meta IceCube 交换主板。独立会话依据题面绘制，R2 采用逻辑接口边界。对照原件后，在 R12 整板上验证了 1,024 对高速线的连接和 44 个铜层。保留 621 条孔投影报告、655 条引脚连接表警告及未签核事项。禁止投产。原厂工程和全板衍生图留在受控资料库。
+
+从仓库根运行 `./pcb ice check` 核对证据，`./pcb ice find 'IceCube 09:55'` 定位讲解画面。已有的目标文件不会被重画命令覆盖。正式出题只传 `./pcb ice prompt` 的标准输出。
+
+## 使用中文设计基础电路
+
 用中文描述小电路，由 Codex 设计连接，本地工具生成可编辑的 KiCad 9 原理图和 PCB、自动放件与布线、导出物料表并检查。另有[开源项目与资源清单](RESOURCES.md)，列出 4 个自然语言入口、5 个工程工具和参考板。
 
 [下载五套可编辑的 KiCad 工程](https://github.com/GChiender/PCB_Agent/raw/refs/heads/main/PCB-KiCad-examples.zip) · [设计输入](examples/press.json) · [测试报告](evidence/README.md) · [原厂手册及源码版本](cloud/SOURCES.md)

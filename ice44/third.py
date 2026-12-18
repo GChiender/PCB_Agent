@@ -9,6 +9,7 @@ from .geometry import require
 
 
 def agree(plain, first, second):
+    require(first != second, "observer log reused")
     groups = locate.same_output(plain, first)
     require(groups and groups == locate.same_output(plain, second), "changed object association")
     return len(groups)
@@ -28,6 +29,7 @@ def run(model, plain, tagged, rebuilt):
     third = whole.evaluate(model, 12, rebuilt)
     require(third == dict(registered, log_sha256=third["log_sha256"]), "changed results")
     signatures = [locations["plain"], locations["tagged"], third["log_sha256"]]
+    require(len(set(signatures)) == 3, "identical raw logs are not separate evidence")
     logs = []
     for folder, sig in zip(folders, signatures):
         path = folder / "whole.log"

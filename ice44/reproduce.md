@@ -16,6 +16,8 @@ python3 -m ice44.search find 'ME99.3' --index "$D/study.sqlite"
 python3 -m ice44.view "$D/R2.html"
 ```
 
+R2 回放的 `discrete_gap_mm` 是线、孔、焊盘等离散对象之间的最小净距，实测 0.24 mm。另按信号过孔的避空直径和盘径计算名义平面退让，(1.00 − 0.70) ÷ 2 = 0.15 mm。`minimum_gap_mm` 取两项的小值。没有据此推算实际蚀刻后的铜边距。
+
 使用 [KiCad 9 PCB Editor](https://docs.kicad.org/9.0/en/pcbnew/pcbnew.html) 的 32 铜层上限无法保留本板，pcb-rnd 3.0.3 发行构建的内部层数也有限。这里使用隔离构建，`PCB_MAX_LAYER` 从 38 调为 96，并扩充显示色表。没有改变 DRC 算法。构建脚本用固定摘要验证 Ubuntu 的六个开发或运行包和一份上游源码。Linux x86_64 需有 Bash、curl、dpkg-deb、tar、bzip2、编译工具、make。可从第二个参数给出缓存目录。工具安装在新目录内，不触及系统设置。建议用只含英文和数字的短临时路径。
 
 ```bash
@@ -92,6 +94,8 @@ python3 -m ice44.catalog lookup "$B/catalog12/SMB-R12.sqlite" CORE-16A
 python3 -m ice44.ledger net "$B/SMB-R6.sqlite" TSC05_TD1
 python3 -m ice44.trace "$B/strict12/contacts.sqlite" U1.EG113 J17.A2
 ```
+
+省去 `--eda` 只回放已有目录。要求其中的 `rats.lht` 与该版登记的另存板一致，`findings.json` 必须绑定原始 `whole.log`、输入和测量。缺文件或不匹配时保留现场，用新目录重跑。独立观察需另行运行，复制旧目录不会增加证据。计时刻度可以不同，图件和有序测量必须一致。
 
 [whole](whole.py) 分开解析飞线、异网短接组合与各类规则报告。[locate](locate.py) 去掉标记后逐条比较两份原生报告，并独立匹配孔对。不能只检查进程退出码。[catalog](catalog.py) 绑定各文件的版本，旧板的对象编号不能用于定位新板。首次记录 R4 时工具还输出了逐网进度，重跑时以违规对象和类别为准。
 

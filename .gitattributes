@@ -1,0 +1,6 @@
+# Preserve executable scripts, exact prompts, reference hashes and compressed logs.
+/ice44/** text eol=lf
+/ice44/**/*.gz binary
+/pcb text eol=lf
+/pcb-ice text eol=lf
+/tests/test_ice44*.py text eol=lf

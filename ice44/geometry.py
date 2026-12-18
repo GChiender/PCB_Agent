@@ -207,15 +207,32 @@ def audit(data):
     checker = Clearance()
     for f in features:
         checker.insert(*f)
+    # Ground cutouts are constructed separately by layout.route. Account for
+    # their nominal radial allowance without claiming to solve a poured plane.
+    plane, signal = min(
+        ((v["antipad"] - v["diameter"]) / 2, v["id"])
+        for pair in data["pairs"]
+        for sign in ("P", "N")
+        for v in pair[sign]["vias"]
+    )
+    require(plane + EPS >= GAP, "via plane clearance")
+    nearest = (
+        dict(kind="via_plane_clearance", signal_via=signal)
+        if plane <= checker.minimum
+        else dict(kind="discrete", objects=checker.nearest)
+    )
     return dict(
         pairs=len(skews),
         conductors=len(skews) * 2,
         transitions=len(used),
         returns=len(returns),
         mounting=len(data["holes"]),
-        minimum_gap_mm=round(checker.minimum, 6),
-        nearest=checker.nearest,
+        minimum_gap_mm=round(min(checker.minimum, plane), 6),
+        discrete_gap_mm=round(checker.minimum, 6),
+        discrete_nearest=checker.nearest,
+        via_plane_clearance_mm=round(plane, 6),
+        nearest=nearest,
         max_geometric_skew_mm=round(max(skews), 6),
-        scope="proxy-copper-only",
+        scope="proxy discrete objects and nominal signal via antipads",
         release="BLOCKED",
     )

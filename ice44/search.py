@@ -58,6 +58,12 @@ def validate(cards):
 
 
 def notes():
+    # Direct CLI, on-disk FTS, and in-memory lookups share the same source of trust.
+    from . import verdict
+
+    require(SOURCE == ref.HERE / "notes.json", "unregistered notes")
+    ref.frozen(ref.HERE)
+    verdict.seal(ref.HERE)
     return validate(json.loads(SOURCE.read_bytes()))
 
 

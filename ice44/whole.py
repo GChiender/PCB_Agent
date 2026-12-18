@@ -165,12 +165,18 @@ def execute(eda, src, dest):
 
 
 def evaluate(model, revision, output, eda=None):
+    from . import verdict
+
+    verdict.seal(ref.HERE)
     src, want = verify(model, revision)
+    registered = ledger.read(ref.HERE / "evidence/whole.json")[f"R{revision}"]
     output = output.resolve()
     if eda:
         execute(eda, src, output)
     saved = output / "rats.lht"
     log = output / "whole.log"
+    saved_sha = ref.digest(saved)
+    require(saved_sha == registered["rats_sha256"], "wrong or truncated editor return")
     with saved.open("rb") as f:
         require(f.readline().startswith(b"ha:pcb-rnd-board-v8"), "unknown save format")
         rats = sum(line.count(b"ha:rat.") for line in f)
@@ -190,9 +196,19 @@ def evaluate(model, revision, output, eda=None):
         progress_nets=traced,
         rules_mm=guided.RULES,
         editor_input=want["roundtrip"]["evidence"]["roundtrip.lht"],
-        rats_sha256=ref.digest(saved),
+        rats_sha256=saved_sha,
         log_sha256=ref.digest(log),
     )
+    # Progress times (and optional per-net telemetry) depend on the local build.
+    # Exact saved board bytes, measurements and import provenance must still agree.
+    expected = dict(registered, log_sha256=result["log_sha256"], progress_nets=traced)
+    require(result == expected, "native measurement differs from registered revision")
+    if not eda:
+        receipt = output / "findings.json"
+        require(
+            receipt.is_file() and not receipt.is_symlink() and ledger.read(receipt) == result,
+            "missing or stale native run receipt",
+        )
     return result
 
 
@@ -204,5 +220,6 @@ if __name__ == "__main__":
     p.add_argument("--eda", type=Path, help="omit only to score existing logs")
     args = p.parse_args()
     result = evaluate(**vars(args))
-    save(args.output / "findings.json", result)
+    if args.eda:
+        save(args.output / "findings.json", result)
     print(result)

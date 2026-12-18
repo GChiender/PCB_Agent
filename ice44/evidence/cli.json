@@ -1,0 +1,109 @@
+{
+  "checks": {
+    "bad_pin": {
+      "action": "trace",
+      "code": 2,
+      "sha256": "0738eb25cd550592970e068047a0f05639ae0d40b24a52705ca003cf7578409f",
+      "status": "RETURN",
+      "steps": 14
+    },
+    "blind": {
+      "prompt": "803e489e8bb9504784c350223f54f94b9d55d2180248cbd4d81661d8f8fa6e4a",
+      "status": "PROMPT"
+    },
+    "clip": {
+      "action": "find",
+      "code": 0,
+      "sha256": "9966d6f98113e12477db44d239796896bc65f7c7026b725e6c1da768945da2d9",
+      "status": "REFERENCES",
+      "steps": 14
+    },
+    "different": {
+      "action": "check",
+      "code": 2,
+      "sha256": "854eb0b3f1f6606a97d80a0ba8e6aa9079990e9c8e5b11c030188268aeb0e936",
+      "status": "RETURN",
+      "steps": 12
+    },
+    "draw": {
+      "action": "draw",
+      "code": 0,
+      "sha256": "53f30e25942f997d6f7d0370ee5e2bcc6576e4e25a9e066d9b0447675dae6ecb",
+      "status": "PRACTICE",
+      "steps": 4
+    },
+    "early": {
+      "action": "check",
+      "code": 0,
+      "sha256": "bd76479e07115b58d6452ea93abcc335e3021ee573acbfe09b122a3834b30fcd",
+      "status": "REWORK",
+      "steps": 4
+    },
+    "exists": {
+      "action": "draw",
+      "code": 2,
+      "sha256": "d3689aae10b939a4443949386404af1608284a83d4ad22d524bbbd4080caf6c6",
+      "status": "RETURN",
+      "steps": 4
+    },
+    "final": {
+      "action": "check",
+      "code": 0,
+      "sha256": "246f63543cef01876d7d99dc9b755b1da47e22291bb2c7470702cbeaa962a07f",
+      "status": "HOLD",
+      "steps": 13
+    },
+    "nohit": {
+      "action": "find",
+      "code": 0,
+      "sha256": "40409930e26b23b361c0c68afdb21e64cbd4877e25ed4703d922620fea787de7",
+      "status": "NO_HIT",
+      "steps": 14
+    },
+    "path": {
+      "action": "trace",
+      "code": 0,
+      "sha256": "fc00198a33ed54a60de7aa4f80b3d65d9bd563698efa7b42d49750e808d98d22",
+      "status": "EVIDENCE",
+      "steps": 14
+    },
+    "projection": {
+      "action": "lookup",
+      "code": 0,
+      "sha256": "819026612b640b9c70a307cdb76dacd3ad89b35bc5f15134986bdb2f0f4c76f0",
+      "status": "EVIDENCE",
+      "steps": 14
+    },
+    "segment": {
+      "action": "lookup",
+      "code": 0,
+      "sha256": "cd214fd4b9c3ee6bd8b075adc5ef664b1b40037a4f8aae491bc0cf55dae875b1",
+      "status": "EVIDENCE",
+      "steps": 14
+    },
+    "two": {
+      "action": "net",
+      "code": 0,
+      "sha256": "d998562d6b259e2de9e99d7bfe94db0e321bc97a32b1fc4d95f7f118a9fd343d",
+      "status": "EVIDENCE",
+      "steps": 14
+    },
+    "wrong": {
+      "action": "lookup",
+      "code": 2,
+      "sha256": "ba39cf19905c995079c6c8a77d45afaf4555d2dea2828a8b423400c4da381a14",
+      "status": "RETURN",
+      "steps": 14
+    },
+    "wrong_graph": {
+      "action": "trace",
+      "code": 2,
+      "sha256": "2113fc788d577eb32c12816c3130ac9c929be49f46182db1f9b69d8aa14ed588",
+      "status": "RETURN",
+      "steps": 14
+    }
+  },
+  "engine": "langgraph",
+  "model": "8772cfd6ecc9434c1e48615f008bbd03c211b5e82cabab569f14317ceb5037f4",
+  "release": "BLOCKED"
+}

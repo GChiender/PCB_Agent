@@ -107,7 +107,10 @@ class RevisionTest(unittest.TestCase):
             a, b = (pair[k]["segments"][1]["points"][1] for k in "PN")
             self.assertAlmostEqual(dist(a, b), 0.35)
         result = layout.audit(changed)
-        self.assertGreater(result["minimum_gap_mm"], 0.15)
+        self.assertEqual(result["minimum_gap_mm"], 0.15)
+        self.assertEqual(result["discrete_gap_mm"], 0.24)
+        self.assertEqual(result["via_plane_clearance_mm"], 0.15)
+        self.assertEqual(result["nearest"]["kind"], "via_plane_clearance")
         self.assertEqual(result["max_geometric_skew_mm"], 0.0)
         self.assertEqual(result["release"], "BLOCKED")
 

@@ -29,11 +29,11 @@ class Inputs:
     geo: Path
 
 
-def steps(c):
+def steps(c, standard=None):
     """Keep all build outputs relative to the single new workspace."""
 
     def cmd(name, *args):
-        return (sys.executable, "-m", "ice44." + name, *map(str, args))
+        return (str(standard or sys.executable), "-m", "ice44." + name, *map(str, args))
 
     def geom(name, *args):
         return (str(c.geo), *cmd(name, *args)[1:])
@@ -153,7 +153,7 @@ def steps(c):
     yield cmd("repeat", ".", "repeat.json")
 
 
-def run(c, dest):
+def prepare(c, dest):
     require(
         not dest.exists()
         and not dest.is_symlink()
@@ -172,6 +172,11 @@ def run(c, dest):
     )
     env = dict(os.environ, LC_ALL="C.UTF-8", PYTHONDONTWRITEBYTECODE="1")
     env["PYTHONPATH"] = os.pathsep.join(filter(None, (str(ref.HERE.parent), env.get("PYTHONPATH"))))
+    return env
+
+
+def run(c, dest):
+    env = prepare(c, dest)
     dest.mkdir(mode=0o700)
     start = monotonic()
     for i, argv in enumerate(steps(c), 1):
