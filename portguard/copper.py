@@ -33,7 +33,41 @@ def pad_name(p):
     return p["ref"] + "." + p["pin"]
 
 
-def copper_parts(items):
+def drill_trees(snapshot):
+    """Full stack of through-pad holes and actual layer spans for via bores."""
+    by_layer = defaultdict(list)
+    for pad in snapshot["pads"]:
+        for ring in pad["hole"]:
+            hole = solid(ring)
+            for layer in range(1, snapshot["layer_count"] + 1):
+                by_layer[layer].append(hole)
+    for v in snapshot["vias"]:
+        hole = Point(v["xy"]).buffer(v["drill"]/2, quad_segs=32)
+        for layer in v["layers"]:
+            by_layer[layer].append(hole)
+    return {layer: STRtree(holes) for layer, holes in by_layer.items()}
+
+
+def without_zones(layers, pins, bridges, roots, targets):
+    """Walk the saved traces and barrels only. Never infer contact across a gap."""
+    shapes = {n: [(k, g) for k, g in pieces if not k.startswith("f")]
+              for n, pieces in layers.items()}
+    graph, ports, _ = contacts(shapes, pins, bridges)
+    result = dict(pads={p: sum(x == p for x in pins.values()) for p in sorted(targets)},
+                  reached={}, tracks={}, vias={}, partial={}, joined=[])
+    for root in sorted(roots):
+        seen = from_root(graph, ports.get(root))
+        keys = {graph.nodes[n]["key"] for n in seen}
+        result["reached"][root] = sorted(t for t in targets if ports.get(t) and ports[t] <= seen)
+        result["partial"][root] = sorted(t for t in targets if ports[t] & seen and ports[t] - seen)
+        result["tracks"][root] = sorted(k for k in keys if k.startswith("t"))
+        result["vias"][root] = sorted(k for k in keys if k.startswith("v"))
+        result["joined"].extend([root, other] for other in sorted(roots)
+                                if root < other and seen & ports[other])
+    return result
+
+
+def copper_parts(items, drills=None):
     layers = defaultdict(list)
     names, holes, bridges = {}, defaultdict(list), set()
     for i, p in enumerate(items["pads"]):
@@ -68,9 +102,9 @@ def copper_parts(items):
         for idx, ring in enumerate(z["points"], 1):
             layers[z["layer"]].append((z["key"] + "." + str(idx), solid(ring)))
     for layer, pieces in layers.items():
-        if not holes[layer]:
+        tree = drills.get(layer) if drills is not None else STRtree(holes[layer])
+        if tree is None or not len(tree):
             continue
-        tree = STRtree(holes[layer])
         for i, (key, geom) in enumerate(pieces):
             touched = tree.query(geom, predicate="intersects")
             if len(touched):
@@ -125,8 +159,8 @@ def missing(ports, expected, reached):
                    if not ports.get(x) or not ports[x] <= reached})
 
 
-def measure(parts, roots, targets, *, check_split=True):
-    layers, pins, bridges = copper_parts(parts)
+def measure(parts, roots, targets, *, check_split=True, drills=None):
+    layers, pins, bridges = copper_parts(parts, drills)
     graph, ports, objects = contacts(layers, pins, bridges)
     roots = set(roots)
     targets = set(targets)
@@ -159,25 +193,22 @@ def measure(parts, roots, targets, *, check_split=True):
             if lost:
                 cuts.append(tests[-1])
         # Remove the complete drawing object, without refilling neighbouring copper.
-        # A bridge requires at least two outlets in the SAME stranded component.
+        # Count all stranded outlets, even when they split into separate components.
         for key, group in objects.items():
             if key in pins:
                 continue
             sub = nx.subgraph_view(graph, filter_node=lambda x: x not in group)
             remaining = from_root(sub, found)
-            isolation[key] = sorted(p for p in targets if ports[p] & remaining)
+            isolation[key] = sorted(p for p in targets if ports[p] <= remaining)
             if key.startswith("f") and "." in key:
                 if not isolation[key]:
                     planes.append(key)
                 continue
-            for component in nx.connected_components(sub):
-                if component & found:
-                    continue
-                lost = sorted({p.split(".", 1)[0] for p in targets if ports[p] & component})
-                if len(lost) > 1:
-                    shared.append({"item": key, "lost": lost})
-                    break
-    return {"complete": not unknown, "reach": connected, "unknown": unknown,
+            lost = missing(ports, targets, remaining)
+            if len(lost) > 1:
+                shared.append({"item": key, "lost": lost})
+    bare = without_zones(layers, pins, bridges, roots, targets) if check_split and len(ends) > 1 else None
+    return {"bare": bare, "complete": not unknown, "reach": connected, "unknown": unknown,
             "cuts": cuts, "shared": shared, "tested": tests, "planes": planes,
             "isolation": isolation, "bored": bored,
             "components": nx.number_connected_components(graph), "fragments": len(graph),

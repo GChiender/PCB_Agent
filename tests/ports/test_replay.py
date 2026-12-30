@@ -11,12 +11,12 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def runfile(page):
     return subprocess.run([sys.executable, "-B", "-X", "utf8", "-m", "portguard",
-                           "replay", str(page)], cwd=ROOT, capture_output=True, text=True, encoding="utf8",
+                           "replay", str(page), "--historical"], cwd=ROOT, capture_output=True, text=True, encoding="utf8",
                           timeout=40)
 
 
 class Page(unittest.TestCase):
-    def test_recompute_both_paths_without_pcb(self):
+    def test_recompute_historical_paths_without_pcb(self):
         f = Path(os.environ.get("PORT_PAGE", ROOT / "notes/Blind6/index.html"))
         p = runfile(f)
         self.assertEqual(p.returncode, 3, p.stderr[:200])

@@ -101,10 +101,11 @@ def peak(items):
     return max((t["w"] for t in items["tracks"]), default=None)
 
 
-def net_side(name, parts, policy, drc, minimum, ref_max, baseline):
+def net_side(name, parts, policy, drc, minimum, ref_max, baseline, *, drills=None):
     config = classify(name, policy)
     targets = sorted({pad_name(p) for p in parts["pads"] if p["ref"] in policy["connectors"]})
-    topo = measure(parts, config["root"], targets, check_split=config["rule"] != "plane")
+    topo = measure(parts, config["root"], targets, check_split=config["rule"] != "plane",
+                   drills=drills)
     if config["rule"] == "open" and (len(parts["pads"]) != 1 or parts["vias"] or parts["filled"]):
         topo["unknown"].append("UNEXPECTED_OPEN_COPPER")
     faults = sorted(drc & {"shorting_items", "tracks_crossing", "unconnected_items",
@@ -119,7 +120,7 @@ def net_side(name, parts, policy, drc, minimum, ref_max, baseline):
     require(result["decision"] != "INVALID", name + ": " + str(result["issues"]))
     items = [{k:t[k] for k in ("key","w","a","b","layer","uid")} for t in parts["tracks"]]
     wide = [t for t in items if t["w"] > baseline]
-    return dict(**result, facts=facts, tests=topo["tested"], isolation=topo["isolation"], bored=topo["bored"], islands=topo["components"],
+    return dict(**result, facts=facts, bare=topo["bare"], tests=topo["tested"], isolation=topo["isolation"], bored=topo["bored"], islands=topo["components"],
                 fragments=topo["fragments"], contacts=topo["contacts"], lost=topo["missing"],
                 drc=sorted(drc), items=items, peak=peak(parts), wide=len(wide),
                 wide_length=round(sum(math.dist(t["a"], t["b"]) for t in wide), 6),

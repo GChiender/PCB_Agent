@@ -31,8 +31,8 @@ class Agent(unittest.TestCase):
         for action in ("case", "audit", "replay"):
             self.assertIn(action, q.stdout)
 
-    def test_read_only_result_is_returned_to_the_caller(self):
-        p = entry("ports", "replay")
+    def test_archived_read_only_result_is_returned_to_the_caller(self):
+        p = entry("ports", "replay", "--historical")
         self.assertEqual(p.returncode, 3, p.stderr)
         result = json.loads(p.stdout)
         self.assertEqual((result["decision"], result["net_runs"], result["trials"]),
@@ -58,8 +58,8 @@ class Agent(unittest.TestCase):
         self.assertEqual(p.returncode, 0, p.stderr)
         self.assertIn("plan", p.stdout)
 
-    def test_net_filter_preserves_board_result(self):
-        p = entry("ports", "replay", "--net", "VBATT")
+    def test_historical_net_filter_preserves_board_result(self):
+        p = entry("ports", "replay", "--historical", "--net", "VBATT")
         self.assertEqual(p.returncode, 3, p.stderr)
         obj = json.loads(p.stdout)
         self.assertEqual(obj["decision"], "BLOCK")
@@ -68,9 +68,9 @@ class Agent(unittest.TestCase):
         self.assertEqual(obj["focus"]["original"]["shared"], [])
         self.assertEqual(obj["focus"]["current"]["lost_pins"], {"t2301":["J1.1","J5.2"]})
         self.assertIn("VBATT", obj["blocked_interfaces"])
-        q = entry("ports", "replay", "--net", "IO_SCL")
+        q = entry("ports", "replay", "--historical", "--net", "IO_SCL")
         self.assertEqual(q.returncode, 3, q.stderr)
         self.assertEqual(json.loads(q.stdout)["focus"]["current"]["decision"], "PASS")
-        missing = entry("ports", "replay", "--net", "NO_SUCH_NET")
+        missing = entry("ports", "replay", "--historical", "--net", "NO_SUCH_NET")
         self.assertEqual(missing.returncode, 2)
         self.assertEqual(json.loads(missing.stdout)["decision"], "INVALID")

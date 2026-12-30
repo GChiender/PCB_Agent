@@ -84,7 +84,10 @@ def focus(n):
                 current=evidence(n["current"]), original=evidence(n["original"]))
 
 
-def replay(page, net=None):
+def replay(page, net=None, *, historical=False):
+    if not historical:
+        from .current import sealed, verify as verify_current
+        return verify_current(sealed(page), net)
     html = page.read_bytes()
     check(html.count(START.encode()) == 1, "one report")
     block, end, _ = html.split(START.encode(), 1)[1].partition(END.encode())

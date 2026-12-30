@@ -231,6 +231,9 @@ def workflow():
 def decide(case):
     # Evidence may contain unpublished board information, even in a traced parent process.
     with tracing_context(enabled=False, parent=False):
+        if isinstance(case, dict) and "inspection" in case:
+            from .revision import evaluate
+            return evaluate(case)
         result = workflow().invoke({"raw": case}, config={"recursion_limit": 12})
     return {k: result[k] for k in ("path", "decision", "reasons", "issues", "production")}
 
