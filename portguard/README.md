@@ -1,22 +1,29 @@
-# Portguard · 接口分路审查
+# Portguard · 接口分路与 DRC 复核
 
-[OrangeCrab 单页对比](../notes/Blind6/index.html#vbatt) 可离线使用。左侧可切换第三稿、原版、第五稿的重铺副本，右侧固定为第五稿保存稿。默认突出 VBATT 去掉铺铜后的分路。单页保留历史盲测，并可定位四份 DRC 记录和下载这次保存的板与工程规则。原版和盲测稿都已封卷，禁止把本页、配置或复盘引脚表用于未交卷的独立盲测。
+[OrangeCrab 单页对比](../notes/Blind6/index.html) 离线展示第六稿。原版、第五稿和第六稿按同一坐标定位。主表使用 KiCad 9.0.9 严格规则，原档直开与兼容试验单列。只读回放不执行 CAD，不自动布线，不调用语言模型。原版和盲测稿都已封卷，禁止把本页、配置或复盘引脚表用于未交卷的独立盲测。
 
 ## 从 PCB Agent 运行
 
-需要 Python 3.12 或更新版本。若环境未配齐，在独立虚拟环境中运行 `python -m pip install -r portguard/requirements.txt`。从仓库根执行下面的命令，Windows 可将 `./pcb` 换成 `python pcb`。
+需要 Python 3.12 或更新版本。独立虚拟环境可运行 `python -m pip install -r portguard/requirements.txt`。从仓库根运行下列命令，Windows 可将 `./pcb` 换成 `python pcb`。
 
 ```sh
-./pcb ports replay
+./pcb ports drc
+./pcb ports drc --item F468
+./pcb ports drc --item S001
 ./pcb ports replay --net VBATT
 ./pcb ports replay --net PUSB_VBUS
+./pcb ports replay --fifth --net VBATT
 ./pcb ports replay --historical --net VBATT
 python -m unittest discover -s tests/ports -v
 ```
 
-默认 `replay` 校验单页版本、两件 KiCad 文件、母板与改线范围，再用 LangGraph 逐网复算。前三版共 510 次判定、187 次断开记录。重铺副本单列 170 次判定、57 次断开记录。返回 `net_runs=680`、`trials=244`。只查看封卷时的两版请显式使用 `--historical`，对应 340 次判定、129 次断开。指定 `--net` 只聚焦输出，整板结论保持不变。另存单页时可以把 HTML 路径作为位置参数。重放不会启动 KiCad、执行页面脚本、复做物理断开或运行 DRC。
+`drc` 校验整页及测量摘要，核对严格、重铺和原档的区别，再用 LangGraph 复算 441 个过孔的处理和各项结果。F001–F511 对应第五稿，S001–S504 对应保存的第六稿，Z001–Z505 对应独立重铺。以原生报告次序编号，可在页面链接尾部加 `#drc-F468` 打开一条记录。相同标记按类型、级别、描述、坐标和对象说明逐一配对。未列出不代表解决。等距孔对保存双向测量，不能用首个显示层推断报错层。
 
-第五稿的 `focus.current.route_action=KEEP` 只表示可以保留 VBATT 的走线方案。严格 DRC 和固定孔位检查仍拦截它，结果为 `BLOCK`。重铺副本只用于检验，下载板是第五稿保存稿。
+保存稿严格报告 501 错、3 警、0 未连，重铺副本 502 错、3 警、0 未连。第五稿的 511 项中，131 条孔环和 1 条装配重叠已解决。全量逐孔测量另查到 114 个已补足的铜环。仍有 196 个环宽不足和 699 组孔到异网铜距离不足。报告按类型限量，物理问题数量和报告净减少量不能混用。不要用兼容试算替代正常规则。
+
+默认 `replay` 将第六稿放在 `current`，同稿重铺放在 `refilled`，第五稿放在 `previous`。本轮两份各 170 网，合计 `revision_runs=340`。各 57 次原生断开记录，合计 `revision_trials=114`。当前报告和第五稿比较证据一并复核。即使 `focus.current.route_action=KEEP`，也仅表示可保留 VBATT 分路，整板结论仍为 `BLOCK`。指定 `--net` 只改变聚焦输出。另存完整网页后可把路径作为 `replay` 的位置参数。
+
+`replay --fifth` 保留[第五稿分路对照](../notes/Blind6/index.html#vbatt)的四版复算，包括第三稿、原版、第五稿与第五稿重铺，共 680 次判定与 244 次断开记录。`--historical` 只核对最初封卷两版，共 340 次判定与 129 次断开记录。两个版本开关互斥。
 
 | 退出码 | 结果 | 接手动作 |
 | --- | --- | --- |
@@ -38,7 +45,34 @@ python -m unittest discover -s tests/ports -v
 - 信号按预期端点检查。独立分支不借其他接口焊盘，不允许单个共用线段同时截断多个接口。地与参考面、差分对、总线、开关节点和供电路径另行评估。对 VBATT、PUSB_VBUS 应用独立分路偏好属于本轮审查假设。
 - 本次 VBATT 按原版同网峰值 0.200 mm 设练习上限。移除铺铜后从 U5.2 只到 J5.2，从 U5.3 只到 J1.1 的全部四个实体焊盘。两路不得共用线段或过孔。检查中心线时剔除整段落在钻孔内的绘图对象。总绘图长度仍计入所有段。历史全板宽线统计另用 0.250 mm，两个口径都不能作为通用载流规则。
 
-## 本轮原件复算
+## 第六稿测量入口
+
+`./pcb ports drc --evaluate` 从标准输入读单个孔或封装的 JSON 实测记录。字段和输入反例见 `tests/ports/test_remedy.py`。单件最多返回待核对的 `PROPOSE` 或标称尺寸 `NOMINAL`。这些记录本身不能证明 CAD 文件已修改。规则、孔径、层数、封装或边界条件与已审模型不符时拒绝自动采用。
+
+`./pcb ports drc --plan 目录` 只接受本题锁定的第五稿测量副本，需同时具备板、工程、SOT-563 库、几何快照和原生阻焊开窗记录。配置 `PORT_R5` 指向该目录才运行对应现场用例。按实际铜形核新接触，检查断开一件后的新旁路，即使零未连仍可拦截。外径 0.35 mm 只用于本题 0.15 mm 孔与 0.10 mm 环宽的候选。局部评估不能代替重铺、原生 DRC 和制造审查。
+
+`tests/ports/probe_partitions.py` 接受两份同一设计的测量目录和新的 JSON 输出路径。比较移除单个走线段、过孔或填充铜对象后各物理焊盘的连通分组。复算不是对实际板施加故障，也不能代替 USB 供电和 VBATT 的 KiCad 独立断开记录。
+
+## 让复核沿用上次的经验
+
+第六稿登记了 22 对正反例。经验保存在本项目的 `portguard/experience.json`。每次运行从磁盘读版本，LangGraph 按指标选择保留、复核或拦截。它不改模型权重，也不会在后台采集聊天。独立盲测不得把此库、复盘材料或参考工程给答题者。
+
+- `./pcb ports lessons --find 节距` 返回版本摘要、依据、正反例和修法。搜索 `v311` 可定位新旁路。多词按同时命中检索。默认 `replay` 检查保存稿和重铺稿的星形供电、候选补铜、装配和逐项闭合。历史命令重放冻结时的判断。每个结果的 `production` 均为假。
+- `case` 对多出口星形供电叠加线宽、断开、去铺铜和孔内短段的复核。按本网络已核准上限核对，未提供必要证据时不能凭偏好通过。线宽不能代替载流、温升或拓扑证据。`drc --evaluate` 和 `drc --plan` 保存相应经验的匹配结果。
+- `lessons --check` 从标准输入读一个对象。支持 `design` 锁定与手算要求、`meander` 单排等形圆弯、`closure` 实际消缺条件和 `view` 定位校验。锁定场景 `design` 必须包含 `moved_drills`、`changed_drill_sizes`、`changed_via_spans`、`changed_pads`、`changed_tracks`、`moved_parts`、`weakened_rules`、`unassigned` 的非负计数，以及布尔值 `automatic`、`copied`、`early_reference`。缺少核对结果不能用零占位。合格只代表该项。示例为一排由直臂和相切圆弧组成的三个完整周期，单位 mm。输入容差只用于本次算例。转角、焊盘、邻线、延时和制造需另查。
+
+```sh
+echo '{"kind":"meander","heights":[0.73,0.73,0.73],"radii":[0.136,0.136,0.136],"width":0.127,"gap_min":0.127,"available":0.862,"extra":3.680,"extra_tolerance":0.003,"uniform_tolerance":0.008}' | ./pcb ports lessons --check
+```
+
+### 每次有新反馈或成对复测时
+
+1. 维护者核实反馈范围、已做对的部分、失败原因和修法。归纳为可测的不利量，不能把单板尺寸直接定为全局上限。只录入已核实且可共享的内容。证据不足的放在本轮交接中待核，不将推测写成实测。
+2. 检索同组指标并固定 `revision`。同一经验已覆盖时沿用原编号，复跑公开入口。新现象先跑失败示例，若缺测量字段，先按测试扩展白名单、采集与判定。`lessons --remember --expect <revision>` 是唯一增量写入口，从标准输入读取一条与检索结果中单条相同结构的 JSON。只追加到项目经验库，不改 PCB。
+3. 每条包含唯一的 `id`、`group`、`metric`、`maximum`、`on_excess`（BLOCK 或 REVIEW）、`source`（preference、measurement 或 regression）、`keep`、`avoid`、`repair`，以及各带 `case` 和 `value` 的 `good` 与 `bad`。要求好例不超上限、反例超限并得到纠正动作。工作流重算已有正反例，核对版本后原子替换。顶层 `changed` 只标明文件是否改变。`effect_on_bad` 单独列出本条反例在其他指标取零时的新旧判断和是否改判。仅补充证据不能声称纠正行为，相同输入不重复记录。版本冲突、已发布记录缺失、冲突样例或未完成的写入均应先回读，禁止盲重发。
+4. 用新进程验证原反例确实被拦下或转复核，邻近好例保留。复跑受影响的整板入口和测试。发布时核对经验库和测试，按已审条目数及其规范 JSON 摘要更新 `CORE_COUNT`、`CORE_SHA256`。对照 `test_experience.py` 可查更新、去重、保留旧例和版本冲突的测试。规则不能放宽原生 DRC，不能由程序擅自放行生产。
+
+## 第五稿原件复算
 
 在具备已核验输入的审查环境中，从代码根运行下列命令。摘要对应本次受控输入清单，使用其他数据需要重新核验来源。
 
@@ -46,9 +80,9 @@ python -m unittest discover -s tests/ports -v
 python -m portguard recheck ../review-set.json --sha256 870ce5e988f37ea05c70b34ba260f8af7fdbf7008389bd4b3f77d661e5b16b47
 ```
 
-`review-set.json` 绑定同级 `versions` 下的 `original`、`before`、`after` 和 `refilled` 四个目录。逐项核验板、工程规则、几何快照、严格 DRC 和回执、孔距、测量及原生断开记录。核对修订前后的手算点、铺铜与重铺副本，并按孔和异网对象的 UUID、层、间距逐对比较。没有本次受控原件时用 `replay`。复算复用已保存的 KiCad 回执，不能证明刚运行了 DRC。
+`review-set.json` 绑定同级 `versions` 下的 `original`、`before`、`after` 和 `refilled` 四个目录。逐项核验板、工程规则、几何快照、严格 DRC 和回执、孔距、测量及原生断开记录。核对修订前后的手算点、铺铜与重铺副本，并按孔和异网对象的 UUID、层、间距逐对比较。没有本次受控原件时用 `replay --fifth`。复算复用已保存的 KiCad 回执，不能证明刚运行了 DRC。
 
-`tests/ports/probe_split.py` 由 KiCad 9 的 Python 在内存中按同一物理焊盘逐一核实两条电源网。与下面的原生断开程序一样，参数依次是板、匹配快照和新的输出路径。配置 `PORT_RECHECK` 和 `PORT_RECHECK_SHA` 才执行本轮现场回归。独立盲测禁止读这些数据。
+`tests/ports/probe_split.py` 由 KiCad 9 的 Python 在内存中按同一物理焊盘逐一核实两条电源网。与下面的原生断开程序一样，参数依次是板、匹配快照和新的输出路径。配置 `PORT_RECHECK` 和 `PORT_RECHECK_SHA` 才执行第五稿现场回归。独立盲测禁止读这些数据。
 
 ## 历史封卷的原件核对
 

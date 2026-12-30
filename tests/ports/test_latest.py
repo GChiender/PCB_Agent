@@ -1,4 +1,4 @@
-"""Default replay must be the revision shown at the top of the comparison."""
+"""Default replay follows the strict saved design. Preserve the earlier branch study."""
 import json
 from pathlib import Path
 import subprocess
@@ -15,9 +15,30 @@ def replay(*args):
                           cwd=ROOT,capture_output=True,text=True,encoding="utf8",timeout=60)
 
 
-class Latest(unittest.TestCase):
+class StrictEdition(unittest.TestCase):
+    def test_current_is_strict_save_not_fifth(self):
+        p = replay("--net", "VBATT")
+        self.assertEqual(p.returncode, 3, p.stderr[:200])
+        d = json.loads(p.stdout)
+        self.assertEqual((d["current"]["errors"], d["current"]["warnings"]), (501,3))
+        self.assertEqual((d["refilled"]["errors"], d["refilled"]["warnings"]), (502,3))
+        self.assertEqual(d["current"]["rings"],196)
+        self.assertEqual(d["current"]["drill_pairs"],699)
+        self.assertEqual(d["previous"]["errors"],508)
+        self.assertEqual(d["drc"]["initial"]["resolved"],132)
+        self.assertEqual(d["current"]["board"],
+                         "2f5a82c17a49472d8c82e4bc13948334b90656c9f12bb006cfe61aeefe1f0f5c")
+        self.assertEqual(d["focus"]["current"]["route_action"],"KEEP")
+        self.assertEqual(d["focus"]["current"]["bare"]["reached"],
+                         {"U5.2":["J5.2"],"U5.3":["J1.1"]})
+        self.assertFalse(d["production"])
+        self.assertEqual(d["revision_runs"],340)
+        self.assertEqual(d["revision_trials"],114)
+
+
+class FifthEdition(unittest.TestCase):
     def test_latest(self):
-        p=replay("--net","VBATT")
+        p=replay("--fifth","--net","VBATT")
         self.assertEqual(p.returncode,3,p.stderr[:200])
         result=json.loads(p.stdout)
         self.assertEqual(result["net_runs"],680)
@@ -40,7 +61,7 @@ class Latest(unittest.TestCase):
         self.assertEqual(result["current"]["unconnected"],0)
 
     def test_same_design_scope_in_cli_and_view(self):
-        p = replay("--net", "VBATT")
+        p = replay("--fifth", "--net", "VBATT")
         self.assertEqual(p.returncode, 3, p.stderr[:180])
         result = json.loads(p.stdout)
         self.assertEqual(result.get("scope", {}).get("other_tracks"), 3260)

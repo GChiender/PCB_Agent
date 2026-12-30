@@ -6,7 +6,7 @@ from pathlib import Path
 
 from .flow import decide
 
-CODES = {"PASS": 0, "INVALID": 2, "BLOCK": 3, "REVIEW": 4}
+CODES = {"NOMINAL": 4, "PASS": 0, "INVALID": 2, "BLOCK": 3, "REVIEW": 4}
 
 
 def unique(pairs):
@@ -19,7 +19,7 @@ def unique(pairs):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Review PCB branch topology and track widths, read only")
+    parser = argparse.ArgumentParser(description="Review PCB branch topology and track widths without editing boards")
     cmd = parser.add_subparsers(dest="action", required=True)
     cmd.add_parser("case", help="Read one measured case as JSON on stdin")
     board = cmd.add_parser("audit", help="Compare two pinned KiCad snapshots with their DRC receipts")
@@ -28,16 +28,51 @@ def main(argv=None):
     recheck = cmd.add_parser("recheck", help="Measure the pinned revision bundle, including its native trials")
     recheck.add_argument("manifest", type=Path)
     recheck.add_argument("--sha256", required=True)
+    drc = cmd.add_parser("drc", help="Review DRC evidence without editing the board")
+    mode = drc.add_mutually_exclusive_group()
+    mode.add_argument('--item', help='One native marker such as F001, S001 or Z001')
+    mode.add_argument("--evaluate", action="store_true", help="Read one measurement on stdin")
+    mode.add_argument("--plan", type=Path, help="Evaluate all proposals on frozen measurements")
+    lessons = cmd.add_parser("lessons", help="Apply or search PCB engineering lessons")
+    choice = lessons.add_mutually_exclusive_group()
+    choice.add_argument("--check", action="store_true", help="Read a design, meander, closure or view on stdin")
+    choice.add_argument("--find", help="Look up a term or evidence ID")
+    choice.add_argument("--remember", action="store_true", help="Append one reviewed pair from stdin")
+    lessons.add_argument("--expect", help="Current lesson revision for --remember")
     replay_cmd = cmd.add_parser("replay", help="Re-run the graph over the sealed report without KiCad")
     default = Path(__file__).resolve().parents[1] / "notes" / "Blind6" / "index.html"
     replay_cmd.add_argument("page", type=Path, nargs="?", default=default)
     replay_cmd.add_argument("--net", help="Include both paths for an exact net name, retaining the board verdict")
-    replay_cmd.add_argument("--historical", action="store_true", help="Replay the original frozen exercise only")
+    edition = replay_cmd.add_mutually_exclusive_group()
+    edition.add_argument("--fifth", action="store_true", help="Reproduce the fifth-edition VBATT comparison")
+    edition.add_argument("--historical", action="store_true", help="Replay the original frozen exercise only")
     args = parser.parse_args(argv)
     try:
-        if args.action == "replay":
+        if args.action == "lessons":
+            from .experience import evaluate_check, find
+            if args.remember:
+                from .learning import remember
+                result = remember(json.load(sys.stdin, object_pairs_hook=unique), args.expect)
+            elif args.expect is not None:
+                raise ValueError("--expect requires --remember")
+            else:
+                result = evaluate_check(json.load(sys.stdin, object_pairs_hook=unique)) if args.check else find(args.find or "")
+        elif args.action == "drc":
+            from .remedy import evaluate
+            from .experience import SOURCE, assess_plan, proposal
+            if args.plan:
+                from .annuli import propose
+                result = propose(args.plan)
+                result["experience"]=assess_plan(result,SOURCE.read_bytes())
+            elif not args.evaluate:
+                from .defects import replay as drc_replay
+                result = drc_replay(default, args.item)
+            else:
+                event=json.load(sys.stdin,object_pairs_hook=unique)
+                result=proposal(event,evaluate(event))
+        elif args.action == "replay":
             from .replay import replay
-            result = replay(args.page, args.net, historical=args.historical)
+            result = replay(args.page, args.net, historical=args.historical, fifth=args.fifth)
         elif args.action == "recheck":
             from .recheck import run
             result = run(args.manifest, args.sha256)
@@ -45,7 +80,11 @@ def main(argv=None):
             from .audit import inspect
             result = inspect(args)
         else:
-            result = decide(json.load(sys.stdin, object_pairs_hook=unique))
+            from .experience import branch, protect, star
+            case = json.load(sys.stdin, object_pairs_hook=unique)
+            result = decide(case)
+            if result["decision"] != "INVALID" and star(case):
+                result = protect(result, [branch(case)])
     except (ValueError, OSError, KeyError, TypeError, IndexError, EOFError) as exc:
         result = {"decision": "INVALID", "path": ["input", "invalid"],
                   "error": str(exc)[:380], "production": False}

@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "BRANCH_WIDTH",
+      "group": "branch",
+      "metric": "width_excess",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "多出口星形供电按已审的同网宽度分支，保留载流校核。",
+      "avoid": "用整板最大线宽代替同网约束，或用宽铜直接穿过其他接口。",
+      "repair": "按同网依据和支路电流核定宽度。没有载流证据就继续复核，不把所有电源强制变细。",
+      "good": {
+        "case": "VBATT 第五稿峰值 0.185，未超过 0.200 mm",
+        "value": 0
+      },
+      "bad": {
+        "case": "VBATT 第三稿峰值 0.475，超出 0.275 mm",
+        "value": 0.275
+      }
+    },
+    {
+      "id": "BRANCH_INDEPENDENT",
+      "group": "branch",
+      "metric": "shared",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "让每个出口独立到达各自焊盘。",
+      "avoid": "一条供电线或过孔切断后两个出口一起失联。",
+      "repair": "逐件断开并检查共享线段、共享过孔和跨接口焊盘。保持供电规则，不把同网当成电气隔离。",
+      "good": {
+        "case": "VBATT 第五稿两处分支各自直达",
+        "value": 0
+      },
+      "bad": {
+        "case": "封卷 VBATT 共享 t2301",
+        "value": 1
+      }
+    },
+    {
+      "id": "NO_PLANE_SHORTCUT",
+      "group": "branch",
+      "metric": "unsupported",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "移除铺铜后各接口仍有实体走线。",
+      "avoid": "用零未连掩盖仅通过铺铜供电的出口。",
+      "repair": "检查裸铜到各个实体焊盘的可达性，无法直达则退回设计。",
+      "good": {
+        "case": "VBATT 第五稿裸铜直达",
+        "value": 0
+      },
+      "bad": {
+        "case": "第三稿缺少到 J1 的独立线",
+        "value": 1
+      }
+    },
+    {
+      "id": "DRILL_VOID",
+      "group": "branch",
+      "metric": "inside_drill",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "只将钻后仍有实体铜的部分计入有效走线。",
+      "avoid": "把完全位于成品孔内的线段当连接证据。",
+      "repair": "区分中心线与成品铜，去除孔内无效部分重算，保持锁定走线。",
+      "good": {
+        "case": "VBATT 第五稿有效分路",
+        "value": 0
+      },
+      "bad": {
+        "case": "第四稿有孔内短段，按单件计",
+        "value": 1
+      }
+    },
+    {
+      "id": "U_CHANNEL",
+      "group": "meander",
+      "metric": "height_excess",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "先算可用通道，再按补长和半径判断各弯能否放下。",
+      "avoid": "只做一两个高弯，侵入两侧布线走廊。",
+      "repair": "对同一补长重新手算弯数和高度，检查两侧净距与进出弧。",
+      "good": {
+        "case": "SoldierCrab DQ3 三个 0.730 mm 浅弯均小于 0.862 mm",
+        "value": 0
+      },
+      "bad": {
+        "case": "DQ3 两个 1.037 mm 弯各超出 0.175 mm",
+        "value": 0.175
+      }
+    },
+    {
+      "id": "U_REPEAT",
+      "group": "meander",
+      "metric": "uniform_excess",
+      "maximum": 0,
+      "on_excess": "REVIEW",
+      "source": "preference",
+      "keep": "同段重复 U 弯尽量等高、等半径和等节距。",
+      "avoid": "同一走廊内无依据地忽高忽低或改变半径。",
+      "repair": "先对齐相同约束的周期。靠近焊盘确有避让需求时分区核对，不能为了整齐牺牲净距。",
+      "good": {
+        "case": "DQ3 三个等高圆弯",
+        "value": 0
+      },
+      "bad": {
+        "case": "回归例 0.70、0.73、0.76 mm，扣 0.005 容差",
+        "value": 0.055
+      }
+    },
+    {
+      "id": "U_GAP",
+      "group": "meander",
+      "metric": "gap_deficit",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "按臂间中心距扣掉线宽检查铜边距离。",
+      "avoid": "只量中心距，未扣除线宽。",
+      "repair": "同半径圆弯检查 2r−线宽，同时复核邻网和线端，不把几何通过当成信号验证。",
+      "good": {
+        "case": "DQ3 中心距 0.272，线宽 0.127，铜边净距 0.145 mm",
+        "value": 0
+      },
+      "bad": {
+        "case": "回归例 0.24 − 0.127 低于 0.127 mm",
+        "value": 0.014
+      }
+    },
+    {
+      "id": "U_LENGTH",
+      "group": "meander",
+      "metric": "length_excess",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "按板上圆弧和直段扣除水平移距，核对净补长。",
+      "avoid": "只凭外观加弯，或按外框长度计算电气路径。",
+      "repair": "用每周期净增量求和，同实际目标及容差比对，再检查回流和时序。",
+      "good": {
+        "case": "DQ3 三弯约增加 3.680 mm",
+        "value": 0
+      },
+      "bad": {
+        "case": "回归例同半径三弯各低 0.130 mm，扣 0.003 容差",
+        "value": 0.777
+      }
+    },
+    {
+      "id": "MANUAL_ONLY",
+      "group": "design",
+      "metric": "outside_method",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "只在授权的手算任务里按规则自行计算。",
+      "avoid": "自动布线、复制参考线段或盲测冻结前接触答案。",
+      "repair": "停用该候选，回到隔离题面。见过答案的会话不能作为未见题设计者。",
+      "good": {
+        "case": "合成对照，独立手算清线题面",
+        "value": 0
+      },
+      "bad": {
+        "case": "反例，自动布线已执行",
+        "value": 1
+      }
+    },
+    {
+      "id": "LAYOUT_LOCK",
+      "group": "design",
+      "metric": "locked_changes",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "逐对象比较受保护的孔位、孔径、器件和走线。",
+      "avoid": "只核数量，位置或几何已漂移。",
+      "repair": "保留失败副本，按标识和几何核对差异，退回最后一个合法版本。",
+      "good": {
+        "case": "第六稿 512 个孔槽、3285 段冻结走线不变",
+        "value": 0
+      },
+      "bad": {
+        "case": "反例，一个锁定孔移位但总数不变",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRICT_RULES",
+      "group": "design",
+      "metric": "weakened_rules",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "同条件严查，兼容试验另列。",
+      "avoid": "靠改规则、排除或降级消掉标记。",
+      "repair": "恢复严格配置和原生严重级别，补测相同对象。",
+      "good": {
+        "case": "第六稿严格工程无额外规则文件",
+        "value": 0
+      },
+      "bad": {
+        "case": "回归例，把兼容规则写进正式工程",
+        "value": 1
+      }
+    },
+    {
+      "id": "ACCOUNT_FOR_ALL",
+      "group": "design",
+      "metric": "unassigned",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "对每个端点和线段保留归属。",
+      "avoid": "跳过不能归属的图元，按合格统计。",
+      "repair": "逐个回查未认领对象与实际焊盘，未查清前保留阻断。",
+      "good": {
+        "case": "全部受审对象均已归属的对照",
+        "value": 0
+      },
+      "bad": {
+        "case": "回归例，一件未认领对象",
+        "value": 1
+      }
+    },
+    {
+      "id": "COPPER_MARGIN",
+      "group": "ring",
+      "metric": "copper_deficit",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "补大铜环前保守计算邻网最小铜距。",
+      "avoid": "为满足铜环要求破坏异网铜距。",
+      "repair": "同时考虑相邻孔也扩径时的最小间距，不足则保留原尺寸并待审。",
+      "good": {
+        "case": "第六稿候选 v1 铜距充足",
+        "value": 0
+      },
+      "bad": {
+        "case": "v10 预计下界 0.0828763，对 0.089 mm 不足",
+        "value": 0.0061237
+      }
+    },
+    {
+      "id": "DRILL_MARGIN",
+      "group": "ring",
+      "metric": "hole_deficit",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "同时检查相邻钻孔到新铜边。",
+      "avoid": "只核孔中心距，没有核异网孔壁。",
+      "repair": "对两个方向分别测量，保持孔位并拒绝会加重违规的扩径。",
+      "good": {
+        "case": "v1 预计孔到铜 0.343664 mm",
+        "value": 0
+      },
+      "bad": {
+        "case": "v6 预计孔到铜 0.236154 mm",
+        "value": 0.013846
+      }
+    },
+    {
+      "id": "NO_BYPASS",
+      "group": "ring",
+      "metric": "new_contacts",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "补铜后仍需保留原来的分路和单件断开响应。",
+      "avoid": "整网未连是零，断开后却出现新旁路。",
+      "repair": "撤回造成旁路的补铜，重新在保存稿和重铺稿对照断开。",
+      "good": {
+        "case": "v258 支撑铜移除复核通过",
+        "value": 0
+      },
+      "bad": {
+        "case": "PUSB_VBUS v311 在 t2028 断开后仍接通 t2031",
+        "value": 1
+      }
+    },
+    {
+      "id": "MASK_OPENING",
+      "group": "ring",
+      "metric": "exposed",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "补铜前核对实际阻焊开窗。",
+      "avoid": "扩径铜进入开窗，产生意外露铜。",
+      "repair": "不改开窗或焊盘，保留原径并标明冲突对象。",
+      "good": {
+        "case": "v1 未新进入开窗",
+        "value": 0
+      },
+      "bad": {
+        "case": "v62 与一处开窗相交",
+        "value": 1
+      }
+    },
+    {
+      "id": "MEASURE_FIRST",
+      "group": "closure",
+      "metric": "residual",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "按同一受审对象复测，几何达标后再确认两份报告。",
+      "avoid": "因错误条数变少或标记消失，直接判断已修好。",
+      "repair": "回查原对象、图层、严重级别和重铺证据，隐藏或漏列都保留。",
+      "good": {
+        "case": "R38 和 U7 修订后绘制间隙 0.025 mm，双次不再报",
+        "value": 0
+      },
+      "bad": {
+        "case": "第五稿 8 条孔距未重列，取其中任一仍超限的对象",
+        "value": 1
+      }
+    },
+    {
+      "id": "EXACT_OBJECT",
+      "group": "view",
+      "metric": "wrong_object",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "按完整对象编号和网名精确匹配，区分所选对象和近邻。",
+      "avoid": "v311 误选引用它的邻孔 v94，RAM_A1 误选 RAM_A10。",
+      "repair": "绑定对象主键，检查当前行与图上标识一致，保留模糊检索的独立入口。",
+      "good": {
+        "case": "查询 v311 命中原目标",
+        "value": 0
+      },
+      "bad": {
+        "case": "旧界面误选已补铜的 V094",
+        "value": 1
+      }
+    },
+    {
+      "id": "LAYER_READOUT",
+      "group": "view",
+      "metric": "stale_layer",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "换层同步更换间距、对照对象和图上高亮。",
+      "avoid": "改了显示层却保留旧层距离。",
+      "repair": "分层索引真实测量，缺层注明未测。亚像素短线保持真实铜宽。",
+      "good": {
+        "case": "F283 切到 L1 高亮 t5479 并显示 0.22519 mm",
+        "value": 0
+      },
+      "bad": {
+        "case": "旧界面 L1 残留 L5 的 18.1913 mm",
+        "value": 1
+      }
+    },
+    {
+      "id": "AMBIGUITY",
+      "group": "view",
+      "metric": "overclaim",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "原生报告未区分方向时并列等价几何见证。",
+      "avoid": "把视图默认层或等距孔对的首个方向当作已证实结果。",
+      "repair": "展示双向间距、覆盖层，并标明原始标记未区分层或方向。",
+      "good": {
+        "case": "F208 保留两个相同间距的方向",
+        "value": 0
+      },
+      "bad": {
+        "case": "F208 早期只记录首层及一个方向",
+        "value": 1
+      }
+    },
+    {
+      "id": "NOMINAL_COURT",
+      "group": "court",
+      "metric": "unverified",
+      "maximum": 0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "按器件标称尺寸、焊盘并集和已审装配余量绘制庭院。",
+      "avoid": "按邻件位置倒推出更小边界，让重叠从报告消失。",
+      "repair": "查原厂外形、封装方向和余量，按同一料号同步库与实例。证据不足继续保留。",
+      "good": {
+        "case": "TI DRL 1.6 mm，半跨度 1.35 与 1.05 mm，R38/U7",
+        "value": 0
+      },
+      "bad": {
+        "case": "回归例，未知料号套用 DRL 轮廓",
+        "value": 1
+      }
+    },
+    {
+      "id": "U_PITCH",
+      "group": "meander",
+      "metric": "pitch_excess",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "preference",
+      "keep": "同一排切向圆弯按四倍半径逐周期核对节距，必要时在避障处另分一段。",
+      "avoid": "只比较弯高和总补长，忽略相邻周期节距漂移。",
+      "repair": "复核可用通道和净距，统一同一排的半径与节距后再核补长。例外保留避障依据，单独复核。",
+      "good": {
+        "case": "DQ3 同一排三个周期，每段节距均为 0.544 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "等高回归例，半径从 0.1345 到 0.1375 mm，节距极差 0.012，扣 0.008 容差",
+        "value": 0.004
+      }
+    }
+  ]
+}
