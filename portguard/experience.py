@@ -16,10 +16,14 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from .audit import require, unique
 
-CORE_COUNT = 46
-CORE_SHA256 = "dbf9b9757f4f75a7dd81a9ca5940bed0aeb801980ae9f8ae6b7c498970afbd07"
+CORE_COUNT = 52
+CORE_SHA256 = "246009c9377154d2ac9a9512bf82994fba0f0eda2143fb79c5e495c2b2596562"
 SOURCE = Path(__file__).with_name("experience.json")
 METRICS = {
+    "object_delta": {"worsened"},
+    "fold_window": {"deficit_nm"},
+    "x16_lane": {"anchor","over","mask"},
+    "x16_return": {"fault"},
     "pathlock": {"path_delta","authority"},
     "corridor": {"shortfall"},
     "fold": {"bridge","coupling"},
@@ -293,7 +297,19 @@ def evaluate_check(inputs):
     k=inputs["kind"]
     info={}
     from .width_checks import SCREENS
-    if isinstance(k,str) and k in SCREENS:
+    if k=="object_delta":
+        from .object_delta import measure
+        metrics,info=measure(inputs)
+    elif k=="x16_return":
+        from .package_check import ground
+        metrics,info=ground(inputs)
+    elif k=="x16_lane":
+        from .package_check import lane
+        metrics,info=lane(inputs)
+    elif k=="fold_window":
+        from .fold_window import measure
+        metrics,info=measure(inputs)
+    elif isinstance(k,str) and k in SCREENS:
         metrics,info=SCREENS[k](inputs)
     elif k=="fanout":
         from .fanout import measure
@@ -334,7 +350,7 @@ def evaluate_check(inputs):
         metrics=dict(wrong_object=int(v.selected!=v.shown),stale_layer=int(v.layer!=v.displayed_layer),
                      overclaim=int(v.ambiguous and not v.qualified))
     else:
-        raise ValueError("choose pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
+        raise ValueError("choose object_delta, x16_return, x16_lane, fold_window, pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
     return dict(apply([(k,metrics)]),measurement=info)
 
 

@@ -7,6 +7,9 @@
 需要 Python 3.12 或更新版本。独立虚拟环境可运行 `python -m pip install -r portguard/requirements.txt`。从仓库根运行下列命令，Windows 可将 `./pcb` 换成 `python pcb`。
 
 ```sh
+./pcb ports study --net RAM_D3
+./pcb ports study --net RAM_CKE
+./pcb ports lessons --find 峰
 ./pcb ports drc
 ./pcb ports replay --net GND
 ./pcb ports replay --net RAM_D3
@@ -30,6 +33,39 @@ python -m unittest discover -s tests/ports -v
 ```
 
 默认 `drc` 和 `replay` 复核第九稿。仅供审图，整板返回 3。用 `replay --net RAM_CKE` 查看第 380 区段，`replay --net RAM_CK+` 查看差分线，`replay --net RAM_D3` 查看物理分组和投影。历史版本用显式开关。各命令检查单页版本与所用证据块，失配时返回 2。
+
+### 封卷后如何照着原版练习
+
+在[同页的原版临摹区](../notes/Blind6/index.html#ocLab)选网络。先从芯片球位和电路功能确认参照对象，展开「逐峰复算补长」或「端点与间距复算」。遇到折返，先量原线，再在图上对照拉直、等高或改变峰序的后果。图中的虚线只用于量距。历史设计稿和学习副本各自保留。
+
+`study` 读取已冻结的教学记录。三次练习均用 Greg Davill 的 [OrangeCrab r0.2.1](https://github.com/orangecrab-fpga/orangecrab-hardware/tree/c511d569fe2af39467041f888bc231020f40c6ac/hardware/orangecrab_r0.2.1) 作参照，借助程序在隔离副本上落笔。第一遍按功能组记录坐标，第二遍按端点反向累计，第三遍用手算参数重建 10 个网的 406 段，并按量得的斜率与长度复现其余 6,874 段。禁止把学习记录用于独立盲测。命令不写板、不调用布线器、不重新运行 KiCad。
+
+- `rounds[].trace` 保留 3 轮各 9 个操作节点。先锁定原版和清线题面，临摹后逐网核对。坐标、层、宽、条数或保护对象不符时，保留差异并停止。通过核对后在学习目录内单独落板，再由 KiCad 回读、按严格规则跑 DRC、复算异网孔铜欠距并封存。
+- `focus.operations` 覆盖所选网络的同层同宽区段。符号段号引用同页 `v8Data.scene.tracks.O`，从 1 开始，负号表示反向。角点坐标和 `width` 用 nm，长度和间距用 mm。间距字段按余量、净距、适用限值、邻网号、对象号排列。对象号留空表示只知下界。直线假设仅改变所测区段，未验证完整拓扑、参考面及耦合。
+- `trials` 分别返回原形、同层邻线净距、配长的判断。D3 六峰倒序后长度不变，最窄边距降到 0.080497 mm，低于 0.089 mm。取平均峰高后这两项数值筛查仍可通过，但原形有变化。参照[作者的说明](https://github.com/orangecrab-fpga/orangecrab-hardware/issues/46#issuecomment-947533468)和[折返串扰研究](https://doi.org/10.1109/96.475270)区分几何长度和传输时间。不能据此推出每一峰的唯一意图或实际时延。
+- `ground` 对照 [Micron 1 Gb ×16 图 7](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6538/557_MT41K64M16TW_Datasheet.pdf#page=18)，保留未分网的 U4.G8。D3 要按低字节 F3/G3 确认选通，不可套用网名。组内长度按 [Lattice 表 16.1](https://www.latticesemi.com/api/document/download?id=50482#page=30) 筛查，止于接收点。未纳入封装、过孔延迟或端接支线。掩码仍需查控制器实现。
+- `study` 校验页面和记录摘要，LangGraph 重新核对每段归属、实际折点、字节和配长。三次均复现 7,280 个铜段，严格 DRC 依次为 506、507、510 错，各 8 警、0 未连。仅孔到铜的标记数有变化。四份板各有 1,684 对异网孔铜欠距。整板预期返回 3（`BLOCK`）。输入错误返回 2，独立规则检查的 `REVIEW` 返回 4。均无生产授权。
+
+#### 同一对象的间距变化
+
+`objects` 与 `focus.operations[].comparison` 使用相同板层、线宽和规则，对照 731 个带弯区段的原中心线与首尾直线。先按空间范围筛选，再比较每个对象的前后净距。169,160 次局部比较含板边，同一对象可能出现在多个区段。逐项清单仅存任一情况下有欠距的 6,260 条记录。
+
+只比较实体铜、铺铜、孔、板边这四类中最差的负余量，会得到 350 个恶化区段。按对象编号核对后，还有 7 个区段加重了原欠距。合计 357 个，含新增欠距的 331 个与加重原欠距的 167 个可重叠。几何值取到 0.000000001 mm，包含不足 1 nm 的微小差异。这些数字用于核对文件，无法表征加工精度。
+
+`./pcb ports study --net FPGA_RESET` 可查 t653 所在的两段。至 v143 的间距增大，同时至 v53、v224 的欠距加重。`P1.35V` 的 t6319 是另一种情形，至 v200 仍欠距但有所改善。独立使用 `lessons --check` 时，`object_delta` 按 `kind` 与 `object` 配对，同一行提供 `net`、`limit`、`original` 与 `trial`，距离用 mm。新增或加重返回 3，仍有旧欠距或没有对象可核返回 4。通过只适用于所给对象。
+
+### 从临摹复用六组经验
+
+在第九稿的 46 对正反例上保留原有条目，并新增 `BYTE_ANCHOR`、`KEEP_DELAY`、`FOLD_NEIGHBOR`、`X16_RETURN`、`MASK_REVIEW` 和 `NEW_OBJECT`。可经 `lessons --check` 检查新的观测值。前两条命令演示正常地球和漏接地球，后两条演示 DQ3 原长度及拉直后的反例。预期退出码依次为 0、3、0、3。
+
+```sh
+echo '{"kind":"x16_return","ball":"P9","assigned":"GND","contacts":["GND"]}' | ./pcb ports lessons --check
+echo '{"kind":"x16_return","ball":"G8","assigned":"","contacts":[]}' | ./pcb ports lessons --check
+echo '{"kind":"x16_lane","ball":"F8","net":"RAM_D3","reference":["F3","G3"],"length":15.350080842,"partners":[15.395239316,15.350054692]}' | ./pcb ports lessons --check
+echo '{"kind":"x16_lane","ball":"F8","net":"RAM_D3","reference":["F3","G3"],"length":10.487616434,"partners":[15.395239316,15.350054692]}' | ./pcb ports lessons --check
+```
+
+`x16_return` 只查分网和顶层接触，`x16_lane` 只适用于本版主料和已知映射。两条端点长度与 `reference` 顺序一致。`fold_window` 的坐标、宽度和间距为整数 nm，仅检查提供的同层异网走线，不包含焊盘或孔。缺邻线返回待复核。输入示例见 [test_apprentice.py](../tests/ports/test_apprentice.py)。
 
 ### 第九稿线宽与折返
 

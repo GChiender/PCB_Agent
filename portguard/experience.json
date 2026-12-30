@@ -874,6 +874,120 @@
         "case": "第九稿 RAM_D3 的 121 µm 段长 0.565686132 mm，实测投影有铜为零",
         "value": 1.0
       }
+    },
+    {
+      "id": "X16_RETURN",
+      "group": "x16_return",
+      "metric": "fault",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "先查 1 Gb x16 的球表，再核对焊盘网络和顶层铜接触。P9 两者都是地。",
+      "avoid": "只看未连数。G8 是 VSS，原板上却无网络、无接触。",
+      "repair": "停下复核实际料号、符号和封装，核查 G8 与重复的 P9，再查地回流。临摹件不补线。",
+      "good": {
+        "case": "U4.P9 有 GND 网络且只接触 GND 铜",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "U4.G8 网络为空，顶层最近铜约 0.165 mm",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "BYTE_ANCHOR",
+      "group": "x16_lane",
+      "metric": "anchor",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "对照 U3、U4 球位，先从内存字节回查选通。D3 所属的 F3、G3 实际标 RAM_UDQS±。",
+      "avoid": "用字母 L 或 U 判断高低字节，F8 错配 C7、B7 时，即使几何等长也会错判。",
+      "repair": "按所装容量确定有效球，把 D0–7 与 F3/G3、D8–15 与 C7/B7、同步地址控制与 J7/K7 分开校核。",
+      "good": {
+        "case": "U4.F8 对 F3/G3",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "U4.F8 对 C7/B7",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "KEEP_DELAY",
+      "group": "x16_lane",
+      "metric": "over",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "量 U3 到 U4 的中心线，分别和两极比较。原版 CKE 五峰带来约 2.634 mm 补长。",
+      "avoid": "只按直线最短或整齐程度删弯。拉直后 CKE 与 CK− 的差从 1.909 增到 4.543 mm。",
+      "repair": "保留补长区。扣掉 CK 端接支线，按表 16.1 再算，并单查过孔、参考面和折返耦合。",
+      "good": {
+        "case": "原版 CKE 长度差超 2.54 mm 的部分",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "只在算式中拉直 CKE，差值超过 2.54 mm 的部分",
+        "value": 2.00303498
+      }
+    },
+    {
+      "id": "MASK_REVIEW",
+      "group": "x16_lane",
+      "metric": "mask",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "measurement",
+      "keep": "把字节内 DQ 配长与掩码映射分开。D3 与 F3/G3 比较时不涉及写掩码交叉。",
+      "avoid": "U4.E7 接 U3.G16、U4.D3 接 U3.D16。两条掩码长度过关仍需核控制器的字节顺序。",
+      "repair": "保留铜线，核对本版固件的 DM 索引。分别做低、高字节屏蔽写和整字读回，再检查两端时序。",
+      "good": {
+        "case": "U3.C16 到 U4.F8 数据线",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "U3.G16 到 U4.E7 掩码跨组",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "FOLD_NEIGHBOR",
+      "group": "fold_window",
+      "metric": "deficit_nm",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "看每个波峰朝向的邻线。D3 原有六峰与邻线最小边距 0.179 mm，满足该处 0.089 mm 线距。",
+      "avoid": "把六峰反过来，总长相同，靠 D1 的净距降到 0.080497 mm。",
+      "repair": "保留每一峰的可用空间，量同层异网边距并重算所属字节的长度差，另查孔、铺铜和参考面。",
+      "good": {
+        "case": "D3 实际高度，线距缺口为零纳米",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "D3 仅倒序高度，线距缺口 8503 纳米",
+        "value": 8503.0
+      }
+    },
+    {
+      "id": "NEW_OBJECT",
+      "group": "object_delta",
+      "metric": "worsened",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "原线与假设线逐一核对同层邻铜、异网孔、铺铜与板边。以对象号配对。",
+      "avoid": "只看最小净距。FPGA_RESET 拉直后至 v143 的间距变大，但至 v53、v224 的原有欠距都加重。",
+      "repair": "保留原折点，逐项查哪条线会靠近哪个孔。任何新欠距或原欠距加重都拦截，余下欠距仍须复核。",
+      "good": {
+        "case": "仅核 P1.35V 的 t6319 区段与 v198 的孔距，直线对照从 0.178565 增至 0.707940 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "FPGA_RESET 的 t653 所在区段拉直，至 v53 和 v224 的欠距加重",
+        "value": 2.0
+      }
     }
   ]
 }

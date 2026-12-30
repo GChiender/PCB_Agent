@@ -42,6 +42,8 @@ def main(argv=None):
     choice.add_argument("--find", help="Look up a term or evidence ID")
     choice.add_argument("--remember", action="store_true", help="Append one reviewed pair from stdin")
     lessons.add_argument("--expect", help="Current lesson revision for --remember")
+    study = cmd.add_parser("study", help="Replay the isolated post-freeze reference exercises")
+    study.add_argument("--net", help="Focus on an exact original network name")
     replay_cmd = cmd.add_parser("replay", help="Re-run the graph over the sealed report without KiCad")
     default = Path(__file__).resolve().parents[1] / "notes" / "Blind6" / "index.html"
     replay_cmd.add_argument("page", type=Path, nargs="?", default=default)
@@ -86,6 +88,9 @@ def main(argv=None):
             else:
                 event=json.load(sys.stdin,object_pairs_hook=unique)
                 result=proposal(event,evaluate(event))
+        elif args.action == "study":
+            from .apprentice import replay as study_replay
+            result = study_replay(default, args.net)
         elif args.action == "replay":
             from .replay import replay
             result = replay(args.page, args.net, historical=args.historical, fifth=args.fifth, sixth=args.sixth, seventh=args.seventh, eighth=args.eighth)
