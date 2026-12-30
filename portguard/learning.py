@@ -60,9 +60,10 @@ def regress(s):
     values=dict.fromkeys(METRICS[last.group],0)
     values[last.metric]=last.bad.value
     record=[(last.group,values)]
-    before=apply(record,raw=s["before"])["decision"]
+    known=any(r.group==last.group for r in catalog(s["before"]))
+    before=apply(record,raw=s["before"])["decision"] if known else None
     after=apply(record,raw=raw)["decision"]
-    return {"mode":"save","effect":dict(before=before,after=after,changed=before!=after)}
+    return {"mode":"save","effect":dict(before=before,after=after,changed=None if before is None else before!=after)}
 
 
 def save(s):

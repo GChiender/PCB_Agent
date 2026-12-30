@@ -92,7 +92,7 @@ class Experience(unittest.TestCase):
         rc, raw, err = cli("lessons","--find","v311")
         self.assertEqual((rc,err),(0,""))
         self.assertIn("NO_BYPASS",[x["id"] for x in json.loads(raw)["entries"]])
-        rc, raw, err = cli("replay","--net","VBATT")
+        rc, raw, err = cli("replay","--sixth","--net","VBATT")
         self.assertEqual((rc,err),(3,""))
         data=json.loads(raw)
         self.assertTrue("experience" in data, "latest replay did not run the library")

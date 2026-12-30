@@ -138,7 +138,7 @@ class Closeout(unittest.TestCase):
         self.assertIn("withhold",out["path"])
 
     def test_same_layer_does_not_imply_identical(self):
-        p=invoke()
+        p=invoke("--sixth")
         self.assertEqual((p.returncode,p.stderr),(3,""),p.stdout[:260])
         report=json.loads(p.stdout)
         self.assertEqual(report["initial"]["origin"],{

@@ -84,9 +84,12 @@ def focus(n):
                 current=evidence(n["current"]), original=evidence(n["original"]))
 
 
-def replay(page, net=None, *, historical=False, fifth=False):
-    check(not (fifth and historical), "contradictory revisions")
-    if not (fifth or historical):
+def replay(page, net=None, *, historical=False, fifth=False, sixth=False):
+    check(sum((fifth, historical, sixth)) <= 1, "contradictory revisions")
+    if not (fifth or historical or sixth):
+        from .center import latest
+        return latest(page,net)
+    if sixth:
         from .strict import verify_latest
         return verify_latest(page, net)
     if not historical:

@@ -16,8 +16,8 @@ def replay(*args):
 
 
 class StrictEdition(unittest.TestCase):
-    def test_current_is_strict_save_not_fifth(self):
-        p = replay("--net", "VBATT")
+    def test_sixth_is_strict_save_not_fifth(self):
+        p = replay("--sixth", "--net", "VBATT")
         self.assertEqual(p.returncode, 3, p.stderr[:200])
         d = json.loads(p.stdout)
         self.assertEqual((d["current"]["errors"], d["current"]["warnings"]), (501,3))

@@ -16,10 +16,11 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from .audit import require, unique
 
-CORE_COUNT = 22
-CORE_SHA256 = "5e4af6d6a1729d2e2cfd2685060a3db8cad5104c4d3c2278db3db66db10aacd6"
+CORE_COUNT = 24
+CORE_SHA256 = "8478943b0c9693c2c420f6cad6ba3c124fbaad13851838df5d2a884280755afe"
 SOURCE = Path(__file__).with_name("experience.json")
 METRICS = {
+    "fanout": {"detour","margin_deficit"},
     "branch": {"width_excess", "shared", "unsupported", "inside_drill"},
     "meander": {"height_excess", "gap_deficit", "length_excess", "uniform_excess", "height_span", "pitch_excess"},
     "design": {"locked_changes", "outside_method", "weakened_rules", "unassigned"},
@@ -276,7 +277,10 @@ def evaluate_check(inputs):
     require(isinstance(inputs,dict),"measurement object required")
     k=inputs["kind"]
     info={}
-    if k=="meander":
+    if k=="fanout":
+        from .fanout import measure
+        metrics,info=measure(inputs)
+    elif k=="meander":
         metrics,info=meander(Meander.model_validate(inputs))
     elif k=="design":
         d=Design.model_validate(inputs)
@@ -294,7 +298,7 @@ def evaluate_check(inputs):
         metrics=dict(wrong_object=int(v.selected!=v.shown),stale_layer=int(v.layer!=v.displayed_layer),
                      overclaim=int(v.ambiguous and not v.qualified))
     else:
-        raise ValueError("choose meander, design, closure or view")
+        raise ValueError("choose fanout, meander, design, closure or view")
     return dict(apply([(k,metrics)]),measurement=info)
 
 
