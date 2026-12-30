@@ -646,6 +646,234 @@
         "case": "原版 GND t463 对 U9.19 圆头，导出轮廓估算 0.090927 mm，原始图元复算 0.088237 mm，低于 0.0889 mm。KiCad 也报错。",
         "value": 1.0
       }
+    },
+    {
+      "id": "TUNING_PATH",
+      "group": "pathlock",
+      "metric": "path_delta",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "保留每个折点、U 形弯和各段方向。缩颈可在原线严格共线处换宽。",
+      "avoid": "首尾相同，删掉中间的补偿弯或把内点偏开，仍会改变路径。",
+      "repair": "按纳米整数逐段核叉积和正向投影，恢复每个旧顶点，再复核分叉和全线。",
+      "good": {
+        "case": "U 形三臂中第一臂共线切分，原中心线 1100000 nm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "同样两端以一条直线跨过三个折返段",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "WIDTH_AUTHORITY",
+      "group": "pathlock",
+      "metric": "authority",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "只在本单已逐段手填的目标网络上执行线宽决定。",
+      "avoid": "按旧版主宽整网套用，按可用余量自动加宽或在未授权的网动铜。",
+      "repair": "逐条核对原 t、层、网络、手算表和新旧截面。缺依据时还原该处。",
+      "good": {
+        "case": "同一目标段由人工明确 89000 与 121000 nm 两档",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "把同一张改宽表用到范围外网络",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "SHARED_CLEARANCE",
+      "group": "corridor",
+      "metric": "shortfall",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "比较同一条缝两侧铜边扩展量之和与原净距余量。",
+      "avoid": "两条线各扩 0.016 mm，分别可行，合并后却欠距。",
+      "repair": "同时核算两侧变化，保留受限颈部，重铺后按局部规则复测，旧欠距也要保留。",
+      "good": {
+        "case": "净距 0.118 mm、限值 0.089 mm，仅一侧扩 0.016 mm，余 0.013 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "相同净距两侧各扩 0.016 mm，欠 0.003 mm",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "FOLD_BRIDGE",
+      "group": "fold",
+      "metric": "bridge",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "同网蛇形回折的平行段也要保留铜间隙。",
+      "avoid": "只查异网间距，铜边相接把同网配长短接了。",
+      "repair": "以真实中心距减去两侧半宽之和，重查相邻回折和整条路径的接触图。",
+      "good": {
+        "case": "中心距 0.36 mm，两臂各宽 0.121 mm，净隙 0.239 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "中心距和两臂线宽都为 0.121 mm，净隙为零",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "FOLD_COUPLING",
+      "group": "fold",
+      "metric": "coupling",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "regression",
+      "keep": "等长弯要同时看平行长度和两臂间隙。中心线未动不代表时延不变。",
+      "avoid": "只比较几何长度，忽略线宽增加后可能增强的自耦。",
+      "repair": "保留补偿路径，记录净隙变化，在真实叠层和边沿下复查串扰与传播延迟。",
+      "good": {
+        "case": "中心距 0.36 mm，原 0.089 mm 双臂未动，净隙 0.271 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "两臂加至 0.121 mm，净隙降至 0.239 mm，需复核耦合",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "FAB_SECTION",
+      "group": "cross_section",
+      "metric": "mismatch",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "regression",
+      "keep": "用本版制板说明限定适用层、参考面、单端或差分宽度与边距。",
+      "avoid": "把 L3 适用的控阻截面套到没有该约定的铜层，或只查一根线宽。",
+      "repair": "对照制板说明 13 至 40 行。核对实际参考面覆盖及两线平行段，未列出的层单独送核。",
+      "good": {
+        "case": "L3 参考 L2 和 L4，双线宽 0.130 mm、边距 0.150 mm 符合 90 Ω 标称",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "同样截面搬到 L6，本版未给该层 90 Ω 约定",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "IMPEDANCE_CLAIM",
+      "group": "cross_section",
+      "metric": "overclaim",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "明确区分图纸标称与成品阻抗。",
+      "avoid": "把建议铜厚与建议半固化片厚度当成实测值，或把阻抗公差挪给线宽。",
+      "repair": "取得板厂最终叠层、实际截面、参考铜及阻抗测试条或 TDR 结果。",
+      "good": {
+        "case": "只标明截面与制板说明相符",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "仅凭同一名义尺寸宣称阻抗已验收",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "NECK_REASON",
+      "group": "neck",
+      "metric": "unexplained",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "regression",
+      "keep": "在连续无分叉支路逐段核算缩颈位置、长度和恢复点。",
+      "avoid": "把局部挤出的细线当作主干，或只报最大宽度掩盖长窄段。",
+      "repair": "按各段长度和宽度计方数，在焊盘、孔或邻线处核对约束，分路单独计算。",
+      "good": {
+        "case": "0.35 mm 窄段有焊盘逃线依据，后接 9 mm 主干",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "同一处窄段没有任何局部解释",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "STEP_REVIEW",
+      "group": "steps",
+      "metric": "unexplained",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "regression",
+      "keep": "按电气连接顺序合并相同线宽，折返点也保持连续。遇孔位或焊盘障碍，可局部收窄并在出区恢复。",
+      "avoid": "按文件行号零散加粗，让同一段蛇形在没有尺寸依据时反复切换线宽。",
+      "repair": "核对变宽前后的连续区段、共用余量、同网间距和补长意图。有证据的短颈与配对过渡保留，其余退回手算。",
+      "good": {
+        "case": "两端 0.121 mm，中部 0.089 mm，恢复需单边 0.016 mm，实有 0.006 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "同样的收窄，最少还可用 0.05 mm，未给出配对或其他理由",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "TURN_EVIDENCE",
+      "group": "turn_context",
+      "metric": "unsupported",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "先核折返的额外长度、直连障碍和时钟或选通信号的长度差。保留选择依据，区分测量与推断。",
+      "avoid": "把曲折当作多余线段直接拉直，或仅凭外形宣布作者意图、阻抗与时序已经验证。",
+      "repair": "保留原曲折和孔位，用相同物理引脚及同组参考线对照。把长度影响、避让和未验证的传播延时分列。",
+      "good": {
+        "case": "CKE 区段多走约 9.911 mm，假设拉直后超出参考范围且受邻线和孔阻挡",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "将 CKE 区段直接缩成 8.487 mm 弦，忽略 37 个折点及长度预算",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "VIA_MOUTH",
+      "group": "mouth",
+      "metric": "drift",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "孔位不变时，逐项虚拟移除过孔、线段组和铺铜，复核孔外的接触和断开后的连接分组。",
+      "avoid": "同网两支在孔口先搭接，原有短路检查可能不报，单看网络名或未连接数会漏掉。",
+      "repair": "按两臂夹角和钻径复算孔口缩颈，保留原路径和焊盘。重铺后重新测量，确认接触集合和断开分组均未改变。",
+      "good": {
+        "case": "第九稿复核 3609 个虚拟移除，新增接触、失去接触和分组变化均为零",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "早期方案有 74 个新增接触和 23 次分组变化，CKE 在 v212 旁提前接通",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "REFERENCE_PROJECTION",
+      "group": "plane",
+      "metric": "missing",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "measurement",
+      "keep": "把层别与线宽的标称比对和实际参考铺铜投影分开。记录所测的路径和覆盖长度。",
+      "avoid": "只看到 121 µm 就认为线下有连续参考面，忽略换层和重铺后投影变化。",
+      "repair": "在当前板重新量同层路径的参考面投影。缺铜或缺数据时单独复核回流，不能用投影替代实物阻抗和时序验证。",
+      "good": {
+        "case": "第九稿 t1 中心线长 0.5 mm，实测投影有铜 0.5 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "第九稿 RAM_D3 的 121 µm 段长 0.565686132 mm，实测投影有铜为零",
+        "value": 1.0
+      }
     }
   ]
 }

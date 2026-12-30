@@ -16,10 +16,19 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from .audit import require, unique
 
-CORE_COUNT = 34
-CORE_SHA256 = "6ccb7caced3d5b0f3a3a94cb877f4fe4d933959c5ce280dc8a88e763b86e1311"
+CORE_COUNT = 46
+CORE_SHA256 = "dbf9b9757f4f75a7dd81a9ca5940bed0aeb801980ae9f8ae6b7c498970afbd07"
 SOURCE = Path(__file__).with_name("experience.json")
 METRICS = {
+    "pathlock": {"path_delta","authority"},
+    "corridor": {"shortfall"},
+    "fold": {"bridge","coupling"},
+    "cross_section": {"mismatch","overclaim"},
+    "plane": {"missing"},
+    "neck": {"unexplained"},
+    "mouth": {"drift"},
+    "turn_context": {"unsupported"},
+    "steps": {"unexplained"},
     "consequence": {"cut_or_merge","land_change"},
     "lane": {"beyond"},
     "profile": {"mode_shift"},
@@ -283,7 +292,10 @@ def evaluate_check(inputs):
     require(isinstance(inputs,dict),"measurement object required")
     k=inputs["kind"]
     info={}
-    if k=="fanout":
+    from .width_checks import SCREENS
+    if isinstance(k,str) and k in SCREENS:
+        metrics,info=SCREENS[k](inputs)
+    elif k=="fanout":
         from .fanout import measure
         metrics,info=measure(inputs)
     elif k=="span":
@@ -322,7 +334,7 @@ def evaluate_check(inputs):
         metrics=dict(wrong_object=int(v.selected!=v.shown),stale_layer=int(v.layer!=v.displayed_layer),
                      overclaim=int(v.ambiguous and not v.qualified))
     else:
-        raise ValueError("choose spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
+        raise ValueError("choose pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
     return dict(apply([(k,metrics)]),measurement=info)
 
 

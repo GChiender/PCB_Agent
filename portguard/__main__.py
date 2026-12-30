@@ -31,13 +31,14 @@ def main(argv=None):
     drc = cmd.add_parser("drc", help="Review DRC evidence without editing the board")
     mode = drc.add_mutually_exclusive_group()
     mode.add_argument('--item', help='One sixth-revision marker such as F001, S001 or Z001')
+    mode.add_argument("--eighth", action="store_true", help="Show the prior eighth-revision DRC")
     mode.add_argument("--seventh", action="store_true", help="Show the saved seventh-revision review")
     mode.add_argument("--sixth", action="store_true", help="Show the sixth-revision DRC as published")
     mode.add_argument("--evaluate", action="store_true", help="Read one measurement on stdin")
     mode.add_argument("--plan", type=Path, help="Evaluate all proposals on frozen measurements")
     lessons = cmd.add_parser("lessons", help="Apply or search PCB engineering lessons")
     choice = lessons.add_mutually_exclusive_group()
-    choice.add_argument("--check", action="store_true", help="Read a span, width, profile, lane, consequence, fanout, design, meander, closure or view on stdin")
+    choice.add_argument("--check", action="store_true", help="Evaluate one measured record on stdin, including turn_context, pathlock, fold, plane, neck, mouth and corridor")
     choice.add_argument("--find", help="Look up a term or evidence ID")
     choice.add_argument("--remember", action="store_true", help="Append one reviewed pair from stdin")
     lessons.add_argument("--expect", help="Current lesson revision for --remember")
@@ -46,6 +47,7 @@ def main(argv=None):
     replay_cmd.add_argument("page", type=Path, nargs="?", default=default)
     replay_cmd.add_argument("--net", help="Include both paths for an exact net name, retaining the board verdict")
     edition = replay_cmd.add_mutually_exclusive_group()
+    edition.add_argument("--eighth", action="store_true", help="Show the eighth-revision comparison")
     edition.add_argument("--seventh", action="store_true", help="Show the seventh-revision comparison")
     edition.add_argument("--sixth", action="store_true", help="Show the sixth-revision comparison")
     edition.add_argument("--fifth", action="store_true", help="Reproduce the fifth-edition VBATT comparison")
@@ -75,15 +77,18 @@ def main(argv=None):
             elif args.seventh:
                 from .center import latest
                 result = latest(default)["drc"]
-            elif not args.evaluate:
+            elif args.eighth:
                 from .sweep import latest
+                result = latest(default)["drc"]
+            elif not args.evaluate:
+                from .widthstudy import latest
                 result = latest(default)["drc"]
             else:
                 event=json.load(sys.stdin,object_pairs_hook=unique)
                 result=proposal(event,evaluate(event))
         elif args.action == "replay":
             from .replay import replay
-            result = replay(args.page, args.net, historical=args.historical, fifth=args.fifth, sixth=args.sixth, seventh=args.seventh)
+            result = replay(args.page, args.net, historical=args.historical, fifth=args.fifth, sixth=args.sixth, seventh=args.seventh, eighth=args.eighth)
         elif args.action == "recheck":
             from .recheck import run
             result = run(args.manifest, args.sha256)

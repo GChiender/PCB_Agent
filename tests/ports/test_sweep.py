@@ -124,7 +124,7 @@ class Scope(unittest.TestCase):
 
 class Board(unittest.TestCase):
     def test_current_board_review_covers_every_section(self):
-        code,d=run("replay","--net","VBATT")
+        code,d=run("replay","--eighth","--net","VBATT")
         self.assertEqual(code,3,str(d)[:200])
         self.assertEqual(d["revision"],8)
         self.assertFalse(d["production"])
@@ -149,7 +149,7 @@ class Board(unittest.TestCase):
         self.assertIn("SPAN_SPACE",d["experience"]["scope"]["avoid"])
 
     def test_current_drc_pins_reviewed_download(self):
-        code,r=run("drc")
+        code,r=run("drc","--eighth")
         self.assertEqual(code,3,str(r)[:200])
         self.assertEqual(r["revision"],8)
         self.assertEqual(r["physical"]["drills"],512)
@@ -159,7 +159,7 @@ class Board(unittest.TestCase):
         self.assertGreater(r["strict"]["errors"],0)
         self.assertGreater(r["strict"]["warnings"],0)
         self.assertFalse(r["production"])
-        code,row=run("replay","--net","RAM_D3")
+        code,row=run("replay","--eighth","--net","RAM_D3")
         self.assertEqual(code,3)
         self.assertEqual(row["focus"]["width_review"]["rule"][0],"DDR3_DQS0_LM1.0")
         self.assertEqual(row["focus"]["memory"]["physical"]["compare"],["RAM_UDQS+","RAM_UDQS-"])
@@ -255,7 +255,7 @@ class ReviewInput(unittest.TestCase):
 
     def test_physical_decision_precedes_net_class(self):
         for name,flag,alt in [("RAM_D3",True,False),("RAM_D0",False,True),("RAM_A15",None,True)]:
-            code,r=run("replay","--net",name)
+            code,r=run("replay","--eighth","--net",name)
             self.assertEqual(code,3,str(r)[:130])
             m=r["focus"]["memory"]
             self.assertIs(m.get("watch"),flag,name)
@@ -294,7 +294,7 @@ class ApertureReview(unittest.TestCase):
         self.assertAlmostEqual(z["measurement"]["margin"],-.007116937,places=9)
 
     def test_replayed_probe_uses_precise_inputs(self):
-        code,row=run("replay","--net","RAM_D3")
+        code,row=run("replay","--eighth","--net","RAM_D3")
         self.assertEqual(code,3)
         self.assertIn("limits",row["sweep"])
         local=row["sweep"]["limits"]

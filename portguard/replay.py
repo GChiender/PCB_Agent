@@ -84,9 +84,12 @@ def focus(n):
                 current=evidence(n["current"]), original=evidence(n["original"]))
 
 
-def replay(page, net=None, *, historical=False, fifth=False, sixth=False, seventh=False):
-    check(sum((fifth, historical, sixth, seventh)) <= 1, "contradictory revisions")
-    if not (fifth or historical or sixth or seventh):
+def replay(page, net=None, *, historical=False, fifth=False, sixth=False, seventh=False, eighth=False):
+    check(sum((fifth, historical, sixth, seventh, eighth)) <= 1, "contradictory revisions")
+    if not (fifth or historical or sixth or seventh or eighth):
+        from .widthstudy import latest
+        return latest(page,net)
+    if eighth:
         from .sweep import latest
         return latest(page,net)
     if seventh:
