@@ -30,13 +30,14 @@ def main(argv=None):
     recheck.add_argument("--sha256", required=True)
     drc = cmd.add_parser("drc", help="Review DRC evidence without editing the board")
     mode = drc.add_mutually_exclusive_group()
-    mode.add_argument('--item', help='One native marker such as F001, S001 or Z001')
+    mode.add_argument('--item', help='One sixth-revision marker such as F001, S001 or Z001')
+    mode.add_argument("--seventh", action="store_true", help="Show the saved seventh-revision review")
     mode.add_argument("--sixth", action="store_true", help="Show the sixth-revision DRC as published")
     mode.add_argument("--evaluate", action="store_true", help="Read one measurement on stdin")
     mode.add_argument("--plan", type=Path, help="Evaluate all proposals on frozen measurements")
     lessons = cmd.add_parser("lessons", help="Apply or search PCB engineering lessons")
     choice = lessons.add_mutually_exclusive_group()
-    choice.add_argument("--check", action="store_true", help="Read a fanout, design, meander, closure or view on stdin")
+    choice.add_argument("--check", action="store_true", help="Read a span, width, profile, lane, consequence, fanout, design, meander, closure or view on stdin")
     choice.add_argument("--find", help="Look up a term or evidence ID")
     choice.add_argument("--remember", action="store_true", help="Append one reviewed pair from stdin")
     lessons.add_argument("--expect", help="Current lesson revision for --remember")
@@ -45,6 +46,7 @@ def main(argv=None):
     replay_cmd.add_argument("page", type=Path, nargs="?", default=default)
     replay_cmd.add_argument("--net", help="Include both paths for an exact net name, retaining the board verdict")
     edition = replay_cmd.add_mutually_exclusive_group()
+    edition.add_argument("--seventh", action="store_true", help="Show the seventh-revision comparison")
     edition.add_argument("--sixth", action="store_true", help="Show the sixth-revision comparison")
     edition.add_argument("--fifth", action="store_true", help="Reproduce the fifth-edition VBATT comparison")
     edition.add_argument("--historical", action="store_true", help="Replay the original frozen exercise only")
@@ -70,15 +72,18 @@ def main(argv=None):
                 from .defects import replay as drc_replay
                 result = drc_replay(default, args.item)
                 result["revision"]=6
-            elif not args.evaluate:
+            elif args.seventh:
                 from .center import latest
+                result = latest(default)["drc"]
+            elif not args.evaluate:
+                from .sweep import latest
                 result = latest(default)["drc"]
             else:
                 event=json.load(sys.stdin,object_pairs_hook=unique)
                 result=proposal(event,evaluate(event))
         elif args.action == "replay":
             from .replay import replay
-            result = replay(args.page, args.net, historical=args.historical, fifth=args.fifth, sixth=args.sixth)
+            result = replay(args.page, args.net, historical=args.historical, fifth=args.fifth, sixth=args.sixth, seventh=args.seventh)
         elif args.action == "recheck":
             from .recheck import run
             result = run(args.manifest, args.sha256)
@@ -91,7 +96,7 @@ def main(argv=None):
             result = decide(case)
             if result["decision"] != "INVALID" and star(case):
                 result = protect(result, [branch(case)])
-    except (ValueError, OSError, KeyError, TypeError, IndexError, EOFError) as exc:
+    except (ValueError, OverflowError, OSError, KeyError, TypeError, IndexError, EOFError) as exc:
         result = {"decision": "INVALID", "path": ["input", "invalid"],
                   "error": str(exc)[:380], "production": False}
     print(json.dumps(result, ensure_ascii=False, separators=(",", ":"), allow_nan=False))

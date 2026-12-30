@@ -78,7 +78,7 @@ class DirectSpoke(unittest.TestCase):
 
 class Seventh(unittest.TestCase):
     def test_normal_replay_follows_saved_design(self):
-        status,r=run("replay","--net","GND")
+        status,r=run("replay","--seventh","--net","GND")
         self.assertEqual(status,3,str(r)[:200])
         self.assertEqual(r["revision"],7)
         self.assertEqual(r["previous"]["board"],"2f5a82c17a49472d8c82e4bc13948334b90656c9f12bb006cfe61aeefe1f0f5c")
@@ -102,7 +102,7 @@ class Seventh(unittest.TestCase):
                     self.assertEqual(leg["decision"],"PASS")
 
     def test_default_drc_is_bound_to_updated_board(self):
-        code,r=run("drc")
+        code,r=run("drc","--seventh")
         self.assertEqual(code,3,str(r)[:210])
         self.assertEqual(r.get("revision"),7)
         self.assertEqual(r["strict"]["unconnected"],0)
@@ -119,7 +119,7 @@ class Seventh(unittest.TestCase):
 
 
     def test_other_vias_are_not_implied_destinations(self):
-        code,r=run("replay","--net","GND")
+        code,r=run("replay","--seventh","--net","GND")
         self.assertEqual(code,3)
         self.assertIn("nearby",r)
         self.assertEqual(r["nearby"]["groups"],15)
@@ -134,7 +134,7 @@ class Seventh(unittest.TestCase):
         self.assertEqual(r["refilled"]["errors"],499)
 
     def test_downloaded_project_recheck_is_not_the_saved_report(self):
-        code,r=run("drc")
+        code,r=run("drc","--seventh")
         self.assertEqual(code,3)
         self.assertEqual(r.get("downloaded"),dict(errors=501,warnings=3,unconnected=0))
         self.assertEqual(r["strict"]["errors"],500)

@@ -12,7 +12,7 @@ NETS = b'<script type="application/json" id="d6Nets">'
 PIN = "997da094603e1068b2482288042fa47164527bad8f32309c28d5de5362600d8a"
 
 
-def verify_side(board, names, report, net):
+def verify_side(board, names, report, net, *, expected_trials=57):
     stats, paths, pins = board["summary"], board["paths"], board["pins"]
     require(stats["board"] == report["board"] == pins["Check.kicad_pcb"] and
             stats["project"] == report["project"] == pins["Check.kicad_pro"] and
@@ -49,7 +49,7 @@ def verify_side(board, names, report, net):
         if net == names[n]:
             focus = focused(row)
     require(counts == stats["decisions"] and ports == stats["port_decisions"] and
-            sum(ports.values()) == 45 and times == 57, "incomplete review")
+            sum(ports.values()) == 45 and times == expected_trials and times > 0, "incomplete review")
     return focus, sorted(blocked), times
 
 

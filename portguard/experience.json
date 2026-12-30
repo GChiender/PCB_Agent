@@ -456,6 +456,196 @@
         "case": "U3.U11 到 v6 按 0.124 mm 直线核算，v246 孔距 0.20676279 mm",
         "value": 0.04323721
       }
+    },
+    {
+      "id": "CENTER_OPEN",
+      "group": "span",
+      "metric": "avoidable",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "同层、同宽、无障碍，端点唯一且不影响其他接点，中心线应直达。",
+      "avoid": "只检查水平、垂直和斜率为一的过孔引线，漏掉普通焊盘间的短绕路。",
+      "repair": "先分开核算实线和中心连线的净距。逐段查折点、端点偏移与折返。手算并复验，禁止自动拉直。",
+      "good": {
+        "case": "横向 0.4、纵向 0.3 mm 两端直达，长 0.5 mm。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "同两端先横走 0.1 mm 后转斜，最大偏移 0.06 mm。",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "SPAN_SPACE",
+      "group": "span",
+      "metric": "clearance",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "直达也逐项查铜、钻孔壁、异网铺铜和板边。已有偏移与直线假设要分别测量。",
+      "avoid": "把外观端正或未在截断后的 DRC 中列出当作净距足够。",
+      "repair": "原路径有不足就拦截。只要直线路径碰障碍、关系不明或端接变化，保留绕行待核，不能用自动布线替代处理。",
+      "good": {
+        "case": "回归例，孔铜净距 0.25 mm 达到本工程下限。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "U3.U11 引线到 v246 的实测净距约 0.22426 mm，欠 0.02574 mm。",
+        "value": 0.02574
+      }
+    },
+    {
+      "id": "WIDTH_LOCK",
+      "group": "width",
+      "metric": "unapproved",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "preference",
+      "keep": "固定线宽复核时保留每段实宽，核对预设、实线、局部通道与功能。",
+      "avoid": "按最小值、网类预设或原版主宽套用所有段，或者为了能直连而缩窄线。",
+      "repair": "先确认原有每段宽度及用途，有变宽点则分段验算。未经本次独立设计核实，保留铜形并退回变更。",
+      "good": {
+        "case": "原线宽 0.089 mm，逐段核对，保持 0.089 mm。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "因另一块板的主宽为 0.121 mm 直接替换，本例发生一次无依据变更。",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "WIDTH_CONTEXT",
+      "group": "width",
+      "metric": "missing_context",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "regression",
+      "keep": "直流按同电流串联段累加长度除以宽度。差分线同时核线间距、参考面、叠层与时序。",
+      "avoid": "把短缩颈当整网线宽，用平面总长估算阻抗或将载流能力从线宽反推。",
+      "repair": "补成品截面、实际负载与回路并核压降温升。高速链路补叠层、耦合、过渡和时序，证据不足保持待核。",
+      "good": {
+        "case": "回归例，只复算 9.5/0.4 + 0.5/0.2 = 26.25 方，几何参数无缺项。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "回归例，未给成品铜厚却直接认定直流压降，至少一个必要输入缺失。",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "BYTE_LENGTH",
+      "group": "lane",
+      "metric": "beyond",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "measurement",
+      "keep": "按器件球位把 DQ 和 DM 对到实际字节的 DQS，CK 与 DQS 分别比较正负线到内存的长度。",
+      "avoid": "按网名前缀误认字节，或把终端电阻支线计入 FPGA 到 DRAM 的长度。",
+      "repair": "核 U4 的 96 球 x16 球位，逐组对两条选通线。标出板面长度差并复核封装、层间传播、参考面和时序预算，勿自动削弯。",
+      "good": {
+        "case": "回归例，E3 到对应选通 F3、G3 板面长相同，超差为零。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "原版 U3 到 U4 的时钟对相差约 0.809333 mm，对照 0.254 mm 需另核，超差约 0.555333 mm。",
+        "value": 0.555333
+      }
+    },
+    {
+      "id": "CUT_EQUIVALENCE",
+      "group": "consequence",
+      "metric": "cut_or_merge",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "核实每组物理焊盘的连通分区。把旧线按同一手算支路合并后逐个断开，再与整段直线比。",
+      "avoid": "未连数不变便接受分路改变。孔环外新增互搭、漏连及虚拟断开后分区改变都需要回退。",
+      "repair": "定位发生差异的实体和接点，保留必要的分叉，再逐组虚拟移除。重新检查重铺版本，不能用总数抵消局部问题。",
+      "good": {
+        "case": "回归例，两支分别断开，全部分区不变。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "首份 39 处稿的 EN，移除 v298 后一组分区不同，常规未连数仍为零。",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "LAND_CONTACT",
+      "group": "consequence",
+      "metric": "land_change",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "measurement",
+      "keep": "焊盘、铜环和真实钻孔分开测量。公共焊盘外的实体受影响时独立处理。",
+      "avoid": "把铜环里的附加接触等同于孔外短路，或看到同网就忽略孔壁截断。",
+      "repair": "按真实孔径裁铜，扣除同网铜环覆盖区，再看是否向外连片，须同时复核断开结果。",
+      "good": {
+        "case": "回归例，接触前后不变。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "第一份手稿 GND 的第 200 处，孔环内增加一处铜接触，孔外无新连片。",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "ZONE_SPACE",
+      "group": "span",
+      "metric": "zone",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "读取每个铺铜区的本地净距和铜层。比较净距减去该区限值，按最小余量检查。",
+      "avoid": "只用普通铜间距离开旧铺铜。多处手工改线后，陈旧铺铜可能在底层触发额外错误。",
+      "repair": "保留未重铺失败稿，按原工程规则重铺，核对岛、走线、孔位和接触，再独立跑原生 DRC。",
+      "good": {
+        "case": "0.125541 mm 间隙在 0.100 mm 铜区无欠距。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "第 424 处手算线靠近底层 GND 铜区，重铺前 0.125541 mm 对 0.2 mm 限值，欠约 0.074459 mm。",
+        "value": 0.074459
+      }
+    },
+    {
+      "id": "WIDTH_DOMINANT",
+      "group": "profile",
+      "metric": "mode_shift",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "measurement",
+      "keep": "按同一网络每档线宽的走线总长识别主线宽。只有短段收窄时，分开检查焊盘出口和长距离传输。",
+      "avoid": "按线段个数推定常用宽度，或者把局部缩颈直接推广到整条数据线。主线宽差异只提示复核。",
+      "repair": "先看分段长度、受限位置、走线层与参考铜，再查叠层、接口时序或负载和铜厚。禁止凭原版主线宽自动改线。并列或没有走线时标为未知。",
+      "good": {
+        "case": "回归例，近焊盘有两个 0.089 mm 短段，其余 7.46 mm 延用 0.121 mm，按长度主档不变。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "本板 RAM_D3 原版约 14.997 mm 采用 0.121 mm，0.089 mm 仅 0.354 mm。本稿 17.320 mm 全用 0.089 mm，主档有变。",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "LOCAL_CLEARANCE",
+      "group": "spacing",
+      "metric": "violation",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "量铜边，核对两侧网类和局部最小间距。圆头、圆角、槽和自定义焊盘用原始几何。单线加宽时每侧消耗半个宽差。",
+      "avoid": "统一拿 0.089 mm 替代 0.0889 mm 的网类。把曲线离散成多边形后直接判通过，或忽略原生 DRC 的报错。",
+      "repair": "按每个邻居实际适用的约束算余量，取最小者。用原始圆、圆角和组合图元复算。只有多边形估算时保留待核，原生报错仍然拦截。",
+      "good": {
+        "case": "原版 GND t145 对 p299，按图元复核为 0.088901 mm，两侧网类均为 0.0889 mm，标称余量 0.000001 mm。仅作数值回归。",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "原版 GND t463 对 U9.19 圆头，导出轮廓估算 0.090927 mm，原始图元复算 0.088237 mm，低于 0.0889 mm。KiCad 也报错。",
+        "value": 1.0
+      }
     }
   ]
 }

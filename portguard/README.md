@@ -1,6 +1,6 @@
 # Portguard · 接口分路与 DRC 复核
 
-[OrangeCrab 单页对比](../notes/Blind6/index.html) 首先展示第七稿，按同一比例对照原版和第六稿。第六稿以前的逐项复盘和下载入口保留在下方。主表使用 KiCad 9.0.9 严格规则，原档直开与兼容试验单列。只读回放不执行 CAD，不自动布线，不调用语言模型。原版和盲测稿都已封卷，禁止把本页、配置或复盘引脚表用于未交卷的独立盲测。
+[OrangeCrab 单页对比](../notes/Blind6/index.html) 首先展示第八稿，按同一比例对照原版和第七稿。第七稿及更早版本的逐项复盘和下载入口保留在下方。主表使用 KiCad 9.0.9 严格规则，原档直开与兼容试验单列。只读回放不执行 CAD，不自动布线，不调用语言模型。原版和盲测稿都已封卷，禁止把本页、配置或复盘引脚表用于未交卷的独立盲测。
 
 ## 从 PCB Agent 运行
 
@@ -9,7 +9,11 @@
 ```sh
 ./pcb ports drc
 ./pcb ports replay --net GND
+./pcb ports replay --net RAM_D3
 ./pcb ports lessons --find 直线
+./pcb ports lessons --find 主线宽
+./pcb ports drc --seventh
+./pcb ports replay --seventh --net GND
 ./pcb ports drc --sixth
 ./pcb ports replay --sixth --net VBATT
 ./pcb ports drc --item F468
@@ -21,11 +25,19 @@
 python -m unittest discover -s tests/ports -v
 ```
 
-默认 `drc` 和 `replay` 复核第七稿。四个 U3 接地焊盘与过孔 v6 的中心在两个坐标轴上各相距 0.25 mm。第六稿左边两支各有两次折弯，改为单段 45° 线后每支从 0.41213 mm 缩至 0.35355 mm。左侧 0.089 mm 和右侧 0.124 mm 线宽保持原值。其余 3,279 段、孔槽、焊盘、布局和工程规则保留。
+默认 `drc` 和 `replay` 复核第八稿。与第七稿相比，45 个网络的 140 处手算改动包括 139 处整段居中和 1 处支路中段拉直。手工表由同一位 Windows 设计者填写，程序只负责抄录明确的几何数值。对照原稿时，先用同名网络核实功能和宽度分布。局部对照只按同网、同层、端点唯一且坐标相同的区段匹配。分叉、同坐标多焊盘或同名多中心分别标注。布线总长按每段中心线长度求和，不作传播延迟。
+
+`replay` 的 `previous` 为第七稿，`current`、`refilled` 为第八稿保存和重铺稿。两份共复算 340 项逐网判断和 100 次原生断开记录。另将旧支路按手工表合组，比较移除每个组前后的焊盘分区。每版覆盖 3,609 组。原 512 个孔槽均保留。两次严格 DRC 各报 502 错、3 警、0 未连，复核实际下载工程报 504 错、3 警、0 未连。物理测量 699 组孔铜不足与上一稿逐对相同。不可制造或上电。
+
+`focus.center_review` 按第七稿的区段编号列出实测净距、中心连线余量、局部铺铜规则、同网接点和折弯。中心连线按该段最大宽度进行静态复核，未考虑改动后的重铺结果。多档线宽、回流敏感处、差分对、端点未确定时绝不凭几何净空改线。中心对齐和净距分别判断。`focus.width_review` 的线宽单位为 mm，每行依次为宽度、段数、总长。主档取累计长度最长的宽度，平局或未布线为未知。差异提示复核，不是选宽依据。DDR 对照详见 `focus.memory.physical`，按 U4 球位重新分组，`class_estimate` 单列网类估计值，图上长度不含过孔和封装时延。
+
+### 历史版本
+
+`drc --seventh` 和 `replay --seventh` 复核第七稿。四个 U3 接地焊盘与过孔 v6 的中心在两个坐标轴上各相距 0.25 mm。第六稿左边两支各有两次折弯，改为单段 45° 线后每支从 0.41213 mm 缩至 0.35355 mm。左侧 0.089 mm 和右侧 0.124 mm 线宽保持原值。其余 3,279 段、孔槽、焊盘、布局和工程规则保留。
 
 保存稿报 500 错、3 警、0 未连，重铺稿报 499 错、3 警、0 未连，浏览器下载后复核报 501 错、3 警、0 未连。三份 PCB 和工程规则的字节相同，报告中的孔到铜条数分别是 202、201 和 203。独立几何测量仍有 699 组孔铜超限。仅两组值改变，0.2244022 mm 变为 0.2242628 mm，均小于 0.25 mm。孔壁到固定焊盘边仅 0.15391 mm。不能因偏心量归零或原版也这样画就判定满足间距。
 
-`replay` 返回 `current`、`refilled`、`previous`，分别对应第七稿、重铺和第六稿。`fanout` 给出每支的几何与风险，`nearby` 只统计 U3 下四个 GND 焊盘正中有同网孔的 15 处组合。不同接法不能按最近距离重连。每次移除一件铜对象并比较焊盘分组，除两支合段外，其他 3,755 项结果一致。新单段断开与原中段断开的影响相同。每个版本各 170 网和 57 次 KiCad 断开记录，原始报告与几何测量分开判断。
+`replay --seventh` 返回 `current`、`refilled`、`previous`，分别对应第七稿、重铺和第六稿。`fanout` 给出每支的几何与风险，`nearby` 只统计 U3 下四个 GND 焊盘正中有同网孔的 15 处组合。不同接法不能按最近距离重连。每次移除一件铜对象并比较焊盘分组，除两支合段外，其他 3,755 项结果一致。新单段断开与原中段断开的影响相同。每个版本各 170 网和 57 次 KiCad 断开记录，原始报告与几何测量分开判断。
 
 `drc --sixth` 校验整页及测量摘要，核对严格、重铺和原档的区别，再用 LangGraph 复算 441 个过孔的处理和各项结果。F001–F511 对应第五稿，S001–S504 对应保存的第六稿，Z001–Z505 对应独立重铺。以原生报告次序编号，可在页面链接尾部加 `#drc-F468` 打开一条记录。相同标记按类型、级别、描述、坐标和对象说明逐一配对。未列出不代表解决。等距孔对保存双向测量，不能用首个显示层推断报错层。
 
@@ -33,7 +45,7 @@ python -m unittest discover -s tests/ports -v
 
 `replay --sixth` 将第六稿放在 `current`，同稿重铺放在 `refilled`，第五稿放在 `previous`。本轮两份各 170 网，合计 `revision_runs=340`。各 57 次原生断开记录，合计 `revision_trials=114`。当前报告和第五稿比较证据一并复核。即使 `focus.current.route_action=KEEP`，也仅表示可保留 VBATT 分路，整板结论仍为 `BLOCK`。指定 `--net` 只改变聚焦输出。另存完整网页后可把路径作为 `replay` 的位置参数。
 
-`replay --fifth` 保留[第五稿分路对照](../notes/Blind6/index.html#vbatt)的四版复算，包括第三稿、原版、第五稿与第五稿重铺，共 680 次判定与 244 次断开记录。`--historical` 只核对最初封卷两版，共 340 次判定与 129 次断开记录。三个历史版本开关互斥。
+`replay --fifth` 保留[第五稿分路对照](../notes/Blind6/index.html#vbatt)的四版复算，包括第三稿、原版、第五稿与第五稿重铺，共 680 次判定与 244 次断开记录。`--historical` 只核对最初封卷两版，共 340 次判定与 129 次断开记录。四个历史版本开关互斥。第五至七稿从当前版本校验过的整页提取历史数据。`--historical` 单独校验封卷证据块。`--seventh` 不能直接读旧七稿 HTML。
 
 | 退出码 | 结果 | 接手动作 |
 | --- | --- | --- |
@@ -55,6 +67,15 @@ python -m unittest discover -s tests/ports -v
 - 信号按预期端点检查。独立分支不借其他接口焊盘，不允许单个共用线段同时截断多个接口。地与参考面、差分对、总线、开关节点和供电路径另行评估。对 VBATT、PUSB_VBUS 应用独立分路偏好属于本轮审查假设。
 - 本次 VBATT 按原版同网峰值 0.200 mm 设练习上限。移除铺铜后从 U5.2 只到 J5.2，从 U5.3 只到 J1.1 的全部四个实体焊盘。两路不得共用线段或过孔。检查中心线时剔除整段落在钻孔内的绘图对象。总绘图长度仍计入所有段。历史全板宽线统计另用 0.250 mm，两个口径都不能作为通用载流规则。
 
+## 线宽和层叠证据
+
+下面的首例为原版和本次 RAM_D3 的 [线宽, 长度]，把每档实际走过的距离相加。第二例只是均匀铜截面下的假设输入，ρ 为 Ω·mm²/m，铜厚为 µm，电流为 A。预期得到 26.25 方、13.125 mV。如不计算压降，三个参数全部填 null。`claim` 缺省保持待核，`geometry` 只核几何，`electrical` 会指出输入不足，不能据此批准阻抗、温升或载流。完整公开输入见 [测试](../tests/ports/test_sweep.py)。
+
+```sh
+printf '%s\n' '{"kind":"profile","original":[[0.089,0.353553391],[0.121,14.996527452]],"observed":[[0.089,17.319996891]]}' | ./pcb ports lessons --check
+printf '%s\n' '{"kind":"width","role":"supply","basis":"frozen","segments":[[0.4,9.5],[0.2,0.5]],"baseline":[0.4,0.2],"copper_um":35,"rho":0.0175,"amperes":1}' | ./pcb ports lessons --check
+```
+
 ## 检查一条已画的焊盘到过孔引线
 
 `./pcb ports lessons --check` 接收下例。坐标单位为 mm，按整数纳米比较。路径必须从焊盘中心按铜线次序到过孔中心。中心线偏差、端点偏差、折返和净距分别判断。直达线上的共线分段不算折弯。
@@ -75,11 +96,19 @@ python -m unittest discover -s tests/ports -v
 
 ## 让复核沿用上次的经验
 
-第七稿在原有 22 对正反例上增加了居中直连和净距复核两对。经验保存在本项目的 `portguard/experience.json`。每次运行从磁盘读版本，LangGraph 按指标选择保留、复核或拦截。它不改模型权重，也不会在后台采集聊天。独立盲测不得把此库、复盘材料或参考工程给答题者。
+逐段复核读取 `v8Allow`。这里记录按焊盘原始图元、每对网络的间距要求和局部约束复算的结果。原版 GND 的 t463 靠近 U9.19，离散轮廓估算为 0.090927 mm，圆头复算只有 0.088237 mm，低于 0.0889 mm。原版 t145 实测为 0.088901 mm，满足两侧的 0.0889 mm。两例均作数值回归。外部输入只有多边形近似时，`spacing` 返回待核。有原生报错时，`LOCAL_CLEARANCE` 仍会拦截，避免误信轮廓近似值。无独立规则证据的 `span` 沿用 0.089 mm 的保守铜距筛查。
 
-- `./pcb ports lessons --find 节距` 返回版本摘要、依据、正反例和修法。搜索 `v311` 可定位新旁路。多词按同时命中检索。默认 `replay` 检查本轮实测扇出、逐网分路，并复算第六稿的补铜、装配和逐项闭合。历史命令重放冻结时的判断。每个结果的 `production` 均为假。
+```bash
+printf '%s\n' '{"kind":"spacing","gap":0.088237155,"limits":[0.0889,0.0889],"basis":"primitive","native_error":true}' | ./pcb ports lessons --check
+```
+
+`limits` 填双方适用的最小间距，可加第三项局部最小间距。只支持本例这种按最大值决策的约束。`edge_growth` 是单侧加宽量，单位为 mm，默认零。不能把限值当目标宽度，不要用工程预设线宽替代网类间距。
+
+第八稿在旧有 24 对正反例上增加 10 对，包括直线通道、实测净距、宽度冻结、选宽证据、物理字节配长、断开验证、铜环内接触、局部铺铜规则、主线宽变化和圆头焊盘净距。经验保存在本项目的 `portguard/experience.json`。每次运行从磁盘读版本，LangGraph 按指标选择保留、复核或拦截。它不改模型权重，也不会在后台采集聊天。独立盲测不得把此库、复盘材料或参考工程给答题者。
+
+- `./pcb ports lessons --find 节距` 返回版本摘要、依据、正反例和修法。搜索 `v311` 可定位新旁路。多词按同时命中检索。默认 `replay` 检查连续区段、线宽、扇出和逐网分路，并复算第六稿的补铜、装配和逐项闭合。历史命令重放冻结时的判断。每个结果的 `production` 均为假。
 - `case` 对多出口星形供电叠加线宽、断开、去铺铜和孔内短段的复核。按本网络已核准上限核对，未提供必要证据时不能凭偏好通过。线宽不能代替载流、温升或拓扑证据。`drc --evaluate` 和 `drc --plan` 保存相应经验的匹配结果。
-- `lessons --check` 从标准输入读一个对象。支持 `fanout` 扇出、`design` 锁定与手算要求、`meander` 单排等形圆弯、`closure` 实际消缺条件和 `view` 定位校验。锁定场景 `design` 必须包含 `moved_drills`、`changed_drill_sizes`、`changed_via_spans`、`changed_pads`、`changed_tracks`、`moved_parts`、`weakened_rules`、`unassigned` 的非负计数，以及布尔值 `automatic`、`copied`、`early_reference`。缺少核对结果不能用零占位。合格只代表该项。示例为一排由直臂和相切圆弧组成的三个完整周期，单位 mm。输入容差只用于本次算例。转角、焊盘、邻线、延时和制造需另查。
+- `lessons --check` 从标准输入读一个对象。支持 `span` 连续区段、`width` 同电流串联段、`profile` 线宽分布、`lane` 物理字节、`consequence` 分区变化、`fanout` 扇出、`design` 锁定与手算要求、`meander` 单排等形圆弯、`closure` 实际消缺条件和 `view` 定位校验。锁定场景 `design` 必须包含 `moved_drills`、`changed_drill_sizes`、`changed_via_spans`、`changed_pads`、`changed_tracks`、`moved_parts`、`weakened_rules`、`unassigned` 的非负计数，以及布尔值 `automatic`、`copied`、`early_reference`。缺少核对结果不能用零占位。合格只代表该项。示例为一排由直臂和相切圆弧组成的三个完整周期，单位 mm。输入容差只用于本次算例。转角、焊盘、邻线、延时和制造需另查。
 
 ```sh
 echo '{"kind":"meander","heights":[0.73,0.73,0.73],"radii":[0.136,0.136,0.136],"width":0.127,"gap_min":0.127,"available":0.862,"extra":3.680,"extra_tolerance":0.003,"uniform_tolerance":0.008}' | ./pcb ports lessons --check
