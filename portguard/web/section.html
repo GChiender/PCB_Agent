@@ -1,0 +1,84 @@
+<section id="ports" class="part" aria-labelledby="pgTitle">
+ <div class="bar">
+  <h2 id="pgTitle">接口分路审查</h2>
+  <span class="sub">OrangeCrab r0.2.1　·　只读检查　·　板图和孔位未改</span>
+ </div>
+ <div class="pgIntro">
+  <div>
+   <p><strong>VBATT 有一处共用线段。</strong> 盲测稿的 t2301 宽 0.225 mm，单独断开后，J1.1 和 J5.2 都与 U5 断开。原版 VBATT 未发现这样的单段线或过孔。</p>
+   <p id="pgCounts" class="note"></p>
+  </div>
+  <div class="pgTally" id="pgTally" aria-label="接口网络筛查统计"></div>
+ </div>
+ <div class="pgToolbar">
+  <div class="pgSwitch" role="group" aria-label="审查版本">
+   <button type="button" id="pgBlind" aria-pressed="true">盲测稿</button>
+   <button type="button" id="pgOrig" aria-pressed="false">原版</button>
+  </div>
+  <label>范围<select id="pgGroup"></select></label>
+  <label class="pgChoose">网络<select id="pgNet"></select></label>
+  <button type="button" class="link" id="pgReset">回到 VBATT</button>
+ </div>
+ <div class="pgCase">
+  <div class="pgTopic">
+   <div class="pgHead"><span id="pgStatus" role="status"></span><h3 id="pgName"></h3><span class="note" id="pgRole"></span></div>
+   <p id="pgCause"></p>
+   <p id="pgPorts" class="note"></p>
+  </div>
+  <div class="pgCompare">
+   <div id="pgStats"></div>
+   <div class="pgActions"><button type="button" id="pgPin">定位共用段</button><button type="button" id="pgPeak">定位最宽段</button></div>
+  </div>
+ </div>
+ <div class="pgFlow">
+  <div class="pgFlowTitle"><strong>分路判断路径</strong><span id="pgEngine"></span><span class="pgHint">亮线表示实际执行路径，点节点查看依据</span></div>
+  <div id="pgGraph" role="group" aria-label="LangGraph 执行路径">
+   <svg aria-hidden="true" id="pgEdges" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+  <div id="pgExplanation" aria-live="polite"></div>
+ </div>
+ <div class="pgInspect">
+  <div id="pgProbe">
+   <h3>单个铜件断开后，哪些引脚仍连通？</h3>
+   <div class="pgLine"><label>试验对象<select id="pgTest"></select></label><button type="button" id="pgFind">在板上查看</button></div>
+   <div id="pgSim" aria-live="polite"></div>
+   <p id="pgProbeInfo" class="note"></p>
+  </div>
+  <div id="pgTracks">
+   <h3>逐段核对线宽</h3>
+   <div class="pgLine"><label>线段<select id="pgTrace"></select></label><button type="button" id="pgLocate">定位线段</button></div>
+   <div id="pgTrackInfo"></div>
+   <p id="pgTrackNote" class="note"></p>
+  </div>
+ </div>
+ <div id="pgLocal" hidden>
+  <h3>同一对 BAT 引脚，两种引出方式</h3>
+  <p><a href="https://www.ti.com/lit/ds/symlink/bq24232.pdf#page=5" target="_blank" rel="noopener noreferrer">U5 的 2、3 脚都接 BAT</a>。盲测稿用 <button type="button" id="pgThrough" class="link">t2308 连接两脚</button>，再经 t2301 接出。原版从两个焊盘分别引出，<button type="button" id="pgEscape" class="link">U5.3 经 t5687 斜向汇合</button>。原版局部也有重叠铜，不能据此认定两路完全独立。</p>
+  <p class="note">这里模拟移除单个绘图对象。重叠铜会保留，实际断铜可能同时影响多个对象。共用电源路径也不能证明两个负载串联。</p>
+ </div>
+ <p id="pgAdvice" class="pgAdvice"></p>
+ <div class="pgQuick" id="pgQuick" aria-label="盲测稿宽线网络"></div>
+ <details id="pgMethod">
+  <summary>查看判定规则、原始依据与未验证项</summary>
+  <div class="pgNotes">
+   <div>
+    <h3>接口和电源分开看</h3>
+    <p>按 J1 至 J6 的位号归组。45 个接口网络中，42 个只涉及一个连接器。跨接口的 3 个是 GND、VBATT、PUSB_VBUS。同一 USB 插座的 A6 和 B6 计作一个接口，两个引脚都要核对。</p>
+    <p>对两条跨接口电源网采用独立分支的审查要求。VBATT 以 U5.2 和 U5.3 为一组，PUSB_VBUS 以 U5.13 为参照。参照点用于检查连通关系，不代表电流方向。原版也按相同要求审查。</p>
+    <p>先从几何模型中去掉一个连接器在该网上的焊盘区域，看另一个接口是否仍可达。再逐件移除线段、过孔或整块填充铜。若多个接口被同一段线或同一个过孔同时隔开，且落在同一个孤立分支，按本次独立分路要求拦截。该结果仅表明共同依赖，不能据此认定两个负载串联。整块铺铜依赖单列复核。</p>
+   </div>
+   <div>
+    <h3>线宽和电气边界</h3>
+    <p>0.250 mm 是原版全板最宽走线。超过原版同网最大值会提示复核，工艺下限为 0.0889 mm。项目没有给出统一的强制最大线宽。宽线本身不能证明串联或短路，细线也可能共用一段路径。</p>
+    <p>返工前需核算铜厚、电流、温升、压降、回流和多源反灌。差分、时序与模拟信号还需分别检查阻抗、耦合、时延或噪声。分支连通性不能证明接口互不影响。</p>
+    <p>依据包括 <a href="https://www.ti.com/lit/ds/symlink/bq24232.pdf#page=35" target="_blank" rel="noopener noreferrer">TI BQ24232 布局指南</a>、<a href="https://docs.kicad.org/9.0/en/pcbnew/pcbnew.pdf#page=27" target="_blank" rel="noopener noreferrer">KiCad 9 网络类</a> 和 <a href="https://www.analog.com/cn/resources/app-notes/an-1103.html" target="_blank" rel="noopener noreferrer">ADI 共阻抗耦合</a>。</p>
+   </div>
+   <div>
+    <h3>可复算的只读记录</h3>
+    <p id="pgSource"></p>
+    <p>两版各 170 个网络运行同一个 <a href="https://docs.langchain.com/oss/python/langgraph/use-graph-api" target="_blank" rel="noopener noreferrer">LangGraph 条件图</a>。页面读取已执行的路径。仓库入口 <code>./pcb ports replay</code> 可离线复算判断并核对试验记录。t、v、f 分别是当前版本的线段、过孔和填充铜编号，不能跨版本直接配对。</p>
+    <p>分路筛查和整板 DRC 各自判定。沿用同一板稿和设计规则的严格报告，盲测稿 502 错、3 警，原版副本 505 错、8 警。两版未连接均为 0。未更改规则，未进行电气仿真或上电实测，不能投板。</p>
+   </div>
+  </div>
+ </details>
+</section>

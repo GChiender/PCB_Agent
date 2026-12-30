@@ -1,5 +1,11 @@
 # PCB Agent
 
+## OrangeCrab 六层板接口分路
+
+[原版与盲测稿单页对比](notes/Blind6/index.html#ports) · [可执行工作流](portguard/README.md)
+
+打开完整 HTML 可逐网查看 LangGraph 执行路径和断开试验。运行 `./pcb ports replay --net VBATT` 可离线复算，Windows 使用 `python pcb ports replay --net VBATT`。当前整板返回 3，表示审查拦截。走线和孔位保持原样。
+
 ## 44 层交换主板练习
 
 [100 组正误与返修索引](ice44/cases/CATALOG.md) · [离线决策树](ice44/cases/index.html) · [修复与复测示例](ice44/cases/README.md) · [Windows 实机交接](ice44/windows-study.md) · [KiCad 分层审图](ice44/sections.md)

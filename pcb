@@ -18,6 +18,16 @@ def unique_fields(pairs):
 
 
 def main():
+    if sys.argv[1:2] == ['ports']:
+        import subprocess
+        from importlib.util import find_spec
+        root = Path(__file__).resolve().parent
+        python = sys.executable
+        workflow = root.parent / 'Tools/xiaotian_workflow/.venv/bin/python'
+        if find_spec('langgraph') is None and workflow.is_file() and os.access(workflow, os.X_OK):
+            python = str(workflow)
+        command = [python, '-IB', '-X', 'utf8', str(root / 'portguard/cli.py'), *sys.argv[2:]]
+        raise SystemExit(subprocess.call(command))
     if sys.argv[1:2] == ['ice']:
         cli = Path(__file__).resolve().with_name('pcb-ice')
         python = sys.executable
@@ -28,6 +38,7 @@ def main():
         os.execv(python, [python, '-IB', str(cli), *args])
     parser = argparse.ArgumentParser(description='本地 PCB 设计助手 · KiCad 9')
     actions = parser.add_subparsers(dest='action', required=True)
+    actions.add_parser('ports', help='只读审查接口分路和线宽，见 ./pcb ports --help')
     actions.add_parser('ice', help='S44 单板练习与审图，见 ./pcb ice --help 和 ./pcb ice cases --help')
     chat = actions.add_parser('chat', help='在项目中启动交互式 Codex，会使用当前账号和额度')
     chat.add_argument('prompt', nargs='?', help='自由描述板子或检索任务')

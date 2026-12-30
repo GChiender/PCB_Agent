@@ -1,0 +1,528 @@
+{
+  "project": "OrangeCrab r0.2.1",
+  "schema": 1,
+  "connectors": [
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6"
+  ],
+  "bindings": {
+    "GND": {
+      "expected": [
+        "J2.16",
+        "J2.4",
+        "J3.A1",
+        "J3.A12",
+        "J3.B1",
+        "J3.B12",
+        "J3.S1",
+        "J4.6",
+        "J4.MP",
+        "J5.1",
+        "J5.MP",
+        "J6.5"
+      ],
+      "root": [],
+      "role": "return",
+      "rule": "plane"
+    },
+    "VBATT": {
+      "expected": [
+        "J1.1",
+        "J5.2"
+      ],
+      "root": [
+        "U5.2",
+        "U5.3"
+      ],
+      "role": "supply",
+      "rule": "star"
+    },
+    "PUSB_VBUS": {
+      "expected": [
+        "J1.3",
+        "J3.A4",
+        "J3.A9",
+        "J3.B4",
+        "J3.B9"
+      ],
+      "root": [
+        "U5.13"
+      ],
+      "role": "supply",
+      "rule": "star"
+    },
+    "P3.3V": {
+      "expected": [
+        "J2.2"
+      ],
+      "root": [
+        "L3.2"
+      ],
+      "role": "supply",
+      "rule": "rail"
+    },
+    "Net-(C29-Pad2)": {
+      "expected": [
+        "J4.4"
+      ],
+      "root": [
+        "FB1.1"
+      ],
+      "role": "supply",
+      "rule": "rail"
+    },
+    "FPGA_RESET": {
+      "expected": [
+        "J2.1"
+      ],
+      "root": [
+        "U3.T15",
+        "U3.V17"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "EN": {
+      "expected": [
+        "J1.2"
+      ],
+      "root": [
+        "U1.5",
+        "U2.5",
+        "U7.5",
+        "U10.3"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "JTAG_TDI": {
+      "expected": [
+        "J6.2"
+      ],
+      "root": [
+        "U3.T13"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "JTAG_TDO": {
+      "expected": [
+        "J6.3"
+      ],
+      "root": [
+        "U3.V14"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "JTAG_TMS": {
+      "expected": [
+        "J6.1"
+      ],
+      "root": [
+        "U3.V13"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "JTAG_TCK": {
+      "expected": [
+        "J6.4"
+      ],
+      "root": [
+        "U3.U13"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "IO_SCL": {
+      "expected": [
+        "J1.11"
+      ],
+      "root": [
+        "U3.C9"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_SDA": {
+      "expected": [
+        "J1.12"
+      ],
+      "root": [
+        "U3.C10"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_MISO": {
+      "expected": [
+        "J2.13"
+      ],
+      "root": [
+        "U3.N15"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_MOSI": {
+      "expected": [
+        "J2.12"
+      ],
+      "root": [
+        "U3.N16"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_SCK": {
+      "expected": [
+        "J2.11"
+      ],
+      "root": [
+        "U3.R17"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "IO_13": {
+      "expected": [
+        "J1.4"
+      ],
+      "root": [
+        "U3.J2"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_12": {
+      "expected": [
+        "J1.5"
+      ],
+      "root": [
+        "U3.H2"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_11": {
+      "expected": [
+        "J1.6"
+      ],
+      "root": [
+        "U3.A8"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_10": {
+      "expected": [
+        "J1.7"
+      ],
+      "root": [
+        "U3.B8"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_9": {
+      "expected": [
+        "J1.8"
+      ],
+      "root": [
+        "U3.C8"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_6": {
+      "expected": [
+        "J1.9"
+      ],
+      "root": [
+        "U3.B9"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_5": {
+      "expected": [
+        "J1.10"
+      ],
+      "root": [
+        "U3.B10"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_0": {
+      "expected": [
+        "J2.14"
+      ],
+      "root": [
+        "U3.N17"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "IO_1": {
+      "expected": [
+        "J2.15"
+      ],
+      "root": [
+        "U3.M18"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "SD0_DAT2": {
+      "expected": [
+        "J4.1"
+      ],
+      "root": [
+        "U3.L3"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "SD0_DAT3": {
+      "expected": [
+        "J4.2"
+      ],
+      "root": [
+        "U3.M1"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "SD0_CMD": {
+      "expected": [
+        "J4.3"
+      ],
+      "root": [
+        "U3.K2"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "SD0_CLK": {
+      "expected": [
+        "J4.5"
+      ],
+      "root": [
+        "U3.K1"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "SD0_DAT0": {
+      "expected": [
+        "J4.7"
+      ],
+      "root": [
+        "U3.J1"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "SD0_DAT1": {
+      "expected": [
+        "J4.8"
+      ],
+      "root": [
+        "U3.K3"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "SD0_CD": {
+      "expected": [
+        "J4.9"
+      ],
+      "root": [
+        "U3.L1"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "/IO/AREF": {
+      "expected": [
+        "J2.3"
+      ],
+      "root": [
+        "U9.2"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/A0": {
+      "expected": [
+        "J2.5"
+      ],
+      "root": [
+        "U9.8"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/A1": {
+      "expected": [
+        "J2.6"
+      ],
+      "root": [
+        "U9.7"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/A2": {
+      "expected": [
+        "J2.7"
+      ],
+      "root": [
+        "U9.6"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/A3": {
+      "expected": [
+        "J2.8"
+      ],
+      "root": [
+        "U9.5"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/A4": {
+      "expected": [
+        "J2.9"
+      ],
+      "root": [
+        "U9.4"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/A5": {
+      "expected": [
+        "J2.10"
+      ],
+      "root": [
+        "U9.3"
+      ],
+      "role": "controlled",
+      "rule": "point"
+    },
+    "/IO/_USB_D_N": {
+      "expected": [
+        "J3.A7",
+        "J3.B7"
+      ],
+      "root": [
+        "R29.2"
+      ],
+      "role": "differential",
+      "rule": "point"
+    },
+    "/IO/_USB_D_P": {
+      "expected": [
+        "J3.A6",
+        "J3.B6"
+      ],
+      "root": [
+        "R21.1"
+      ],
+      "role": "differential",
+      "rule": "point"
+    },
+    "Net-(J3-PadA5)": {
+      "expected": [
+        "J3.A5"
+      ],
+      "root": [
+        "R16.1"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "Net-(J3-PadB5)": {
+      "expected": [
+        "J3.B5"
+      ],
+      "root": [
+        "R14.1"
+      ],
+      "role": "signal",
+      "rule": "point"
+    },
+    "Net-(J3-PadA8)": {
+      "expected": [
+        "J3.A8"
+      ],
+      "root": [],
+      "role": "unused",
+      "rule": "open"
+    },
+    "Net-(J3-PadB8)": {
+      "expected": [
+        "J3.B8"
+      ],
+      "root": [],
+      "role": "unused",
+      "rule": "open"
+    }
+  },
+  "internal": {
+    "supply": [
+      "P1.1V",
+      "P1.35V",
+      "P2.5V",
+      "VSYS",
+      "/DRAM/RAM_VDD",
+      "/DRAM/RAM_VDDQ"
+    ],
+    "switch": [
+      "Net-(L1-Pad1)",
+      "Net-(L2-Pad1)",
+      "Net-(L3-Pad1)"
+    ],
+    "differential": [
+      "USB_D+",
+      "USB_D-",
+      "RAM_CK+",
+      "RAM_CK-",
+      "RAM_LDQS+",
+      "RAM_LDQS-",
+      "RAM_UDQS+",
+      "RAM_UDQS-",
+      "EXT_PLL+",
+      "EXT_PLL-"
+    ],
+    "controlled": [
+      "ECP5_VREF",
+      "REF_CLK",
+      "SPI_CONFIG_SCK",
+      "ADC_SENSE_LO",
+      "ADC_SENSE_HI",
+      "/DRAM/RAM_ZQ"
+    ]
+  },
+  "limits_mm": {},
+  "layers": 6,
+  "versions": {
+    "current": {
+      "extract": "a04a036d997fbe108df99525d360b924ff1497c536b62d5057656829c816cc97",
+      "proof": "158402ccea6466ecc0d0c7a47995efb7e183f189a0e7be6bfad76afb09e96838"
+    },
+    "original": {
+      "extract": "13f8c7363ec82f45bf5aace0e261ec41e6189c798f2c3edb87bf1cf82254fa9e",
+      "proof": "f3cf8cca37bce3f9c02ed71f11d6e7c8b25be8280ac2582313171a0272ebad8b"
+    }
+  }
+}

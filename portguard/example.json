@@ -1,0 +1,30 @@
+{
+  "net": "EXAMPLE",
+  "pins": [
+    "J1.1",
+    "J2.1"
+  ],
+  "expected": [
+    "J1.1",
+    "J2.1"
+  ],
+  "role": "signal",
+  "rule": "star",
+  "root": [
+    "U1.1"
+  ],
+  "reach": true,
+  "complete": true,
+  "unknown": [],
+  "faults": [],
+  "widths": [
+    0.1,
+    0.1
+  ],
+  "ref_max": 0.12,
+  "min_mm": 0.0889,
+  "limit_mm": null,
+  "cuts": [],
+  "shared": [],
+  "planes": []
+}
