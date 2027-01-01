@@ -988,6 +988,120 @@
         "case": "FPGA_RESET 的 t653 所在区段拉直，至 v53 和 v224 的欠距加重",
         "value": 2.0
       }
+    },
+    {
+      "id": "LOCAL_MASK",
+      "group": "pad_window",
+      "metric": "shortfall",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "先核焊盘自身间距和阻焊开口，再套用网络规则。",
+      "avoid": "仅按 0.0889 mm 检查 SD0_DAT2，漏掉 FID2 的 0.375 mm 独立约束。",
+      "repair": "按本处较严的焊盘、异网和开窗边界手算，改动两处转角后重查铜距与阻焊桥。",
+      "good": {
+        "case": "FID2 最终净距 0.4745 mm，无缺口",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "第二轮净距 0.1645 mm，少 0.2105 mm",
+        "value": 0.2105
+      }
+    },
+    {
+      "id": "CREST_COUNT",
+      "group": "tune_receipt",
+      "metric": "disagreement",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "重新打开文件，按实际弯形核对手算清单中的峰数。",
+      "avoid": "按意图写了七个 U，实际只录入六个。",
+      "repair": "核实每个 U 的起点、节距、高度和倒角，再从落板的线段逐条求和。",
+      "good": {
+        "case": "RAM_A4 最终指定七峰、读回七峰",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "RAM_A4 第三轮少录一峰",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "ENDPOINT_BUDGET",
+      "group": "tune_receipt",
+      "metric": "outside",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "按接收端的两极分别量差，先扣除端接支线。",
+      "avoid": "只按整条铜长或一侧参考线判定配长。",
+      "repair": "复算原路长度和可用空间，核对补长区的净距、局部耦合、过孔垂直延时和封装延时。",
+      "good": {
+        "case": "RAM_A4 对时钟最大差 2.010600172 mm，小于 2.54 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "RAM_A4 六峰时最大差 3.080638844 mm，超过参考值 0.540638844 mm",
+        "value": 0.540638844
+      }
+    },
+    {
+      "id": "ISLAND_BRIDGE",
+      "group": "island_receipt",
+      "metric": "split",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "重铺后按真实铜面划分连通分量，再用独立进程重载。",
+      "avoid": "电源同名或属于同一块区域，不代表各分支已经连通。",
+      "repair": "列出各分量的负载和过孔，在连续供电且满足邻线净距的位置手算桥线，按原规则重铺。",
+      "good": {
+        "case": "第十稿 3.3 V 供电桥接后只剩一个连通分量",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "第二轮 3.3 V 分成两个分量，仍缺一次连接",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "DRILL_REGRESSION",
+      "group": "drill_change",
+      "metric": "worsened",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "按同层、同网、同孔逐一核对两侧孔边距。",
+      "avoid": "为绕开 v284，使另一侧 v185 的孔距从 0.234053744 降到 0.220618362 mm。",
+      "repair": "保留前版，重新权衡孔两侧线宽和位置。不能只看汇总标记数，也不能把起笔点缩进盘内消标。",
+      "good": {
+        "case": "保留 v185 原路径未继续加重欠距",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "未采用的候选让 v185 侧欠距增加 0.013435382 mm",
+        "value": 0.013435382
+      }
+    },
+    {
+      "id": "DRILL_RESIDUAL",
+      "group": "drill_change",
+      "metric": "remains",
+      "maximum": 0.0,
+      "on_excess": "REVIEW",
+      "source": "measurement",
+      "keep": "先查看绝对孔距，再解释相对变化。",
+      "avoid": "改动后仍低于限值，只因比上次有改善就标合格。",
+      "repair": "记录毫米差额与原孔位置，说明固定几何限制并保留复核状态。",
+      "good": {
+        "case": "A0 对 v275 恢复至 0.25 mm 以外",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "v185 保留约 0.015946256 mm 原有缺口",
+        "value": 0.015946256
+      }
     }
   ]
 }

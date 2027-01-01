@@ -16,10 +16,14 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from .audit import require, unique
 
-CORE_COUNT = 52
-CORE_SHA256 = "246009c9377154d2ac9a9512bf82994fba0f0eda2143fb79c5e495c2b2596562"
+CORE_COUNT = 58
+CORE_SHA256 = "88b17600762dc22b0bfde8ed55ebb9429c058d65aa201c7bfc43a9badcb6c06c"
 SOURCE = Path(__file__).with_name("experience.json")
 METRICS = {
+    "pad_window": {"shortfall"},
+    "tune_receipt": {"disagreement","outside"},
+    "island_receipt": {"split"},
+    "drill_change": {"worsened","remains"},
     "object_delta": {"worsened"},
     "fold_window": {"deficit_nm"},
     "x16_lane": {"anchor","over","mask"},
@@ -297,7 +301,10 @@ def evaluate_check(inputs):
     k=inputs["kind"]
     info={}
     from .width_checks import SCREENS
-    if k=="object_delta":
+    from .readback_checks import CHECKS
+    if isinstance(k,str) and k in CHECKS:
+        metrics,info=CHECKS[k](inputs)
+    elif k=="object_delta":
         from .object_delta import measure
         metrics,info=measure(inputs)
     elif k=="x16_return":
@@ -350,7 +357,7 @@ def evaluate_check(inputs):
         metrics=dict(wrong_object=int(v.selected!=v.shown),stale_layer=int(v.layer!=v.displayed_layer),
                      overclaim=int(v.ambiguous and not v.qualified))
     else:
-        raise ValueError("choose object_delta, x16_return, x16_lane, fold_window, pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
+        raise ValueError("choose pad_window, tune_receipt, island_receipt, drill_change, object_delta, x16_return, x16_lane, fold_window, pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
     return dict(apply([(k,metrics)]),measurement=info)
 
 
