@@ -1102,6 +1102,101 @@
         "case": "v185 保留约 0.015946256 mm 原有缺口",
         "value": 0.015946256
       }
+    },
+    {
+      "id": "EDGE_INTENT",
+      "group": "edge_role",
+      "metric": "reject",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "对照用途、孔心到板边的距离、镀孔直径和每面的阻焊与锡膏层，区分半孔、无孔端子和内排孔。",
+      "avoid": "把同号内排完整镀孔也改成半孔，或给普通焊盘套用边缘触点属性。",
+      "repair": "用板框与钻孔的相交关系核对镀孔。无孔端子逐面检查开窗和外露接触功能。保留板边工艺复核。",
+      "good": {
+        "case": "J1 外孔中心距边 0.13 mm，钻半径 0.5 mm，原设计为板边端子",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "同号内排中心距边 1.27 mm，钻半径 0.5 mm，不能作为半孔",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "MARKER_PROOF",
+      "group": "marker_proof",
+      "metric": "reject",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "按实物对象、层和测量结果确认修复。未列出的标记仍须核对几何。",
+      "avoid": "同一份板复测少了一条标记就报告已经修好。",
+      "repair": "回查同一对象的实测间隙、限值与重载记录。无对应对象时保留待核。",
+      "good": {
+        "case": "孔壁净距恰好 0.250000000 mm，重载与保存均未报此项",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "RAM_A4 对 v275 净距 0.218054098 mm，即使报告没列也未达 0.25 mm",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "BODY_GUARD",
+      "group": "guard_body",
+      "metric": "reject",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "校验闭合轮廓分别对器件本体、铜焊盘的余量，均不得小于原余量和使用条件。",
+      "avoid": "把 U10 外框一边靠近本体，直接套用九稿尺寸，消掉 J6 相交。",
+      "repair": "优先选择有可靠本体尺寸和焊盘依据的项目轮廓。无法保持两项余量时保留冲突。",
+      "good": {
+        "case": "J3 改用项目库轮廓，插座本体和焊盘各保持至少 0.5 mm",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "九稿 U10 本体至外框余量从 0.25 mm 降至 0.20 mm",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "INK_GUARD",
+      "group": "ink_window",
+      "metric": "reject",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "measurement",
+      "keep": "丝印达到字高、笔画下限后，再核对邻字及焊盘开窗，保留可读内容。",
+      "avoid": "统一等比放大，忽略开窗和相邻文字。",
+      "repair": "按实际空隙调整宽度、方向和位置。检查保存与重载，原文字和图层保持不变。",
+      "good": {
+        "case": "第二轮 39 处字高均合规，未出现开窗或丝印重叠标记",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "第一轮统一放大后有 3 条开窗冲突及 6 条丝印重叠",
+        "value": 1.0
+      }
+    },
+    {
+      "id": "REPAIR_LOCK",
+      "group": "locked_repair",
+      "metric": "reject",
+      "maximum": 0.0,
+      "on_excess": "BLOCK",
+      "source": "regression",
+      "keep": "验收返修时逐项比对铜线、钻孔、焊盘铜形、位置、设计规则和排除清单。",
+      "avoid": "只比对总条数，漏掉同一条线的移动、钻孔变化或单项豁免。",
+      "repair": "保留原件和本轮副本。定位差异对象，撤回所有越界改动，在相同规则下重铺与重载。",
+      "good": {
+        "case": "保留 4131 段走线及 512 个孔槽且规则相同",
+        "value": 0.0
+      },
+      "bad": {
+        "case": "段数相同但有一段被移位，或仅改变一个局部净距",
+        "value": 1.0
+      }
     }
   ]
 }

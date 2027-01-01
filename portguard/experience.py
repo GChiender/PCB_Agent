@@ -16,10 +16,15 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from .audit import require, unique
 
-CORE_COUNT = 58
-CORE_SHA256 = "88b17600762dc22b0bfde8ed55ebb9429c058d65aa201c7bfc43a9badcb6c06c"
+CORE_COUNT = 63
+CORE_SHA256 = "4c0fde4de1919fc62cf587ea6cbed67af94b39ddef9bfb29929050e3a43453e8"
 SOURCE = Path(__file__).with_name("experience.json")
 METRICS = {
+    "edge_role": {"reject"},
+    "marker_proof": {"reject"},
+    "guard_body": {"reject"},
+    "ink_window": {"reject"},
+    "locked_repair": {"reject"},
     "pad_window": {"shortfall"},
     "tune_receipt": {"disagreement","outside"},
     "island_receipt": {"split"},
@@ -302,7 +307,10 @@ def evaluate_check(inputs):
     info={}
     from .width_checks import SCREENS
     from .readback_checks import CHECKS
-    if isinstance(k,str) and k in CHECKS:
+    from .repair_checks import REPAIR_CHECKS
+    if isinstance(k, str) and k in REPAIR_CHECKS:
+        metrics, info = REPAIR_CHECKS[k](inputs)
+    elif isinstance(k,str) and k in CHECKS:
         metrics,info=CHECKS[k](inputs)
     elif k=="object_delta":
         from .object_delta import measure
@@ -357,7 +365,7 @@ def evaluate_check(inputs):
         metrics=dict(wrong_object=int(v.selected!=v.shown),stale_layer=int(v.layer!=v.displayed_layer),
                      overclaim=int(v.ambiguous and not v.qualified))
     else:
-        raise ValueError("choose pad_window, tune_receipt, island_receipt, drill_change, object_delta, x16_return, x16_lane, fold_window, pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
+        raise ValueError("choose edge_role, marker_proof, guard_body, ink_window, locked_repair, pad_window, tune_receipt, island_receipt, drill_change, object_delta, x16_return, x16_lane, fold_window, pathlock, corridor, fold, cross_section, plane, neck, steps, spacing, consequence, lane, width, profile, span, fanout, meander, design, closure or view")
     return dict(apply([(k,metrics)]),measurement=info)
 
 

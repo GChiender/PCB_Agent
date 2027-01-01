@@ -42,6 +42,8 @@ def main(argv=None):
     choice.add_argument("--find", help="Look up a term or evidence ID")
     choice.add_argument("--remember", action="store_true", help="Append one reviewed pair from stdin")
     lessons.add_argument("--expect", help="Current lesson revision for --remember")
+    repair = cmd.add_parser("repair", help="Inspect the locked DRC repairs and all four measurements")
+    repair.add_argument("--item", help="T001 through T640, or N001 through N010")
     compare = cmd.add_parser("compare", help="Audit the frozen manual redraft alongside the release and revision 9")
     compare.add_argument("--net", help="Include all three readings for an exact net name")
     study = cmd.add_parser("study", help="Replay the isolated post-freeze reference exercises")
@@ -90,6 +92,9 @@ def main(argv=None):
             else:
                 event=json.load(sys.stdin,object_pairs_hook=unique)
                 result=proposal(event,evaluate(event))
+        elif args.action == "repair":
+            from .repair import review as repair_review
+            result = repair_review(default, args.item)
         elif args.action == "compare":
             from .manual_review import compare as verify_tenth
             result = verify_tenth(default, args.net)
